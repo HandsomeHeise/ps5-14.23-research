@@ -1,0 +1,116 @@
+[p3] running env2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"env2","c":"JIT_BASE","v":"0x3E01C000","dec":1040302080}
+  [udp] {"probe":"p3","name":"env2","c":"SHELLCODE_BASE","v":"0x900A24000","dec":38665338880}
+  [udp] {"probe":"p3","name":"env2","c":"SHELLCODE_SCRATCH","v":"0x9000C0000","dec":38655492096}
+  [udp] {"probe":"p3","name":"env2","c":"PROT_EXEC","v":"0x4","dec":4}
+  [udp] {"probe":"p3","name":"env2","c":"PROT_RWX","v":"0x7","dec":7}
+  [udp] {"probe":"p3","name":"env2","c":"PROT_READ","v":"0x1","dec":1}
+  [udp] {"probe":"p3","name":"env2","c":"PAGE_SIZE","v":"0x4000","dec":16384}
+  [udp] {"probe":"p3","name":"env2","c":"PHYS_PAGE_SIZE","v":"0x1000","dec":4096}
+  [udp] {"probe":"p3","name":"env2","c":"JIT_LIBKERNEL_BASE","v":"0x83535C000","dec":35252453376}
+  [udp] {"probe":"p3","name":"env2","c":"LIBKERNEL_BASE","v":"0x821C68000","dec":34926395392}
+  [udp] {"probe":"p3","name":"env2","c":"LIBC_BASE","v":"0x1BFAC0000","dec":7510687744}
+  [udp] {"probe":"p3","name":"env2","c":"EBOOT_BASE","v":"0x69130000","dec":1762852864}
+  [udp] {"probe":"p3","name":"env2","c":"BRIDGE_BASE","v":"0x900000000","dec":38654705664}
+  [udp] {"probe":"p3","name":"env2","c":"BRIDGE_BASE_SIZE","v":"0x9D4000","dec":10305536}
+  [udp] {"probe":"p3","name":"env2","c":"LUA_STATE","v":"0x2001A4AE8","dec":8591657704}
+  [udp] {"probe":"p3","name":"env2","c":"FAKE_RSP","v":"0x900092000","dec":38655303680}
+  [udp] {"probe":"p3","name":"env2","c":"OOB_ARRAY_POINTER","v":"0x903A5B35F","dec":38715896671}
+  [udp] {"probe":"p3","name":"env2","c":"OOB_ARRAY_INDEX","v":"0x30001056","dec":805310550}
+  [udp] {"probe":"p3","name":"env2","c":"THREAD_HANDLE_GS","v":"0x6E9289B0","dec":1855097264}
+  [udp] {"probe":"p3","name":"env2","c":"THREAD_HANDLE_RUNTIME_BRIDGE","v":"0x694D1A38","dec":1766660664}
+  [udp] {"probe":"p3","name":"env2","c":"MAP_SHARED","v":"0x1","dec":1}
+  [udp] {"probe":"p3","name":"env2","c":"MAP_PRIVATE","v":"0x2","dec":2}
+  [udp] {"probe":"p3","name":"env2","c":"MAP_ANONYMOUS","v":"0x1000","dec":4096}
+  [udp] {"probe":"p3","name":"env2","c":"MAP_FIXED","v":"0x10","dec":16}
+  [udp] {"probe":"p3","name":"env2","c":"SHELLCODE_BASE","v":"0x900A24000","dec":38665338880}
+  [udp] {"probe":"p3","name":"env2","c":"tbl_end_DLSYM_OFFSETS","n":0}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"libc_error","t":"number","v":"7511522392"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"libc_strerror","t":"number","v":"7510732256"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_size_limit","t":"number","v":"7511535304"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_page_align","t":"number","v":"7511535274"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"sceKernelGetModuleInfoFromAddr","t":"number","v":"7511522728"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"gettimeofday","t":"number","v":"7511522384"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_override_enabled","t":"number","v":"7511535312"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_premapped_base","t":"number","v":"7511535320"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl_end_LIBC_OFFSETS","n":8}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelJitCreateAliasOfSharedMemory","t":"number","v":"1766561072"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelOpen","t":"number","v":"1766559664"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"scePthreadSelf","t":"number","v":"1766561224"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelClose","t":"number","v":"1766559680"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"recv_fd","t":"number","v":"1763322016"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelUsleep","t":"number","v":"1766561344"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelWrite","t":"number","v":"1766559648"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"scePthreadCreate","t":"number","v":"1766561376"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"free","t":"number","v":"1766559328"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceMsgDialogOpen","t":"number","v":"1766560088"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceMsgDialogTerminate","t":"number","v":"1766560792"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"memset","t":"number","v":"1766560976"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceMsgDialogInitialize","t":"number","v":"1766560040"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelJitMapSharedMemory","t":"number","v":"1766561056"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelJitCreateSharedMemory","t":"number","v":"1766561064"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"scePthreadJoin","t":"number","v":"1766561248"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"calloc","t":"number","v":"1766559424"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelRemoveExceptionHandler","t":"number","v":"1766561136"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelStat","t":"number","v":"1766559696"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"memcpy","t":"number","v":"1766560968"}
+  [udp] {"probe":"p3","name":"env2","c":"tbl_end_EBOOT_OFFSETS","n":20}
+  [udp] {"probe":"p3","name":"env2","c":"tbl","tbl":"ADDROF_TABLE","k":"1","t":"string","v":"{\"probe\":\"p3\",\"name\":\"env2\",\"c\":\"tbl_end_EBOOT_OFFSETS\",\"n\":20}\
+  [udp] "}
+  {"probe":"p3","name":"env2","c":"JIT_BASE","v":"0x3E01C000","dec":1040302080}
+  {"probe":"p3","name":"env2","c":"SHELLCODE_BASE","v":"0x900A24000","dec":38665338880}
+  {"probe":"p3","name":"env2","c":"SHELLCODE_SCRATCH","v":"0x9000C0000","dec":38655492096}
+  {"probe":"p3","name":"env2","c":"PROT_EXEC","v":"0x4","dec":4}
+  {"probe":"p3","name":"env2","c":"PROT_RWX","v":"0x7","dec":7}
+  {"probe":"p3","name":"env2","c":"PROT_READ","v":"0x1","dec":1}
+  {"probe":"p3","name":"env2","c":"PAGE_SIZE","v":"0x4000","dec":16384}
+  {"probe":"p3","name":"env2","c":"PHYS_PAGE_SIZE","v":"0x1000","dec":4096}
+  {"probe":"p3","name":"env2","c":"JIT_LIBKERNEL_BASE","v":"0x83535C000","dec":35252453376}
+  {"probe":"p3","name":"env2","c":"LIBKERNEL_BASE","v":"0x821C68000","dec":34926395392}
+  {"probe":"p3","name":"env2","c":"LIBC_BASE","v":"0x1BFAC0000","dec":7510687744}
+  {"probe":"p3","name":"env2","c":"EBOOT_BASE","v":"0x69130000","dec":1762852864}
+  {"probe":"p3","name":"env2","c":"BRIDGE_BASE","v":"0x900000000","dec":38654705664}
+  {"probe":"p3","name":"env2","c":"BRIDGE_BASE_SIZE","v":"0x9D4000","dec":10305536}
+  {"probe":"p3","name":"env2","c":"LUA_STATE","v":"0x2001A4AE8","dec":8591657704}
+  {"probe":"p3","name":"env2","c":"FAKE_RSP","v":"0x900092000","dec":38655303680}
+  {"probe":"p3","name":"env2","c":"OOB_ARRAY_POINTER","v":"0x903A5B35F","dec":38715896671}
+  {"probe":"p3","name":"env2","c":"OOB_ARRAY_INDEX","v":"0x30001056","dec":805310550}
+  {"probe":"p3","name":"env2","c":"THREAD_HANDLE_GS","v":"0x6E9289B0","dec":1855097264}
+  {"probe":"p3","name":"env2","c":"THREAD_HANDLE_RUNTIME_BRIDGE","v":"0x694D1A38","dec":1766660664}
+  {"probe":"p3","name":"env2","c":"MAP_SHARED","v":"0x1","dec":1}
+  {"probe":"p3","name":"env2","c":"MAP_PRIVATE","v":"0x2","dec":2}
+  {"probe":"p3","name":"env2","c":"MAP_ANONYMOUS","v":"0x1000","dec":4096}
+  {"probe":"p3","name":"env2","c":"MAP_FIXED","v":"0x10","dec":16}
+  {"probe":"p3","name":"env2","c":"SHELLCODE_BASE","v":"0x900A24000","dec":38665338880}
+  {"probe":"p3","name":"env2","c":"tbl_end_DLSYM_OFFSETS","n":0}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"libc_error","t":"number","v":"7511522392"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"libc_strerror","t":"number","v":"7510732256"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_size_limit","t":"number","v":"7511535304"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_page_align","t":"number","v":"7511535274"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"sceKernelGetModuleInfoFromAddr","t":"number","v":"7511522728"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"gettimeofday","t":"number","v":"7511522384"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_override_enabled","t":"number","v":"7511535312"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"LIBC_OFFSETS","k":"malloc_heap_premapped_base","t":"number","v":"7511535320"}
+  {"probe":"p3","name":"env2","c":"tbl_end_LIBC_OFFSETS","n":8}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelJitCreateAliasOfSharedMemory","t":"number","v":"1766561072"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelOpen","t":"number","v":"1766559664"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"scePthreadSelf","t":"number","v":"1766561224"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelClose","t":"number","v":"1766559680"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"recv_fd","t":"number","v":"1763322016"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelUsleep","t":"number","v":"1766561344"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelWrite","t":"number","v":"1766559648"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"scePthreadCreate","t":"number","v":"1766561376"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"free","t":"number","v":"1766559328"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceMsgDialogOpen","t":"number","v":"1766560088"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceMsgDialogTerminate","t":"number","v":"1766560792"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"memset","t":"number","v":"1766560976"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceMsgDialogInitialize","t":"number","v":"1766560040"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelJitMapSharedMemory","t":"number","v":"1766561056"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelJitCreateSharedMemory","t":"number","v":"1766561064"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"scePthreadJoin","t":"number","v":"1766561248"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"calloc","t":"number","v":"1766559424"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelRemoveExceptionHandler","t":"number","v":"1766561136"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"sceKernelStat","t":"number","v":"1766559696"}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"EBOOT_OFFSETS","k":"memcpy","t":"number","v":"1766560968"}
+  {"probe":"p3","name":"env2","c":"tbl_end_EBOOT_OFFSETS","n":20}
+  {"probe":"p3","name":"env2","c":"tbl","tbl":"ADDROF_TABLE","k":"1","t":"string","v":"{\"probe\":\"p3\",\"name\":\"env2\",\"c\":\"tbl_end_EBOOT_OFFSETS\",\"n\":20}\

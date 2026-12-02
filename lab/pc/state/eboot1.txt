@@ -1,0 +1,5 @@
+[p3] running eboot1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"elf","c":"boot","eboot":"0x53590000","pid":143}
+  [udp] {"probe":"p3","name":"elf","c":"ehdr","magic":"/lib","type":28531,"machine":12590,"ver":0,"entry":"0x0","phoff":"0x56415741E5894855","phnum":15180,"phentsize":57,"shoff":"0x39061F358D4C5053","shnum":14476,"shstrndx":29440}
+  {"probe":"p3","name":"elf","c":"boot","eboot":"0x53590000","pid":143}
+  {"probe":"p3","name":"elf","c":"ehdr","magic":"/lib","type":28531,"machine":12590,"ver":0,"entry":"0x0","phoff":"0x56415741E5894855","phnum":15180,"phentsize":57,"shoff":"0x39061F358D4C5053","shnum":14476,"shstrndx":29440}

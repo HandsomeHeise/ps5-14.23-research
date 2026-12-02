@@ -1,0 +1,9 @@
+[p3] running marker1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"scan","c":"boot","pid":126,"rx":"0x904F38000"}
+  [udp] {"probe":"p3","name":"scan","c":"markers","A":"0x1122334455667788","heap":"0x2009C7780","B":"0xA1B2C3D4E5F60718","cbuf":"0x205D69C80"}
+  {"probe":"p3","name":"scan","c":"boot","pid":126,"rx":"0x904F38000"}
+  {"probe":"p3","name":"scan","c":"markers","A":"0x1122334455667788","heap":"0x2009C7780","B":"0xA1B2C3D4E5F60718","cbuf":"0x205D69C80"}
+  [udp] {"probe":"p3","name":"scan","c":"summary","total":0}
+  [udp] {"probe":"p3","name":"scan","c":"done"}
+  {"probe":"p3","name":"scan","c":"summary","total":0}
+  {"probe":"p3","name":"scan","c":"done"}

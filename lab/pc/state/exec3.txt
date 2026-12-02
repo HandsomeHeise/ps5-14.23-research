@@ -1,0 +1,17 @@
+[p3] running exec3 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"pre_getpid"}
+  [udp] {"probe":"p3","name":"exec","c":"post_getpid","ok":true,"pid":225}
+  [udp] {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8000","v":"0x80280F1910C980B8"}
+  [udp] {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8008","v":"0xF0F280F00000170"}
+  [udp] {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8010","v":"0xFC8EEF1C5105728"}
+  [udp] {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8018","v":"0xFD0EEE9C5205F28"}
+  [udp] {"probe":"p3","name":"exec","c":"ret_bytes","v":"0xB0F0B0F0B0F0BC3"}
+  [udp] {"probe":"p3","name":"exec","c":"pre_call_bare_ret"}
+  {"probe":"p3","name":"exec","c":"pre_getpid"}
+  {"probe":"p3","name":"exec","c":"post_getpid","ok":true,"pid":225}
+  {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8000","v":"0x80280F1910C980B8"}
+  {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8008","v":"0xF0F280F00000170"}
+  {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8010","v":"0xFC8EEF1C5105728"}
+  {"probe":"p3","name":"exec","c":"jit_text","addr":"0x9009D8018","v":"0xFD0EEE9C5205F28"}
+  {"probe":"p3","name":"exec","c":"ret_bytes","v":"0xB0F0B0F0B0F0BC3"}
+  {"probe":"p3","name":"exec","c":"pre_call_bare_ret"}

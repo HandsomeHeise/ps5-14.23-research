@@ -1,0 +1,76 @@
+[p3] running env3 on 10.10.10.145
+  [udp] {"probe":"p3","name":"env3","c":"const_JIT_BASE","v":"0x5A144000"}
+  [udp] {"probe":"p3","name":"env3","c":"const_SHELLCODE_BASE","v":"0x900A24000"}
+  [udp] {"probe":"p3","name":"env3","c":"const_SHELLCODE_SCRATCH","v":"0x9000C0000"}
+  [udp] {"probe":"p3","name":"env3","c":"const_FAKE_RSP","v":"0x900092000"}
+  [udp] {"probe":"p3","name":"env3","c":"const_BRIDGE_BASE","v":"0x900000000"}
+  [udp] {"probe":"p3","name":"env3","c":"const_BRIDGE_BASE_SIZE","v":"0x9D4000"}
+  [udp] {"probe":"p3","name":"env3","c":"const_LUA_STATE","v":"0x2001CCAE8"}
+  [udp] {"probe":"p3","name":"env3","c":"const_LEAK_R13","v":"0x903A5B737"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_memcpy_addr","v":"0x13C2DE600"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_memset_addr","v":"0x13C2DE740"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_calloc_addr","v":"0x13C2CB820"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_getpid_addr","v":"0x80A9645C0"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_libc_error_addr","v":"0x13C2AC258"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_sceKernelVirtualQuery_addr","v":"0x80A97DA30"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_sceKernelVirtualQueryAll_addr","v":"0x80A97DA60"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_sceKernelGetModuleInfoFromAddr_addr","v":"0x80A99ABE0"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_sceKernelJitMapSharedMemory_addr","v":"0x80A97D610"}
+  [udp] {"probe":"p3","name":"env3","c":"const_jit_sceKernelJitCreateAliasOfSharedMemory_addr","v":"0x80A97D5D0"}
+  [udp] {"probe":"p3","name":"env3","c":"pv_BRIDGE_BASE","addr":"0x900000000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_BRIDGE_MID","addr":"0x900400000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_SHELLCODE_BASE","addr":"0x900A24000","start":"0x900A1C000","end":"0x902A1C000","size":"0x2000000","prot":5,"R":true,"W":false,"X":true,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_SCRATCH","addr":"0x9000C0000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_FAKE_RSP","addr":"0x900092000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_JIT_BASE","addr":"0x5A144000","ret":-1,"errno":13}
+  [udp] {"probe":"p3","name":"env3","c":"pv_LIBKERNEL_BASE","addr":"0x805984000","start":"0x805984000","end":"0x8059D0000","size":"0x4C000","prot":4,"R":false,"W":false,"X":true,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_EBOOT_BASE","addr":"0x20908000","start":"0x20908000","end":"0x20C7C000","size":"0x374000","prot":5,"R":true,"W":false,"X":true,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"pv_LIBC_BASE","addr":"0x1DE5C0000","start":"0x1DE5C0000","end":"0x1DE688000","size":"0xC8000","prot":5,"R":true,"W":false,"X":true,"GR":false,"GW":false}
+  [udp] {"probe":"p3","name":"env3","c":"rd_shellcode_0","addr":"0x900A24000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"env3","c":"rd_shellcode_8","addr":"0x900A24008","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"env3","c":"rd_shellcode_10","addr":"0x900A24010","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"env3","c":"rd_scratch_0","addr":"0x9000C0000","v":"0x0"}
+  [udp] {"probe":"p3","name":"env3","c":"rd_fakersp_0","addr":"0x900092000","v":"0x5A298AC7"}
+  [udp] {"probe":"p3","name":"env3","c":"pre_jit_init"}
+  {"probe":"p3","name":"env3","c":"const_JIT_BASE","v":"0x5A144000"}
+  {"probe":"p3","name":"env3","c":"const_SHELLCODE_BASE","v":"0x900A24000"}
+  {"probe":"p3","name":"env3","c":"const_SHELLCODE_SCRATCH","v":"0x9000C0000"}
+  {"probe":"p3","name":"env3","c":"const_FAKE_RSP","v":"0x900092000"}
+  {"probe":"p3","name":"env3","c":"const_BRIDGE_BASE","v":"0x900000000"}
+  {"probe":"p3","name":"env3","c":"const_BRIDGE_BASE_SIZE","v":"0x9D4000"}
+  {"probe":"p3","name":"env3","c":"const_LUA_STATE","v":"0x2001CCAE8"}
+  {"probe":"p3","name":"env3","c":"const_LEAK_R13","v":"0x903A5B737"}
+  {"probe":"p3","name":"env3","c":"const_jit_memcpy_addr","v":"0x13C2DE600"}
+  {"probe":"p3","name":"env3","c":"const_jit_memset_addr","v":"0x13C2DE740"}
+  {"probe":"p3","name":"env3","c":"const_jit_calloc_addr","v":"0x13C2CB820"}
+  {"probe":"p3","name":"env3","c":"const_jit_getpid_addr","v":"0x80A9645C0"}
+  {"probe":"p3","name":"env3","c":"const_jit_libc_error_addr","v":"0x13C2AC258"}
+  {"probe":"p3","name":"env3","c":"const_jit_sceKernelVirtualQuery_addr","v":"0x80A97DA30"}
+  {"probe":"p3","name":"env3","c":"const_jit_sceKernelVirtualQueryAll_addr","v":"0x80A97DA60"}
+  {"probe":"p3","name":"env3","c":"const_jit_sceKernelGetModuleInfoFromAddr_addr","v":"0x80A99ABE0"}
+  {"probe":"p3","name":"env3","c":"const_jit_sceKernelJitMapSharedMemory_addr","v":"0x80A97D610"}
+  {"probe":"p3","name":"env3","c":"const_jit_sceKernelJitCreateAliasOfSharedMemory_addr","v":"0x80A97D5D0"}
+  {"probe":"p3","name":"env3","c":"pv_BRIDGE_BASE","addr":"0x900000000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_BRIDGE_MID","addr":"0x900400000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_SHELLCODE_BASE","addr":"0x900A24000","start":"0x900A1C000","end":"0x902A1C000","size":"0x2000000","prot":5,"R":true,"W":false,"X":true,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_SCRATCH","addr":"0x9000C0000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_FAKE_RSP","addr":"0x900092000","start":"0x900000000","end":"0x9009D4000","size":"0x9D4000","prot":3,"R":true,"W":true,"X":false,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_JIT_BASE","addr":"0x5A144000","ret":-1,"errno":13}
+  {"probe":"p3","name":"env3","c":"pv_LIBKERNEL_BASE","addr":"0x805984000","start":"0x805984000","end":"0x8059D0000","size":"0x4C000","prot":4,"R":false,"W":false,"X":true,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_EBOOT_BASE","addr":"0x20908000","start":"0x20908000","end":"0x20C7C000","size":"0x374000","prot":5,"R":true,"W":false,"X":true,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"pv_LIBC_BASE","addr":"0x1DE5C0000","start":"0x1DE5C0000","end":"0x1DE688000","size":"0xC8000","prot":5,"R":true,"W":false,"X":true,"GR":false,"GW":false}
+  {"probe":"p3","name":"env3","c":"rd_shellcode_0","addr":"0x900A24000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"env3","c":"rd_shellcode_8","addr":"0x900A24008","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"env3","c":"rd_shellcode_10","addr":"0x900A24010","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"env3","c":"rd_scratch_0","addr":"0x9000C0000","v":"0x0"}
+  {"probe":"p3","name":"env3","c":"rd_fakersp_0","addr":"0x900092000","v":"0x5A298AC7"}
+  {"probe":"p3","name":"env3","c":"pre_jit_init"}
+  [udp] {"probe":"p3","name":"env3","c":"post_jit_init","ok":false,"ret":"/savedata0/lua/init.lua:26: \
+  [udp] jit_sceKernelGetModuleInfoFromAddr error: 0x0000000000000001"}
+  [udp] {"probe":"p3","name":"env3","c":"pre_jit_malloc"}
+  [udp] {"probe":"p3","name":"env3","c":"post_jit_malloc","ok":true,"ret":"nil","p":"0x1"}
+  [udp] {"probe":"p3","name":"env3","c":"done"}
+  {"probe":"p3","name":"env3","c":"post_jit_init","ok":false,"ret":"/savedata0/lua/init.lua:26: \
+  {"probe":"p3","name":"env3","c":"pre_jit_malloc"}
+  {"probe":"p3","name":"env3","c":"post_jit_malloc","ok":true,"ret":"nil","p":"0x1"}
+  {"probe":"p3","name":"env3","c":"done"}

@@ -1,0 +1,23 @@
+[p3] running mdbg2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"mdbg","c":"boot","pid":143}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_q","q":["0000000000000100,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC"]}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_ascii","s":"................................................................"}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_again","ret":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_again_q","q":["0000000000000100,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000"]}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_size","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_size_q","q":["0000000000000100,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC"]}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_unaligned","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"mdbg","c":"op0_null","ret":-1,"errno":14}
+  [udp] {"probe":"p3","name":"mdbg","c":"done"}
+  {"probe":"p3","name":"mdbg","c":"boot","pid":143}
+  {"probe":"p3","name":"mdbg","c":"op0","ret":0,"errno":9}
+  {"probe":"p3","name":"mdbg","c":"op0_q","q":["0000000000000100,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC"]}
+  {"probe":"p3","name":"mdbg","c":"op0_ascii","s":"................................................................"}
+  {"probe":"p3","name":"mdbg","c":"op0_again","ret":0}
+  {"probe":"p3","name":"mdbg","c":"op0_again_q","q":["0000000000000100,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000,0000000000000000"]}
+  {"probe":"p3","name":"mdbg","c":"op0_size","ret":0,"errno":9}
+  {"probe":"p3","name":"mdbg","c":"op0_size_q","q":["0000000000000100,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC,CCCCCCCCCCCCCCCC"]}
+  {"probe":"p3","name":"mdbg","c":"op0_unaligned","ret":0,"errno":9}
+  {"probe":"p3","name":"mdbg","c":"op0_null","ret":-1,"errno":14}
+  {"probe":"p3","name":"mdbg","c":"done"}

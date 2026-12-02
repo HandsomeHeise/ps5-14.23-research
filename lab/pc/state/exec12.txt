@@ -1,0 +1,5 @@
+[p3] running exec12 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"boot","cret":0,"pid":126,"rx":"0x904F34000"}
+  [udp] {"probe":"p3","name":"exec","c":"sync_getpid_pre"}
+  {"probe":"p3","name":"exec","c":"boot","cret":0,"pid":126,"rx":"0x904F34000"}
+  {"probe":"p3","name":"exec","c":"sync_getpid_pre"}

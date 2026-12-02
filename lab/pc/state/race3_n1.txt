@@ -1,0 +1,3 @@
+[p3] running race3 on 10.10.10.145
+  [udp] {"probe":"p3","name":"race","c":"boot","n":1,"cret":0,"pid":160,"rx":"0x904F34000"}
+  {"probe":"p3","name":"race","c":"boot","n":1,"cret":0,"pid":160,"rx":"0x904F34000"}

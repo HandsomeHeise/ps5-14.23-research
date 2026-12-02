@@ -1,0 +1,41 @@
+[p3] running memmap_walk on 10.10.10.145
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"down","start":"0x200740000","end":"0x201740000","size":"0x1000000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x201740000","end":"0x201754000","size":"0x14000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x201754000","end":"0x201758000","size":"0x4000","prot":1}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x201758000","end":"0x20175C000","size":"0x4000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x20175C000","end":"0x21175C000","size":"0x10000000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x21175C000","end":"0x211760000","size":"0x4000","prot":1}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211760000","end":"0x211768000","size":"0x8000","prot":1}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211768000","end":"0x21176C000","size":"0x4000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x21176C000","end":"0x211774000","size":"0x8000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211774000","end":"0x21177C000","size":"0x8000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211800000","end":"0x212C40000","size":"0x1440000","prot":51}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x212C40000","end":"0x212D40000","size":"0x100000","prot":0}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x212E00000","end":"0x21AE00000","size":"0x8000000","prot":51}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x21AE00000","end":"0x231E00000","size":"0x17000000","prot":51}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x231E00000","end":"0x248E00000","size":"0x17000000","prot":51}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x248E00000","end":"0x249600000","size":"0x800000","prot":51}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x249600000","end":"0x24F080000","size":"0x5A80000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x24F080000","end":"0x253090000","size":"0x4010000","prot":3}
+  [udp] {"probe":"p3","name":"memmap","c":"anchor","base":"0x20088A000"}
+  [udp] {"probe":"p3","name":"memmap","done":true}
+  {"probe":"p3","name":"memmap","c":"map","dir":"down","start":"0x200740000","end":"0x201740000","size":"0x1000000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x201740000","end":"0x201754000","size":"0x14000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x201754000","end":"0x201758000","size":"0x4000","prot":1}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x201758000","end":"0x20175C000","size":"0x4000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x20175C000","end":"0x21175C000","size":"0x10000000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x21175C000","end":"0x211760000","size":"0x4000","prot":1}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211760000","end":"0x211768000","size":"0x8000","prot":1}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211768000","end":"0x21176C000","size":"0x4000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x21176C000","end":"0x211774000","size":"0x8000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211774000","end":"0x21177C000","size":"0x8000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x211800000","end":"0x212C40000","size":"0x1440000","prot":51}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x212C40000","end":"0x212D40000","size":"0x100000","prot":0}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x212E00000","end":"0x21AE00000","size":"0x8000000","prot":51}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x21AE00000","end":"0x231E00000","size":"0x17000000","prot":51}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x231E00000","end":"0x248E00000","size":"0x17000000","prot":51}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x248E00000","end":"0x249600000","size":"0x800000","prot":51}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x249600000","end":"0x24F080000","size":"0x5A80000","prot":3}
+  {"probe":"p3","name":"memmap","c":"map","dir":"up","start":"0x24F080000","end":"0x253090000","size":"0x4010000","prot":3}
+  {"probe":"p3","name":"memmap","c":"anchor","base":"0x20088A000"}
+  {"probe":"p3","name":"memmap","done":true}

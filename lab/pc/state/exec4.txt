@@ -1,0 +1,17 @@
+[p3] running exec4 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"jit_create_pre","size":65536,"maxprot":7}
+  [udp] {"probe":"p3","name":"exec","c":"jit_create","ret":0,"fd":0}
+  [udp] {"probe":"p3","name":"exec","c":"anon_mmap","ret":8883093504}
+  [udp] {"probe":"p3","name":"exec","c":"anon_mprotect7","ret":-1,"errno":13}
+  [udp] {"probe":"p3","name":"exec","c":"anon_mtype_0_7","ret":-1,"errno":13}
+  [udp] {"probe":"p3","name":"exec","c":"anon_mtype_1_7","ret":-1,"errno":13}
+  [udp] {"probe":"p3","name":"exec","c":"pv_anon_after","addr":"0x211794000","start":"0x211794000","end":"0x2117A4000","prot":3}
+  [udp] {"probe":"p3","name":"exec","c":"views","exec":"0x211794000","rw":"0x211794000","same":true}
+  {"probe":"p3","name":"exec","c":"jit_create_pre","size":65536,"maxprot":7}
+  {"probe":"p3","name":"exec","c":"jit_create","ret":0,"fd":0}
+  {"probe":"p3","name":"exec","c":"anon_mmap","ret":8883093504}
+  {"probe":"p3","name":"exec","c":"anon_mprotect7","ret":-1,"errno":13}
+  {"probe":"p3","name":"exec","c":"anon_mtype_0_7","ret":-1,"errno":13}
+  {"probe":"p3","name":"exec","c":"anon_mtype_1_7","ret":-1,"errno":13}
+  {"probe":"p3","name":"exec","c":"pv_anon_after","addr":"0x211794000","start":"0x211794000","end":"0x2117A4000","prot":3}
+  {"probe":"p3","name":"exec","c":"views","exec":"0x211794000","rw":"0x211794000","same":true}

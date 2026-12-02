@@ -1,0 +1,11 @@
+[p3] running scan1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"scan","c":"boot","pid":126,"rx":"0x904F34000"}
+  {"probe":"p3","name":"scan","c":"boot","pid":126,"rx":"0x904F34000"}
+  [udp] {"probe":"p3","name":"scan","c":"hit","pat":"SceKerne","phys_chunk":"0x10000000","n":4,"at":["0x1228A370","0x1228A380","0x1228A3C0","0x1228A3D8"]}
+  {"probe":"p3","name":"scan","c":"hit","pat":"SceKerne","phys_chunk":"0x10000000","n":4,"at":["0x1228A370","0x1228A380","0x1228A3C0","0x1228A3D8"]}
+  [udp] {"probe":"p3","name":"scan","c":"skip_chunk","phys":"0x50000000","ret":"0x8002000D"}
+  [udp] {"probe":"p3","name":"scan","c":"summary","total_hits":4}
+  [udp] {"probe":"p3","name":"scan","c":"done"}
+  {"probe":"p3","name":"scan","c":"skip_chunk","phys":"0x50000000","ret":"0x8002000D"}
+  {"probe":"p3","name":"scan","c":"summary","total_hits":4}
+  {"probe":"p3","name":"scan","c":"done"}

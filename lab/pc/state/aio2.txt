@@ -1,0 +1,37 @@
+[p3] running aio2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"aio","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"aio","c":"socketpair","ret":0,"rfd":43,"wfd":44}
+  [udp] {"probe":"p3","name":"aio","c":"submit_pre"}
+  [udp] {"probe":"p3","name":"aio","c":"submit","ret":0,"errno":9,"id":"0xA216"}
+  [udp] {"probe":"p3","name":"aio","c":"poll_flight","ret":0,"state":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"poll_done","wr":1,"ret":0,"state":"0x3"}
+  [udp] {"probe":"p3","name":"aio","c":"sink","v":"0x41"}
+  [udp] {"probe":"p3","name":"aio","c":"delete_pre"}
+  [udp] {"probe":"p3","name":"aio","c":"delete","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"aio","c":"submit2","ret":0,"id":"0xC216","state":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"cancel_pre"}
+  [udp] {"probe":"p3","name":"aio","c":"cancel","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"aio","c":"poll_after_cancel","ret":0,"state":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"delete2","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"aio","c":"delete_stale_pre"}
+  [udp] {"probe":"p3","name":"aio","c":"delete_stale","ret":0,"errno":9}
+  [udp] {"probe":"p3","name":"aio","c":"poll_stale","ret":0,"state":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"done"}
+  {"probe":"p3","name":"aio","c":"boot","pid":126}
+  {"probe":"p3","name":"aio","c":"socketpair","ret":0,"rfd":43,"wfd":44}
+  {"probe":"p3","name":"aio","c":"submit_pre"}
+  {"probe":"p3","name":"aio","c":"submit","ret":0,"errno":9,"id":"0xA216"}
+  {"probe":"p3","name":"aio","c":"poll_flight","ret":0,"state":"0x2"}
+  {"probe":"p3","name":"aio","c":"poll_done","wr":1,"ret":0,"state":"0x3"}
+  {"probe":"p3","name":"aio","c":"sink","v":"0x41"}
+  {"probe":"p3","name":"aio","c":"delete_pre"}
+  {"probe":"p3","name":"aio","c":"delete","ret":0,"errno":9}
+  {"probe":"p3","name":"aio","c":"submit2","ret":0,"id":"0xC216","state":"0x2"}
+  {"probe":"p3","name":"aio","c":"cancel_pre"}
+  {"probe":"p3","name":"aio","c":"cancel","ret":0,"errno":9}
+  {"probe":"p3","name":"aio","c":"poll_after_cancel","ret":0,"state":"0x2"}
+  {"probe":"p3","name":"aio","c":"delete2","ret":0,"errno":9}
+  {"probe":"p3","name":"aio","c":"delete_stale_pre"}
+  {"probe":"p3","name":"aio","c":"delete_stale","ret":0,"errno":9}
+  {"probe":"p3","name":"aio","c":"poll_stale","ret":0,"state":"0x2"}
+  {"probe":"p3","name":"aio","c":"done"}

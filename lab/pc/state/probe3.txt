@@ -1,0 +1,37 @@
+[p3] running probe3 on 10.10.10.145
+  [udp] {"probe":"p3","name":"p3","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelAllocateDirectMemory","ret":0,"errno":9,"addr":"0x81D76CC00"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelMapDirectMemory","ret":0,"errno":9,"addr":"0x81D76D1A0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelGetDirectMemorySize","ret":0,"errno":9,"addr":"0x81D76C520"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelMmap","ret":0,"errno":9,"addr":"0x81D76BB00"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelMprotect","ret":0,"errno":9,"addr":"0x81D769CA0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelJitCreateSharedMemory","ret":0,"errno":9,"addr":"0x81D76D590"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelAllocateDirectMemory","ret":-1,"errno":3,"addr":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelMapDirectMemory","ret":-1,"errno":3,"addr":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelGetDirectMemorySize","ret":-1,"errno":3,"addr":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelMmap","ret":-1,"errno":3,"addr":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelMprotect","ret":-1,"errno":3,"addr":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelJitCreateSharedMemory","ret":-1,"errno":3,"addr":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"alloc","ret":"0x80020023","errno":35,"phys":"0x0"}
+  [udp] {"probe":"p3","name":"p3","c":"map","tag":"allocated","phys":"0x0","ret":"0x0","errno":35,"addr":"0x2117A8000"}
+  [udp] {"probe":"p3","name":"p3","c":"map","tag":"low_1mb","phys":"0x100000","ret":"0x0","errno":35,"addr":"0x2117AC000"}
+  [udp] {"probe":"p3","name":"p3","c":"map","tag":"zero","phys":"0x0","ret":"0x0","errno":35,"addr":"0x2117B0000"}
+  [udp] {"probe":"p3","name":"p3","c":"done"}
+  {"probe":"p3","name":"p3","c":"boot","pid":126}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelAllocateDirectMemory","ret":0,"errno":9,"addr":"0x81D76CC00"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelMapDirectMemory","ret":0,"errno":9,"addr":"0x81D76D1A0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelGetDirectMemorySize","ret":0,"errno":9,"addr":"0x81D76C520"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelMmap","ret":0,"errno":9,"addr":"0x81D76BB00"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelMprotect","ret":0,"errno":9,"addr":"0x81D769CA0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x2001","name":"sceKernelJitCreateSharedMemory","ret":0,"errno":9,"addr":"0x81D76D590"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelAllocateDirectMemory","ret":-1,"errno":3,"addr":"0x0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelMapDirectMemory","ret":-1,"errno":3,"addr":"0x0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelGetDirectMemorySize","ret":-1,"errno":3,"addr":"0x0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelMmap","ret":-1,"errno":3,"addr":"0x0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelMprotect","ret":-1,"errno":3,"addr":"0x0"}
+  {"probe":"p3","name":"p3","c":"dlsym","h":"0x1","name":"sceKernelJitCreateSharedMemory","ret":-1,"errno":3,"addr":"0x0"}
+  {"probe":"p3","name":"p3","c":"alloc","ret":"0x80020023","errno":35,"phys":"0x0"}
+  {"probe":"p3","name":"p3","c":"map","tag":"allocated","phys":"0x0","ret":"0x0","errno":35,"addr":"0x2117A8000"}
+  {"probe":"p3","name":"p3","c":"map","tag":"low_1mb","phys":"0x100000","ret":"0x0","errno":35,"addr":"0x2117AC000"}
+  {"probe":"p3","name":"p3","c":"map","tag":"zero","phys":"0x0","ret":"0x0","errno":35,"addr":"0x2117B0000"}
+  {"probe":"p3","name":"p3","c":"done"}

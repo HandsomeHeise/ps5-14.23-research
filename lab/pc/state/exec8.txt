@@ -1,0 +1,9 @@
+[p3] running exec8 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"boot","pid":292}
+  [udp] {"probe":"p3","name":"exec","c":"target","addr":"0x900A17000","before":"0xB0FC300001337B8"}
+  [udp] {"probe":"p3","name":"exec","c":"readback","v":"0xB0FC300001337B8","ok":true}
+  [udp] {"probe":"p3","name":"exec","c":"pre_exec","addr":"0x900A17000"}
+  {"probe":"p3","name":"exec","c":"boot","pid":292}
+  {"probe":"p3","name":"exec","c":"target","addr":"0x900A17000","before":"0xB0FC300001337B8"}
+  {"probe":"p3","name":"exec","c":"readback","v":"0xB0FC300001337B8","ok":true}
+  {"probe":"p3","name":"exec","c":"pre_exec","addr":"0x900A17000"}

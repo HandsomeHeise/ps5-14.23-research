@@ -1,0 +1,21 @@
+[p3] running exec10 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"exec","c":"jit","cret":0,"base":"0x313","rwmap":0,"rw":"0x904F38000","rxmap":0,"rx":"0x904F38000","mainfd":50}
+  [udp] {"probe":"p3","name":"exec","c":"sc_written","entry":"0x904F38200","len":32,"counter":"0x2002A0180","stop":"0x2002A4A20"}
+  [udp] {"probe":"p3","name":"exec","c":"sc_readback","v":"0x2002A0180B848"}
+  [udp] {"probe":"p3","name":"exec","c":"pre_pthread_create"}
+  [udp] {"probe":"p3","name":"exec","c":"pthread_create","ok":true,"ret":0,"handle":"0x88152DAC0"}
+  {"probe":"p3","name":"exec","c":"boot","pid":126}
+  {"probe":"p3","name":"exec","c":"jit","cret":0,"base":"0x313","rwmap":0,"rw":"0x904F38000","rxmap":0,"rx":"0x904F38000","mainfd":50}
+  {"probe":"p3","name":"exec","c":"sc_written","entry":"0x904F38200","len":32,"counter":"0x2002A0180","stop":"0x2002A4A20"}
+  {"probe":"p3","name":"exec","c":"sc_readback","v":"0x2002A0180B848"}
+  {"probe":"p3","name":"exec","c":"pre_pthread_create"}
+  {"probe":"p3","name":"exec","c":"pthread_create","ok":true,"ret":0,"handle":"0x88152DAC0"}
+  [udp] {"probe":"p3","name":"exec","c":"after_300ms","count":131720026}
+  {"probe":"p3","name":"exec","c":"after_300ms","count":131720026}
+  [udp] {"probe":"p3","name":"exec","c":"after_stop","count":131744080,"delta":24054}
+  [udp] {"probe":"p3","name":"exec","c":"pthread_join","ok":true,"ret":0}
+  [udp] {"probe":"p3","name":"exec","c":"done"}
+  {"probe":"p3","name":"exec","c":"after_stop","count":131744080,"delta":24054}
+  {"probe":"p3","name":"exec","c":"pthread_join","ok":true,"ret":0}
+  {"probe":"p3","name":"exec","c":"done"}

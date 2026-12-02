@@ -1,0 +1,25 @@
+[p3] running misc1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"misc","c":"boot","pid":143}
+  [udp] {"probe":"p3","name":"misc","c":"info_swapped","h":"0x2001","ret":-1,"errno":14,"name":""}
+  [udp] {"probe":"p3","name":"misc","c":"info3","h":"0x2001","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"misc","c":"info_swapped","h":"0x2","ret":-1,"errno":14,"name":""}
+  [udp] {"probe":"p3","name":"misc","c":"info3","h":"0x2","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x2001","name":"sceKernelMapDirectMemory","addr":"0x825C011A0"}
+  [udp] {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x11","name":"sceSysmoduleLoadModule","addr":"0x82B1080D0"}
+  [udp] {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x32","name":"sceVideoOutOpen","addr":"0x82F5B86C0"}
+  [udp] {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x33","name":"sceGnmSubmitCommandBuffers","addr":"0x835780F10"}
+  [udp] {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x35","name":"sceAudioOutOpen","addr":"0x81B6BCA40"}
+  [udp] {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x3C","name":"scePadOpen","addr":"0x83BBE5000"}
+  [udp] {"probe":"p3","name":"misc","c":"done"}
+  {"probe":"p3","name":"misc","c":"boot","pid":143}
+  {"probe":"p3","name":"misc","c":"info_swapped","h":"0x2001","ret":-1,"errno":14,"name":""}
+  {"probe":"p3","name":"misc","c":"info3","h":"0x2001","ret":-1,"errno":22}
+  {"probe":"p3","name":"misc","c":"info_swapped","h":"0x2","ret":-1,"errno":14,"name":""}
+  {"probe":"p3","name":"misc","c":"info3","h":"0x2","ret":-1,"errno":22}
+  {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x2001","name":"sceKernelMapDirectMemory","addr":"0x825C011A0"}
+  {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x11","name":"sceSysmoduleLoadModule","addr":"0x82B1080D0"}
+  {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x32","name":"sceVideoOutOpen","addr":"0x82F5B86C0"}
+  {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x33","name":"sceGnmSubmitCommandBuffers","addr":"0x835780F10"}
+  {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x35","name":"sceAudioOutOpen","addr":"0x81B6BCA40"}
+  {"probe":"p3","name":"misc","c":"dlsym_hit","h":"0x3C","name":"scePadOpen","addr":"0x83BBE5000"}
+  {"probe":"p3","name":"misc","c":"done"}

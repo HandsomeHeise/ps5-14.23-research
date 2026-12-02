@@ -1,0 +1,17 @@
+[p3] running base1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"base","c":"boot","eboot":"0x31658000"}
+  [udp] {"probe":"p3","name":"base","c":"map","start":"0x31658000","end":"0x319CC000","prot":5}
+  [udp] {"probe":"p3","name":"base","c":"at_base","addr":"0x31658000","q":["6365786562696C2F,2E666C652D646C2F,00000000312E6F73,0000000000000000,56415741E5894855,39061F358D4C5053,003905F81D8D4800,7300388CF9353B4C"]}
+  [udp] {"probe":"p3","name":"base","c":"at_gadget","addr":"0x31658060","q":["2E66660FEBED72FE,0000000000841F0F,48038B48F8C38348,FFF88348F474C085,8348EAEBD0FF0474,5D5F415E415B08C4"]}
+  [udp] {"probe":"p3","name":"base","c":"at_got","addr":"0x319F99C0","q":["0000000900000000,0000000000000000,0000000904A2C000,0000000904B30000"]}
+  [udp] {"probe":"p3","name":"base","c":"at_thread","addr":"0x319F9A38","q":["000000088102A040,0000000000000000"]}
+  [udp] {"probe":"p3","name":"base","c":"done"}
+  {"probe":"p3","name":"base","c":"boot","eboot":"0x31658000"}
+  {"probe":"p3","name":"base","c":"map","start":"0x31658000","end":"0x319CC000","prot":5}
+  {"probe":"p3","name":"base","c":"at_base","addr":"0x31658000","q":["6365786562696C2F,2E666C652D646C2F,00000000312E6F73,0000000000000000,56415741E5894855,39061F358D4C5053,003905F81D8D4800,7300388CF9353B4C"]}
+  {"probe":"p3","name":"base","c":"at_gadget","addr":"0x31658060","q":["2E66660FEBED72FE,0000000000841F0F,48038B48F8C38348,FFF88348F474C085,8348EAEBD0FF0474,5D5F415E415B08C4"]}
+  {"probe":"p3","name":"base","c":"at_got","addr":"0x319F99C0","q":["0000000900000000,0000000000000000,0000000904A2C000,0000000904B30000"]}
+  {"probe":"p3","name":"base","c":"at_thread","addr":"0x319F9A38","q":["000000088102A040,0000000000000000"]}
+  {"probe":"p3","name":"base","c":"done"}
+  [udp] {"probe":"noop","i":0,"pid":160}
+  [udp] {"probe":"noop","i":0,"pid":160}

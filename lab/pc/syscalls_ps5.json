@@ -1,0 +1,3617 @@
+[
+ {
+  "num": 0,
+  "hex": "0x0",
+  "name": "sys_syscall"
+ },
+ {
+  "num": 1,
+  "hex": "0x1",
+  "name": "sys_exit"
+ },
+ {
+  "num": 2,
+  "hex": "0x2",
+  "name": "sys_fork"
+ },
+ {
+  "num": 3,
+  "hex": "0x3",
+  "name": "sys_read"
+ },
+ {
+  "num": 4,
+  "hex": "0x4",
+  "name": "sys_write"
+ },
+ {
+  "num": 5,
+  "hex": "0x5",
+  "name": "sys_open"
+ },
+ {
+  "num": 6,
+  "hex": "0x6",
+  "name": "sys_close"
+ },
+ {
+  "num": 7,
+  "hex": "0x7",
+  "name": "sys_wait4"
+ },
+ {
+  "num": 8,
+  "hex": "0x8",
+  "name": "sys_compat.creat"
+ },
+ {
+  "num": 9,
+  "hex": "0x9",
+  "name": "sys_link"
+ },
+ {
+  "num": 10,
+  "hex": "0xA",
+  "name": "sys_unlink"
+ },
+ {
+  "num": 11,
+  "hex": "0xB",
+  "name": "sys_obs_execv"
+ },
+ {
+  "num": 12,
+  "hex": "0xC",
+  "name": "sys_chdir"
+ },
+ {
+  "num": 13,
+  "hex": "0xD",
+  "name": "sys_fchdir"
+ },
+ {
+  "num": 14,
+  "hex": "0xE",
+  "name": "sys_mknod"
+ },
+ {
+  "num": 15,
+  "hex": "0xF",
+  "name": "sys_chmod"
+ },
+ {
+  "num": 16,
+  "hex": "0x10",
+  "name": "sys_chown"
+ },
+ {
+  "num": 17,
+  "hex": "0x11",
+  "name": "sys_obsolete17"
+ },
+ {
+  "num": 18,
+  "hex": "0x12",
+  "name": "sys_compat4.getfsstat"
+ },
+ {
+  "num": 19,
+  "hex": "0x13",
+  "name": "sys_compat.lseek"
+ },
+ {
+  "num": 20,
+  "hex": "0x14",
+  "name": "sys_getpid"
+ },
+ {
+  "num": 21,
+  "hex": "0x15",
+  "name": "sys_mount"
+ },
+ {
+  "num": 22,
+  "hex": "0x16",
+  "name": "sys_unmount"
+ },
+ {
+  "num": 23,
+  "hex": "0x17",
+  "name": "sys_setuid"
+ },
+ {
+  "num": 24,
+  "hex": "0x18",
+  "name": "sys_getuid"
+ },
+ {
+  "num": 25,
+  "hex": "0x19",
+  "name": "sys_geteuid"
+ },
+ {
+  "num": 26,
+  "hex": "0x1A",
+  "name": "sys_ptrace"
+ },
+ {
+  "num": 27,
+  "hex": "0x1B",
+  "name": "sys_recvmsg"
+ },
+ {
+  "num": 28,
+  "hex": "0x1C",
+  "name": "sys_sendmsg"
+ },
+ {
+  "num": 29,
+  "hex": "0x1D",
+  "name": "sys_recvfrom"
+ },
+ {
+  "num": 30,
+  "hex": "0x1E",
+  "name": "sys_accept"
+ },
+ {
+  "num": 31,
+  "hex": "0x1F",
+  "name": "sys_getpeername"
+ },
+ {
+  "num": 32,
+  "hex": "0x20",
+  "name": "sys_getsockname"
+ },
+ {
+  "num": 33,
+  "hex": "0x21",
+  "name": "sys_access"
+ },
+ {
+  "num": 34,
+  "hex": "0x22",
+  "name": "sys_chflags"
+ },
+ {
+  "num": 35,
+  "hex": "0x23",
+  "name": "sys_fchflags"
+ },
+ {
+  "num": 36,
+  "hex": "0x24",
+  "name": "sys_sync"
+ },
+ {
+  "num": 37,
+  "hex": "0x25",
+  "name": "sys_kill"
+ },
+ {
+  "num": 38,
+  "hex": "0x26",
+  "name": "sys_compat.stat"
+ },
+ {
+  "num": 39,
+  "hex": "0x27",
+  "name": "sys_getppid"
+ },
+ {
+  "num": 40,
+  "hex": "0x28",
+  "name": "sys_compat.lstat"
+ },
+ {
+  "num": 41,
+  "hex": "0x29",
+  "name": "sys_dup"
+ },
+ {
+  "num": 42,
+  "hex": "0x2A",
+  "name": "sys_compat10.pipe"
+ },
+ {
+  "num": 43,
+  "hex": "0x2B",
+  "name": "sys_getegid"
+ },
+ {
+  "num": 44,
+  "hex": "0x2C",
+  "name": "sys_profil"
+ },
+ {
+  "num": 45,
+  "hex": "0x2D",
+  "name": "sys_ktrace"
+ },
+ {
+  "num": 46,
+  "hex": "0x2E",
+  "name": "sys_compat.sigaction"
+ },
+ {
+  "num": 47,
+  "hex": "0x2F",
+  "name": "sys_getgid"
+ },
+ {
+  "num": 48,
+  "hex": "0x30",
+  "name": "sys_compat.sigprocmask"
+ },
+ {
+  "num": 49,
+  "hex": "0x31",
+  "name": "sys_getlogin"
+ },
+ {
+  "num": 50,
+  "hex": "0x32",
+  "name": "sys_setlogin"
+ },
+ {
+  "num": 51,
+  "hex": "0x33",
+  "name": "sys_obsolete51"
+ },
+ {
+  "num": 52,
+  "hex": "0x34",
+  "name": "sys_compat.sigpending"
+ },
+ {
+  "num": 53,
+  "hex": "0x35",
+  "name": "sys_sigaltstack"
+ },
+ {
+  "num": 54,
+  "hex": "0x36",
+  "name": "sys_ioctl"
+ },
+ {
+  "num": 55,
+  "hex": "0x37",
+  "name": "sys_reboot"
+ },
+ {
+  "num": 56,
+  "hex": "0x38",
+  "name": "sys_revoke"
+ },
+ {
+  "num": 57,
+  "hex": "0x39",
+  "name": "sys_symlink"
+ },
+ {
+  "num": 58,
+  "hex": "0x3A",
+  "name": "sys_readlink"
+ },
+ {
+  "num": 59,
+  "hex": "0x3B",
+  "name": "sys_execve"
+ },
+ {
+  "num": 60,
+  "hex": "0x3C",
+  "name": "sys_umask"
+ },
+ {
+  "num": 61,
+  "hex": "0x3D",
+  "name": "sys_chroot"
+ },
+ {
+  "num": 62,
+  "hex": "0x3E",
+  "name": "sys_compat.fstat"
+ },
+ {
+  "num": 63,
+  "hex": "0x3F",
+  "name": "sys_compat.getkerninfo"
+ },
+ {
+  "num": 64,
+  "hex": "0x40",
+  "name": "sys_compat.getpagesize"
+ },
+ {
+  "num": 65,
+  "hex": "0x41",
+  "name": "sys_msync"
+ },
+ {
+  "num": 66,
+  "hex": "0x42",
+  "name": "sys_vfork"
+ },
+ {
+  "num": 67,
+  "hex": "0x43",
+  "name": "sys_obs_vread"
+ },
+ {
+  "num": 68,
+  "hex": "0x44",
+  "name": "sys_obs_vwrite"
+ },
+ {
+  "num": 69,
+  "hex": "0x45",
+  "name": "sys_sbrk"
+ },
+ {
+  "num": 70,
+  "hex": "0x46",
+  "name": "sys_sstk"
+ },
+ {
+  "num": 71,
+  "hex": "0x47",
+  "name": "sys_compat.mmap"
+ },
+ {
+  "num": 72,
+  "hex": "0x48",
+  "name": "sys_obsolete72"
+ },
+ {
+  "num": 73,
+  "hex": "0x49",
+  "name": "sys_munmap"
+ },
+ {
+  "num": 74,
+  "hex": "0x4A",
+  "name": "sys_mprotect"
+ },
+ {
+  "num": 75,
+  "hex": "0x4B",
+  "name": "sys_madvise"
+ },
+ {
+  "num": 76,
+  "hex": "0x4C",
+  "name": "sys_obs_vhangup"
+ },
+ {
+  "num": 77,
+  "hex": "0x4D",
+  "name": "sys_obs_vlimit"
+ },
+ {
+  "num": 78,
+  "hex": "0x4E",
+  "name": "sys_mincore"
+ },
+ {
+  "num": 79,
+  "hex": "0x4F",
+  "name": "sys_getgroups"
+ },
+ {
+  "num": 80,
+  "hex": "0x50",
+  "name": "sys_setgroups"
+ },
+ {
+  "num": 81,
+  "hex": "0x51",
+  "name": "sys_getpgrp"
+ },
+ {
+  "num": 82,
+  "hex": "0x52",
+  "name": "sys_setpgid"
+ },
+ {
+  "num": 83,
+  "hex": "0x53",
+  "name": "sys_setitimer"
+ },
+ {
+  "num": 84,
+  "hex": "0x54",
+  "name": "sys_compat.wait"
+ },
+ {
+  "num": 85,
+  "hex": "0x55",
+  "name": "sys_swapon"
+ },
+ {
+  "num": 86,
+  "hex": "0x56",
+  "name": "sys_getitimer"
+ },
+ {
+  "num": 87,
+  "hex": "0x57",
+  "name": "sys_compat.gethostname"
+ },
+ {
+  "num": 88,
+  "hex": "0x58",
+  "name": "sys_compat.sethostname"
+ },
+ {
+  "num": 89,
+  "hex": "0x59",
+  "name": "sys_getdtablesize"
+ },
+ {
+  "num": 90,
+  "hex": "0x5A",
+  "name": "sys_dup2"
+ },
+ {
+  "num": 91,
+  "hex": "0x5B",
+  "name": "sys_number91"
+ },
+ {
+  "num": 92,
+  "hex": "0x5C",
+  "name": "sys_fcntl"
+ },
+ {
+  "num": 93,
+  "hex": "0x5D",
+  "name": "sys_select"
+ },
+ {
+  "num": 94,
+  "hex": "0x5E",
+  "name": "sys_number94"
+ },
+ {
+  "num": 95,
+  "hex": "0x5F",
+  "name": "sys_fsync"
+ },
+ {
+  "num": 96,
+  "hex": "0x60",
+  "name": "sys_setpriority"
+ },
+ {
+  "num": 97,
+  "hex": "0x61",
+  "name": "sys_socket"
+ },
+ {
+  "num": 98,
+  "hex": "0x62",
+  "name": "sys_connect"
+ },
+ {
+  "num": 99,
+  "hex": "0x63",
+  "name": "sys_netcontrol"
+ },
+ {
+  "num": 100,
+  "hex": "0x64",
+  "name": "sys_getpriority"
+ },
+ {
+  "num": 101,
+  "hex": "0x65",
+  "name": "sys_netabort"
+ },
+ {
+  "num": 102,
+  "hex": "0x66",
+  "name": "sys_netgetsockinfo"
+ },
+ {
+  "num": 103,
+  "hex": "0x67",
+  "name": "sys_compat.sigreturn"
+ },
+ {
+  "num": 104,
+  "hex": "0x68",
+  "name": "sys_bind"
+ },
+ {
+  "num": 105,
+  "hex": "0x69",
+  "name": "sys_setsockopt"
+ },
+ {
+  "num": 106,
+  "hex": "0x6A",
+  "name": "sys_listen"
+ },
+ {
+  "num": 107,
+  "hex": "0x6B",
+  "name": "sys_obs_vtimes"
+ },
+ {
+  "num": 108,
+  "hex": "0x6C",
+  "name": "sys_compat.sigvec"
+ },
+ {
+  "num": 109,
+  "hex": "0x6D",
+  "name": "sys_compat.sigblock"
+ },
+ {
+  "num": 110,
+  "hex": "0x6E",
+  "name": "sys_compat.sigsetmask"
+ },
+ {
+  "num": 111,
+  "hex": "0x6F",
+  "name": "sys_compat.sigsuspend"
+ },
+ {
+  "num": 112,
+  "hex": "0x70",
+  "name": "sys_compat.sigstack"
+ },
+ {
+  "num": 113,
+  "hex": "0x71",
+  "name": "sys_socketex"
+ },
+ {
+  "num": 114,
+  "hex": "0x72",
+  "name": "sys_socketclose"
+ },
+ {
+  "num": 115,
+  "hex": "0x73",
+  "name": "sys_obs_vtrace"
+ },
+ {
+  "num": 116,
+  "hex": "0x74",
+  "name": "sys_gettimeofday"
+ },
+ {
+  "num": 117,
+  "hex": "0x75",
+  "name": "sys_getrusage"
+ },
+ {
+  "num": 118,
+  "hex": "0x76",
+  "name": "sys_getsockopt"
+ },
+ {
+  "num": 119,
+  "hex": "0x77",
+  "name": "sys_number119"
+ },
+ {
+  "num": 120,
+  "hex": "0x78",
+  "name": "sys_readv"
+ },
+ {
+  "num": 121,
+  "hex": "0x79",
+  "name": "sys_writev"
+ },
+ {
+  "num": 122,
+  "hex": "0x7A",
+  "name": "sys_settimeofday"
+ },
+ {
+  "num": 123,
+  "hex": "0x7B",
+  "name": "sys_fchown"
+ },
+ {
+  "num": 124,
+  "hex": "0x7C",
+  "name": "sys_fchmod"
+ },
+ {
+  "num": 125,
+  "hex": "0x7D",
+  "name": "sys_netgetiflist"
+ },
+ {
+  "num": 126,
+  "hex": "0x7E",
+  "name": "sys_setreuid"
+ },
+ {
+  "num": 127,
+  "hex": "0x7F",
+  "name": "sys_setregid"
+ },
+ {
+  "num": 128,
+  "hex": "0x80",
+  "name": "sys_rename"
+ },
+ {
+  "num": 129,
+  "hex": "0x81",
+  "name": "sys_compat.truncate"
+ },
+ {
+  "num": 130,
+  "hex": "0x82",
+  "name": "sys_compat.ftruncate"
+ },
+ {
+  "num": 131,
+  "hex": "0x83",
+  "name": "sys_flock"
+ },
+ {
+  "num": 132,
+  "hex": "0x84",
+  "name": "sys_mkfifo"
+ },
+ {
+  "num": 133,
+  "hex": "0x85",
+  "name": "sys_sendto"
+ },
+ {
+  "num": 134,
+  "hex": "0x86",
+  "name": "sys_shutdown"
+ },
+ {
+  "num": 135,
+  "hex": "0x87",
+  "name": "sys_socketpair"
+ },
+ {
+  "num": 136,
+  "hex": "0x88",
+  "name": "sys_mkdir"
+ },
+ {
+  "num": 137,
+  "hex": "0x89",
+  "name": "sys_rmdir"
+ },
+ {
+  "num": 138,
+  "hex": "0x8A",
+  "name": "sys_utimes"
+ },
+ {
+  "num": 139,
+  "hex": "0x8B",
+  "name": "sys_obs_4.2"
+ },
+ {
+  "num": 140,
+  "hex": "0x8C",
+  "name": "sys_adjtime"
+ },
+ {
+  "num": 141,
+  "hex": "0x8D",
+  "name": "sys_kqueueex"
+ },
+ {
+  "num": 142,
+  "hex": "0x8E",
+  "name": "sys_compat.gethostid"
+ },
+ {
+  "num": 143,
+  "hex": "0x8F",
+  "name": "sys_compat.sethostid"
+ },
+ {
+  "num": 144,
+  "hex": "0x90",
+  "name": "sys_compat.getrlimit"
+ },
+ {
+  "num": 145,
+  "hex": "0x91",
+  "name": "sys_compat.setrlimit"
+ },
+ {
+  "num": 146,
+  "hex": "0x92",
+  "name": "sys_compat.killpg"
+ },
+ {
+  "num": 147,
+  "hex": "0x93",
+  "name": "sys_setsid"
+ },
+ {
+  "num": 148,
+  "hex": "0x94",
+  "name": "sys_obsolete148"
+ },
+ {
+  "num": 149,
+  "hex": "0x95",
+  "name": "sys_compat.quota"
+ },
+ {
+  "num": 150,
+  "hex": "0x96",
+  "name": "sys_compat.getsockname"
+ },
+ {
+  "num": 151,
+  "hex": "0x97",
+  "name": "sys_number151"
+ },
+ {
+  "num": 152,
+  "hex": "0x98",
+  "name": "sys_number152"
+ },
+ {
+  "num": 153,
+  "hex": "0x99",
+  "name": "sys_number153"
+ },
+ {
+  "num": 154,
+  "hex": "0x9A",
+  "name": "sys_nlm_syscall"
+ },
+ {
+  "num": 155,
+  "hex": "0x9B",
+  "name": "sys_nfssvc"
+ },
+ {
+  "num": 156,
+  "hex": "0x9C",
+  "name": "sys_compat.getdirentries"
+ },
+ {
+  "num": 157,
+  "hex": "0x9D",
+  "name": "sys_compat4.statfs"
+ },
+ {
+  "num": 158,
+  "hex": "0x9E",
+  "name": "sys_compat4.fstatfs"
+ },
+ {
+  "num": 159,
+  "hex": "0x9F",
+  "name": "sys_number159"
+ },
+ {
+  "num": 160,
+  "hex": "0xA0",
+  "name": "sys_obsolete160"
+ },
+ {
+  "num": 161,
+  "hex": "0xA1",
+  "name": "sys_obsolete161"
+ },
+ {
+  "num": 162,
+  "hex": "0xA2",
+  "name": "sys_compat4.getdomainname"
+ },
+ {
+  "num": 163,
+  "hex": "0xA3",
+  "name": "sys_compat4.setdomainname"
+ },
+ {
+  "num": 164,
+  "hex": "0xA4",
+  "name": "sys_compat4.uname"
+ },
+ {
+  "num": 165,
+  "hex": "0xA5",
+  "name": "sys_sysarch"
+ },
+ {
+  "num": 166,
+  "hex": "0xA6",
+  "name": "sys_rtprio"
+ },
+ {
+  "num": 167,
+  "hex": "0xA7",
+  "name": "sys_number167"
+ },
+ {
+  "num": 168,
+  "hex": "0xA8",
+  "name": "sys_number168"
+ },
+ {
+  "num": 169,
+  "hex": "0xA9",
+  "name": "sys_semsys"
+ },
+ {
+  "num": 170,
+  "hex": "0xAA",
+  "name": "sys_msgsys"
+ },
+ {
+  "num": 171,
+  "hex": "0xAB",
+  "name": "sys_shmsys"
+ },
+ {
+  "num": 172,
+  "hex": "0xAC",
+  "name": "sys_number172"
+ },
+ {
+  "num": 173,
+  "hex": "0xAD",
+  "name": "sys_compat6.pread"
+ },
+ {
+  "num": 174,
+  "hex": "0xAE",
+  "name": "sys_compat6.pwrite"
+ },
+ {
+  "num": 175,
+  "hex": "0xAF",
+  "name": "sys_obsolete175"
+ },
+ {
+  "num": 176,
+  "hex": "0xB0",
+  "name": "sys_obsolete176"
+ },
+ {
+  "num": 177,
+  "hex": "0xB1",
+  "name": "sys_number177"
+ },
+ {
+  "num": 178,
+  "hex": "0xB2",
+  "name": "sys_number178"
+ },
+ {
+  "num": 179,
+  "hex": "0xB3",
+  "name": "sys_number179"
+ },
+ {
+  "num": 180,
+  "hex": "0xB4",
+  "name": "sys_number180"
+ },
+ {
+  "num": 181,
+  "hex": "0xB5",
+  "name": "sys_setgid"
+ },
+ {
+  "num": 182,
+  "hex": "0xB6",
+  "name": "sys_setegid"
+ },
+ {
+  "num": 183,
+  "hex": "0xB7",
+  "name": "sys_seteuid"
+ },
+ {
+  "num": 184,
+  "hex": "0xB8",
+  "name": "sys_number184"
+ },
+ {
+  "num": 185,
+  "hex": "0xB9",
+  "name": "sys_number185"
+ },
+ {
+  "num": 186,
+  "hex": "0xBA",
+  "name": "sys_number186"
+ },
+ {
+  "num": 187,
+  "hex": "0xBB",
+  "name": "sys_number187"
+ },
+ {
+  "num": 188,
+  "hex": "0xBC",
+  "name": "sys_stat"
+ },
+ {
+  "num": 189,
+  "hex": "0xBD",
+  "name": "sys_fstat"
+ },
+ {
+  "num": 190,
+  "hex": "0xBE",
+  "name": "sys_lstat"
+ },
+ {
+  "num": 191,
+  "hex": "0xBF",
+  "name": "sys_pathconf"
+ },
+ {
+  "num": 192,
+  "hex": "0xC0",
+  "name": "sys_fpathconf"
+ },
+ {
+  "num": 193,
+  "hex": "0xC1",
+  "name": "sys_number193"
+ },
+ {
+  "num": 194,
+  "hex": "0xC2",
+  "name": "sys_getrlimit"
+ },
+ {
+  "num": 195,
+  "hex": "0xC3",
+  "name": "sys_setrlimit"
+ },
+ {
+  "num": 196,
+  "hex": "0xC4",
+  "name": "sys_getdirentries"
+ },
+ {
+  "num": 197,
+  "hex": "0xC5",
+  "name": "sys_compat6.mmap"
+ },
+ {
+  "num": 198,
+  "hex": "0xC6",
+  "name": "sys___syscall"
+ },
+ {
+  "num": 199,
+  "hex": "0xC7",
+  "name": "sys_compat6.lseek"
+ },
+ {
+  "num": 200,
+  "hex": "0xC8",
+  "name": "sys_compat6.truncate"
+ },
+ {
+  "num": 201,
+  "hex": "0xC9",
+  "name": "sys_compat6.ftruncate"
+ },
+ {
+  "num": 202,
+  "hex": "0xCA",
+  "name": "sys___sysctl"
+ },
+ {
+  "num": 203,
+  "hex": "0xCB",
+  "name": "sys_mlock"
+ },
+ {
+  "num": 204,
+  "hex": "0xCC",
+  "name": "sys_munlock"
+ },
+ {
+  "num": 205,
+  "hex": "0xCD",
+  "name": "sys_obsolete205"
+ },
+ {
+  "num": 206,
+  "hex": "0xCE",
+  "name": "sys_futimes"
+ },
+ {
+  "num": 207,
+  "hex": "0xCF",
+  "name": "sys_getpgid"
+ },
+ {
+  "num": 208,
+  "hex": "0xD0",
+  "name": "sys_number208"
+ },
+ {
+  "num": 209,
+  "hex": "0xD1",
+  "name": "sys_poll"
+ },
+ {
+  "num": 210,
+  "hex": "0xD2",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 211,
+  "hex": "0xD3",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 212,
+  "hex": "0xD4",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 213,
+  "hex": "0xD5",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 214,
+  "hex": "0xD6",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 215,
+  "hex": "0xD7",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 216,
+  "hex": "0xD8",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 217,
+  "hex": "0xD9",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 218,
+  "hex": "0xDA",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 219,
+  "hex": "0xDB",
+  "name": "sys_lkmnosys"
+ },
+ {
+  "num": 220,
+  "hex": "0xDC",
+  "name": "sys_compat7.__semctl"
+ },
+ {
+  "num": 221,
+  "hex": "0xDD",
+  "name": "sys_semget"
+ },
+ {
+  "num": 222,
+  "hex": "0xDE",
+  "name": "sys_semop"
+ },
+ {
+  "num": 223,
+  "hex": "0xDF",
+  "name": "sys_number223"
+ },
+ {
+  "num": 224,
+  "hex": "0xE0",
+  "name": "sys_compat7.msgctl"
+ },
+ {
+  "num": 225,
+  "hex": "0xE1",
+  "name": "sys_msgget"
+ },
+ {
+  "num": 226,
+  "hex": "0xE2",
+  "name": "sys_msgsnd"
+ },
+ {
+  "num": 227,
+  "hex": "0xE3",
+  "name": "sys_msgrcv"
+ },
+ {
+  "num": 228,
+  "hex": "0xE4",
+  "name": "sys_shmat"
+ },
+ {
+  "num": 229,
+  "hex": "0xE5",
+  "name": "sys_compat7.shmctl"
+ },
+ {
+  "num": 230,
+  "hex": "0xE6",
+  "name": "sys_shmdt"
+ },
+ {
+  "num": 231,
+  "hex": "0xE7",
+  "name": "sys_shmget"
+ },
+ {
+  "num": 232,
+  "hex": "0xE8",
+  "name": "sys_clock_gettime"
+ },
+ {
+  "num": 233,
+  "hex": "0xE9",
+  "name": "sys_clock_settime"
+ },
+ {
+  "num": 234,
+  "hex": "0xEA",
+  "name": "sys_clock_getres"
+ },
+ {
+  "num": 235,
+  "hex": "0xEB",
+  "name": "sys_ktimer_create"
+ },
+ {
+  "num": 236,
+  "hex": "0xEC",
+  "name": "sys_ktimer_delete"
+ },
+ {
+  "num": 237,
+  "hex": "0xED",
+  "name": "sys_ktimer_settime"
+ },
+ {
+  "num": 238,
+  "hex": "0xEE",
+  "name": "sys_ktimer_gettime"
+ },
+ {
+  "num": 239,
+  "hex": "0xEF",
+  "name": "sys_ktimer_getoverrun"
+ },
+ {
+  "num": 240,
+  "hex": "0xF0",
+  "name": "sys_nanosleep"
+ },
+ {
+  "num": 241,
+  "hex": "0xF1",
+  "name": "sys_ffclock_getcounter"
+ },
+ {
+  "num": 242,
+  "hex": "0xF2",
+  "name": "sys_ffclock_setestimate"
+ },
+ {
+  "num": 243,
+  "hex": "0xF3",
+  "name": "sys_ffclock_getestimate"
+ },
+ {
+  "num": 244,
+  "hex": "0xF4",
+  "name": "sys_number244"
+ },
+ {
+  "num": 245,
+  "hex": "0xF5",
+  "name": "sys_number245"
+ },
+ {
+  "num": 246,
+  "hex": "0xF6",
+  "name": "sys_number246"
+ },
+ {
+  "num": 247,
+  "hex": "0xF7",
+  "name": "sys_clock_getcpuclockid2"
+ },
+ {
+  "num": 248,
+  "hex": "0xF8",
+  "name": "sys_obsolete248"
+ },
+ {
+  "num": 249,
+  "hex": "0xF9",
+  "name": "sys_number249"
+ },
+ {
+  "num": 250,
+  "hex": "0xFA",
+  "name": "sys_minherit"
+ },
+ {
+  "num": 251,
+  "hex": "0xFB",
+  "name": "sys_rfork"
+ },
+ {
+  "num": 252,
+  "hex": "0xFC",
+  "name": "sys_obsolete252"
+ },
+ {
+  "num": 253,
+  "hex": "0xFD",
+  "name": "sys_issetugid"
+ },
+ {
+  "num": 254,
+  "hex": "0xFE",
+  "name": "sys_lchown"
+ },
+ {
+  "num": 255,
+  "hex": "0xFF",
+  "name": "sys_aio_read"
+ },
+ {
+  "num": 256,
+  "hex": "0x100",
+  "name": "sys_aio_write"
+ },
+ {
+  "num": 257,
+  "hex": "0x101",
+  "name": "sys_obsolete257"
+ },
+ {
+  "num": 258,
+  "hex": "0x102",
+  "name": "sys_number258"
+ },
+ {
+  "num": 259,
+  "hex": "0x103",
+  "name": "sys_number259"
+ },
+ {
+  "num": 260,
+  "hex": "0x104",
+  "name": "sys_number260"
+ },
+ {
+  "num": 261,
+  "hex": "0x105",
+  "name": "sys_number261"
+ },
+ {
+  "num": 262,
+  "hex": "0x106",
+  "name": "sys_number262"
+ },
+ {
+  "num": 263,
+  "hex": "0x107",
+  "name": "sys_number263"
+ },
+ {
+  "num": 264,
+  "hex": "0x108",
+  "name": "sys_number264"
+ },
+ {
+  "num": 265,
+  "hex": "0x109",
+  "name": "sys_number265"
+ },
+ {
+  "num": 266,
+  "hex": "0x10A",
+  "name": "sys_number266"
+ },
+ {
+  "num": 267,
+  "hex": "0x10B",
+  "name": "sys_number267"
+ },
+ {
+  "num": 268,
+  "hex": "0x10C",
+  "name": "sys_number268"
+ },
+ {
+  "num": 269,
+  "hex": "0x10D",
+  "name": "sys_number269"
+ },
+ {
+  "num": 270,
+  "hex": "0x10E",
+  "name": "sys_number270"
+ },
+ {
+  "num": 271,
+  "hex": "0x10F",
+  "name": "sys_number271"
+ },
+ {
+  "num": 272,
+  "hex": "0x110",
+  "name": "sys_getdents"
+ },
+ {
+  "num": 273,
+  "hex": "0x111",
+  "name": "sys_number273"
+ },
+ {
+  "num": 274,
+  "hex": "0x112",
+  "name": "sys_lchmod"
+ },
+ {
+  "num": 275,
+  "hex": "0x113",
+  "name": "sys_netbsd_lchown"
+ },
+ {
+  "num": 276,
+  "hex": "0x114",
+  "name": "sys_lutimes"
+ },
+ {
+  "num": 277,
+  "hex": "0x115",
+  "name": "sys_netbsd_msync"
+ },
+ {
+  "num": 278,
+  "hex": "0x116",
+  "name": "sys_obsolete278"
+ },
+ {
+  "num": 279,
+  "hex": "0x117",
+  "name": "sys_obsolete279"
+ },
+ {
+  "num": 280,
+  "hex": "0x118",
+  "name": "sys_obsolete280"
+ },
+ {
+  "num": 281,
+  "hex": "0x119",
+  "name": "sys_number281"
+ },
+ {
+  "num": 282,
+  "hex": "0x11A",
+  "name": "sys_number282"
+ },
+ {
+  "num": 283,
+  "hex": "0x11B",
+  "name": "sys_number283"
+ },
+ {
+  "num": 284,
+  "hex": "0x11C",
+  "name": "sys_number284"
+ },
+ {
+  "num": 285,
+  "hex": "0x11D",
+  "name": "sys_number285"
+ },
+ {
+  "num": 286,
+  "hex": "0x11E",
+  "name": "sys_number286"
+ },
+ {
+  "num": 287,
+  "hex": "0x11F",
+  "name": "sys_number287"
+ },
+ {
+  "num": 288,
+  "hex": "0x120",
+  "name": "sys_number288"
+ },
+ {
+  "num": 289,
+  "hex": "0x121",
+  "name": "sys_preadv"
+ },
+ {
+  "num": 290,
+  "hex": "0x122",
+  "name": "sys_pwritev"
+ },
+ {
+  "num": 291,
+  "hex": "0x123",
+  "name": "sys_number291"
+ },
+ {
+  "num": 292,
+  "hex": "0x124",
+  "name": "sys_number292"
+ },
+ {
+  "num": 293,
+  "hex": "0x125",
+  "name": "sys_number293"
+ },
+ {
+  "num": 294,
+  "hex": "0x126",
+  "name": "sys_number294"
+ },
+ {
+  "num": 295,
+  "hex": "0x127",
+  "name": "sys_number295"
+ },
+ {
+  "num": 296,
+  "hex": "0x128",
+  "name": "sys_number296"
+ },
+ {
+  "num": 297,
+  "hex": "0x129",
+  "name": "sys_compat4.fhstatfs"
+ },
+ {
+  "num": 298,
+  "hex": "0x12A",
+  "name": "sys_obsolete298"
+ },
+ {
+  "num": 299,
+  "hex": "0x12B",
+  "name": "sys_obsolete299"
+ },
+ {
+  "num": 300,
+  "hex": "0x12C",
+  "name": "sys_obsolete300"
+ },
+ {
+  "num": 301,
+  "hex": "0x12D",
+  "name": "sys_obsolete301"
+ },
+ {
+  "num": 302,
+  "hex": "0x12E",
+  "name": "sys_obsolete302"
+ },
+ {
+  "num": 303,
+  "hex": "0x12F",
+  "name": "sys_obsolete303"
+ },
+ {
+  "num": 304,
+  "hex": "0x130",
+  "name": "sys_kldload"
+ },
+ {
+  "num": 305,
+  "hex": "0x131",
+  "name": "sys_kldunload"
+ },
+ {
+  "num": 306,
+  "hex": "0x132",
+  "name": "sys_kldfind"
+ },
+ {
+  "num": 307,
+  "hex": "0x133",
+  "name": "sys_kldnext"
+ },
+ {
+  "num": 308,
+  "hex": "0x134",
+  "name": "sys_kldstat"
+ },
+ {
+  "num": 309,
+  "hex": "0x135",
+  "name": "sys_kldfirstmod"
+ },
+ {
+  "num": 310,
+  "hex": "0x136",
+  "name": "sys_getsid"
+ },
+ {
+  "num": 311,
+  "hex": "0x137",
+  "name": "sys_setresuid"
+ },
+ {
+  "num": 312,
+  "hex": "0x138",
+  "name": "sys_setresgid"
+ },
+ {
+  "num": 313,
+  "hex": "0x139",
+  "name": "sys_obs_signanosleep"
+ },
+ {
+  "num": 314,
+  "hex": "0x13A",
+  "name": "sys_aio_return"
+ },
+ {
+  "num": 315,
+  "hex": "0x13B",
+  "name": "sys_aio_suspend"
+ },
+ {
+  "num": 316,
+  "hex": "0x13C",
+  "name": "sys_aio_cancel"
+ },
+ {
+  "num": 317,
+  "hex": "0x13D",
+  "name": "sys_aio_error"
+ },
+ {
+  "num": 318,
+  "hex": "0x13E",
+  "name": "sys_compat6.aio_read"
+ },
+ {
+  "num": 319,
+  "hex": "0x13F",
+  "name": "sys_compat6.aio_write"
+ },
+ {
+  "num": 320,
+  "hex": "0x140",
+  "name": "sys_compat6.lio_listio"
+ },
+ {
+  "num": 321,
+  "hex": "0x141",
+  "name": "sys_yield"
+ },
+ {
+  "num": 322,
+  "hex": "0x142",
+  "name": "sys_obs_thr_sleep"
+ },
+ {
+  "num": 323,
+  "hex": "0x143",
+  "name": "sys_obs_thr_wakeup"
+ },
+ {
+  "num": 324,
+  "hex": "0x144",
+  "name": "sys_mlockall"
+ },
+ {
+  "num": 325,
+  "hex": "0x145",
+  "name": "sys_munlockall"
+ },
+ {
+  "num": 326,
+  "hex": "0x146",
+  "name": "sys___getcwd"
+ },
+ {
+  "num": 327,
+  "hex": "0x147",
+  "name": "sys_sched_setparam"
+ },
+ {
+  "num": 328,
+  "hex": "0x148",
+  "name": "sys_sched_getparam"
+ },
+ {
+  "num": 329,
+  "hex": "0x149",
+  "name": "sys_sched_setscheduler"
+ },
+ {
+  "num": 330,
+  "hex": "0x14A",
+  "name": "sys_sched_getscheduler"
+ },
+ {
+  "num": 331,
+  "hex": "0x14B",
+  "name": "sys_sched_yield"
+ },
+ {
+  "num": 332,
+  "hex": "0x14C",
+  "name": "sys_sched_get_priority_max"
+ },
+ {
+  "num": 333,
+  "hex": "0x14D",
+  "name": "sys_sched_get_priority_min"
+ },
+ {
+  "num": 334,
+  "hex": "0x14E",
+  "name": "sys_sched_rr_get_interval"
+ },
+ {
+  "num": 335,
+  "hex": "0x14F",
+  "name": "sys_utrace"
+ },
+ {
+  "num": 336,
+  "hex": "0x150",
+  "name": "sys_compat4.sendfile"
+ },
+ {
+  "num": 337,
+  "hex": "0x151",
+  "name": "sys_kldsym"
+ },
+ {
+  "num": 338,
+  "hex": "0x152",
+  "name": "sys_obsolete338"
+ },
+ {
+  "num": 339,
+  "hex": "0x153",
+  "name": "sys_nnpfs_syscall"
+ },
+ {
+  "num": 340,
+  "hex": "0x154",
+  "name": "sys_sigprocmask"
+ },
+ {
+  "num": 341,
+  "hex": "0x155",
+  "name": "sys_sigsuspend"
+ },
+ {
+  "num": 342,
+  "hex": "0x156",
+  "name": "sys_compat4.sigaction"
+ },
+ {
+  "num": 343,
+  "hex": "0x157",
+  "name": "sys_sigpending"
+ },
+ {
+  "num": 344,
+  "hex": "0x158",
+  "name": "sys_compat4.sigreturn"
+ },
+ {
+  "num": 345,
+  "hex": "0x159",
+  "name": "sys_sigtimedwait"
+ },
+ {
+  "num": 346,
+  "hex": "0x15A",
+  "name": "sys_sigwaitinfo"
+ },
+ {
+  "num": 347,
+  "hex": "0x15B",
+  "name": "sys_obsolete347"
+ },
+ {
+  "num": 348,
+  "hex": "0x15C",
+  "name": "sys_obsolete348"
+ },
+ {
+  "num": 349,
+  "hex": "0x15D",
+  "name": "sys_obsolete349"
+ },
+ {
+  "num": 350,
+  "hex": "0x15E",
+  "name": "sys_obsolete350"
+ },
+ {
+  "num": 351,
+  "hex": "0x15F",
+  "name": "sys_obsolete351"
+ },
+ {
+  "num": 352,
+  "hex": "0x160",
+  "name": "sys_obsolete352"
+ },
+ {
+  "num": 353,
+  "hex": "0x161",
+  "name": "sys_obsolete353"
+ },
+ {
+  "num": 354,
+  "hex": "0x162",
+  "name": "sys_obsolete354"
+ },
+ {
+  "num": 355,
+  "hex": "0x163",
+  "name": "sys_obsolete355"
+ },
+ {
+  "num": 356,
+  "hex": "0x164",
+  "name": "sys_obsolete356"
+ },
+ {
+  "num": 357,
+  "hex": "0x165",
+  "name": "sys_obsolete357"
+ },
+ {
+  "num": 358,
+  "hex": "0x166",
+  "name": "sys_obsolete358"
+ },
+ {
+  "num": 359,
+  "hex": "0x167",
+  "name": "sys_aio_waitcomplete"
+ },
+ {
+  "num": 360,
+  "hex": "0x168",
+  "name": "sys_getresuid"
+ },
+ {
+  "num": 361,
+  "hex": "0x169",
+  "name": "sys_getresgid"
+ },
+ {
+  "num": 362,
+  "hex": "0x16A",
+  "name": "sys_kqueue"
+ },
+ {
+  "num": 363,
+  "hex": "0x16B",
+  "name": "sys_kevent"
+ },
+ {
+  "num": 364,
+  "hex": "0x16C",
+  "name": "sys_number364"
+ },
+ {
+  "num": 365,
+  "hex": "0x16D",
+  "name": "sys_number365"
+ },
+ {
+  "num": 366,
+  "hex": "0x16E",
+  "name": "sys_number366"
+ },
+ {
+  "num": 367,
+  "hex": "0x16F",
+  "name": "sys_number367"
+ },
+ {
+  "num": 368,
+  "hex": "0x170",
+  "name": "sys_number368"
+ },
+ {
+  "num": 369,
+  "hex": "0x171",
+  "name": "sys_number369"
+ },
+ {
+  "num": 370,
+  "hex": "0x172",
+  "name": "sys_number370"
+ },
+ {
+  "num": 371,
+  "hex": "0x173",
+  "name": "sys_obsolete371"
+ },
+ {
+  "num": 372,
+  "hex": "0x174",
+  "name": "sys_obsolete372"
+ },
+ {
+  "num": 373,
+  "hex": "0x175",
+  "name": "sys_obsolete373"
+ },
+ {
+  "num": 374,
+  "hex": "0x176",
+  "name": "sys___setugid"
+ },
+ {
+  "num": 375,
+  "hex": "0x177",
+  "name": "sys_number375"
+ },
+ {
+  "num": 376,
+  "hex": "0x178",
+  "name": "sys_obsolete376"
+ },
+ {
+  "num": 377,
+  "hex": "0x179",
+  "name": "sys_afs3_syscall"
+ },
+ {
+  "num": 378,
+  "hex": "0x17A",
+  "name": "sys_nmount"
+ },
+ {
+  "num": 379,
+  "hex": "0x17B",
+  "name": "sys_mtypeprotect"
+ },
+ {
+  "num": 380,
+  "hex": "0x17C",
+  "name": "sys_number380"
+ },
+ {
+  "num": 381,
+  "hex": "0x17D",
+  "name": "sys_number381"
+ },
+ {
+  "num": 382,
+  "hex": "0x17E",
+  "name": "sys_number382"
+ },
+ {
+  "num": 383,
+  "hex": "0x17F",
+  "name": "sys_number383"
+ },
+ {
+  "num": 384,
+  "hex": "0x180",
+  "name": "sys___mac_get_proc"
+ },
+ {
+  "num": 385,
+  "hex": "0x181",
+  "name": "sys___mac_set_proc"
+ },
+ {
+  "num": 386,
+  "hex": "0x182",
+  "name": "sys___mac_get_fd"
+ },
+ {
+  "num": 387,
+  "hex": "0x183",
+  "name": "sys___mac_get_file"
+ },
+ {
+  "num": 388,
+  "hex": "0x184",
+  "name": "sys___mac_set_fd"
+ },
+ {
+  "num": 389,
+  "hex": "0x185",
+  "name": "sys___mac_set_file"
+ },
+ {
+  "num": 390,
+  "hex": "0x186",
+  "name": "sys_kenv"
+ },
+ {
+  "num": 391,
+  "hex": "0x187",
+  "name": "sys_lchflags"
+ },
+ {
+  "num": 392,
+  "hex": "0x188",
+  "name": "sys_uuidgen"
+ },
+ {
+  "num": 393,
+  "hex": "0x189",
+  "name": "sys_sendfile"
+ },
+ {
+  "num": 394,
+  "hex": "0x18A",
+  "name": "sys_mac_syscall"
+ },
+ {
+  "num": 395,
+  "hex": "0x18B",
+  "name": "sys_getfsstat"
+ },
+ {
+  "num": 396,
+  "hex": "0x18C",
+  "name": "sys_statfs"
+ },
+ {
+  "num": 397,
+  "hex": "0x18D",
+  "name": "sys_fstatfs"
+ },
+ {
+  "num": 398,
+  "hex": "0x18E",
+  "name": "sys_obsolete398"
+ },
+ {
+  "num": 399,
+  "hex": "0x18F",
+  "name": "sys_number399"
+ },
+ {
+  "num": 400,
+  "hex": "0x190",
+  "name": "sys_ksem_close"
+ },
+ {
+  "num": 401,
+  "hex": "0x191",
+  "name": "sys_ksem_post"
+ },
+ {
+  "num": 402,
+  "hex": "0x192",
+  "name": "sys_ksem_wait"
+ },
+ {
+  "num": 403,
+  "hex": "0x193",
+  "name": "sys_ksem_trywait"
+ },
+ {
+  "num": 404,
+  "hex": "0x194",
+  "name": "sys_ksem_init"
+ },
+ {
+  "num": 405,
+  "hex": "0x195",
+  "name": "sys_ksem_open"
+ },
+ {
+  "num": 406,
+  "hex": "0x196",
+  "name": "sys_ksem_unlink"
+ },
+ {
+  "num": 407,
+  "hex": "0x197",
+  "name": "sys_ksem_getvalue"
+ },
+ {
+  "num": 408,
+  "hex": "0x198",
+  "name": "sys_ksem_destroy"
+ },
+ {
+  "num": 409,
+  "hex": "0x199",
+  "name": "sys___mac_get_pid"
+ },
+ {
+  "num": 410,
+  "hex": "0x19A",
+  "name": "sys___mac_get_link"
+ },
+ {
+  "num": 411,
+  "hex": "0x19B",
+  "name": "sys___mac_set_link"
+ },
+ {
+  "num": 412,
+  "hex": "0x19C",
+  "name": "sys_obsolete412"
+ },
+ {
+  "num": 413,
+  "hex": "0x19D",
+  "name": "sys_obsolete413"
+ },
+ {
+  "num": 414,
+  "hex": "0x19E",
+  "name": "sys_obsolete414"
+ },
+ {
+  "num": 415,
+  "hex": "0x19F",
+  "name": "sys___mac_execve"
+ },
+ {
+  "num": 416,
+  "hex": "0x1A0",
+  "name": "sys_sigaction"
+ },
+ {
+  "num": 417,
+  "hex": "0x1A1",
+  "name": "sys_sigreturn"
+ },
+ {
+  "num": 418,
+  "hex": "0x1A2",
+  "name": "sys_number418"
+ },
+ {
+  "num": 419,
+  "hex": "0x1A3",
+  "name": "sys_number419"
+ },
+ {
+  "num": 420,
+  "hex": "0x1A4",
+  "name": "sys_number420"
+ },
+ {
+  "num": 421,
+  "hex": "0x1A5",
+  "name": "sys_getcontext"
+ },
+ {
+  "num": 422,
+  "hex": "0x1A6",
+  "name": "sys_setcontext"
+ },
+ {
+  "num": 423,
+  "hex": "0x1A7",
+  "name": "sys_swapcontext"
+ },
+ {
+  "num": 424,
+  "hex": "0x1A8",
+  "name": "sys_obsolete424"
+ },
+ {
+  "num": 425,
+  "hex": "0x1A9",
+  "name": "sys_obsolete425"
+ },
+ {
+  "num": 426,
+  "hex": "0x1AA",
+  "name": "sys_obsolete426"
+ },
+ {
+  "num": 427,
+  "hex": "0x1AB",
+  "name": "sys_obsolete427"
+ },
+ {
+  "num": 428,
+  "hex": "0x1AC",
+  "name": "sys_obsolete428"
+ },
+ {
+  "num": 429,
+  "hex": "0x1AD",
+  "name": "sys_sigwait"
+ },
+ {
+  "num": 430,
+  "hex": "0x1AE",
+  "name": "sys_thr_create"
+ },
+ {
+  "num": 431,
+  "hex": "0x1AF",
+  "name": "sys_thr_exit"
+ },
+ {
+  "num": 432,
+  "hex": "0x1B0",
+  "name": "sys_thr_self"
+ },
+ {
+  "num": 433,
+  "hex": "0x1B1",
+  "name": "sys_thr_kill"
+ },
+ {
+  "num": 434,
+  "hex": "0x1B2",
+  "name": "sys_number434"
+ },
+ {
+  "num": 435,
+  "hex": "0x1B3",
+  "name": "sys_number435"
+ },
+ {
+  "num": 436,
+  "hex": "0x1B4",
+  "name": "sys_obsolete436"
+ },
+ {
+  "num": 437,
+  "hex": "0x1B5",
+  "name": "sys_obsolete437"
+ },
+ {
+  "num": 438,
+  "hex": "0x1B6",
+  "name": "sys_obsolete438"
+ },
+ {
+  "num": 439,
+  "hex": "0x1B7",
+  "name": "sys_obsolete439"
+ },
+ {
+  "num": 440,
+  "hex": "0x1B8",
+  "name": "sys_number440"
+ },
+ {
+  "num": 441,
+  "hex": "0x1B9",
+  "name": "sys_ksem_timedwait"
+ },
+ {
+  "num": 442,
+  "hex": "0x1BA",
+  "name": "sys_thr_suspend"
+ },
+ {
+  "num": 443,
+  "hex": "0x1BB",
+  "name": "sys_thr_wake"
+ },
+ {
+  "num": 444,
+  "hex": "0x1BC",
+  "name": "sys_kldunloadf"
+ },
+ {
+  "num": 445,
+  "hex": "0x1BD",
+  "name": "sys_obsolete445"
+ },
+ {
+  "num": 446,
+  "hex": "0x1BE",
+  "name": "sys_obsolete446"
+ },
+ {
+  "num": 447,
+  "hex": "0x1BF",
+  "name": "sys_obsolete447"
+ },
+ {
+  "num": 448,
+  "hex": "0x1C0",
+  "name": "sys_obsolete448"
+ },
+ {
+  "num": 449,
+  "hex": "0x1C1",
+  "name": "sys_obsolete449"
+ },
+ {
+  "num": 450,
+  "hex": "0x1C2",
+  "name": "sys_obsolete450"
+ },
+ {
+  "num": 451,
+  "hex": "0x1C3",
+  "name": "sys_obsolete451"
+ },
+ {
+  "num": 452,
+  "hex": "0x1C4",
+  "name": "sys_obsolete452"
+ },
+ {
+  "num": 453,
+  "hex": "0x1C5",
+  "name": "sys_obsolete453"
+ },
+ {
+  "num": 454,
+  "hex": "0x1C6",
+  "name": "sys__umtx_op"
+ },
+ {
+  "num": 455,
+  "hex": "0x1C7",
+  "name": "sys_thr_new"
+ },
+ {
+  "num": 456,
+  "hex": "0x1C8",
+  "name": "sys_sigqueue"
+ },
+ {
+  "num": 457,
+  "hex": "0x1C9",
+  "name": "sys_kmq_open"
+ },
+ {
+  "num": 458,
+  "hex": "0x1CA",
+  "name": "sys_kmq_setattr"
+ },
+ {
+  "num": 459,
+  "hex": "0x1CB",
+  "name": "sys_kmq_timedreceive"
+ },
+ {
+  "num": 460,
+  "hex": "0x1CC",
+  "name": "sys_kmq_timedsend"
+ },
+ {
+  "num": 461,
+  "hex": "0x1CD",
+  "name": "sys_kmq_notify"
+ },
+ {
+  "num": 462,
+  "hex": "0x1CE",
+  "name": "sys_kmq_unlink"
+ },
+ {
+  "num": 463,
+  "hex": "0x1CF",
+  "name": "sys_obsolete463"
+ },
+ {
+  "num": 464,
+  "hex": "0x1D0",
+  "name": "sys_thr_set_name"
+ },
+ {
+  "num": 465,
+  "hex": "0x1D1",
+  "name": "sys_aio_fsync"
+ },
+ {
+  "num": 466,
+  "hex": "0x1D2",
+  "name": "sys_rtprio_thread"
+ },
+ {
+  "num": 467,
+  "hex": "0x1D3",
+  "name": "sys_number467"
+ },
+ {
+  "num": 468,
+  "hex": "0x1D4",
+  "name": "sys_number468"
+ },
+ {
+  "num": 469,
+  "hex": "0x1D5",
+  "name": "sys_number469"
+ },
+ {
+  "num": 470,
+  "hex": "0x1D6",
+  "name": "sys_number470"
+ },
+ {
+  "num": 471,
+  "hex": "0x1D7",
+  "name": "sys_obsolete471"
+ },
+ {
+  "num": 472,
+  "hex": "0x1D8",
+  "name": "sys_obsolete472"
+ },
+ {
+  "num": 473,
+  "hex": "0x1D9",
+  "name": "sys_obsolete473"
+ },
+ {
+  "num": 474,
+  "hex": "0x1DA",
+  "name": "sys_obsolete474"
+ },
+ {
+  "num": 475,
+  "hex": "0x1DB",
+  "name": "sys_pread"
+ },
+ {
+  "num": 476,
+  "hex": "0x1DC",
+  "name": "sys_pwrite"
+ },
+ {
+  "num": 477,
+  "hex": "0x1DD",
+  "name": "sys_mmap"
+ },
+ {
+  "num": 478,
+  "hex": "0x1DE",
+  "name": "sys_lseek"
+ },
+ {
+  "num": 479,
+  "hex": "0x1DF",
+  "name": "sys_truncate"
+ },
+ {
+  "num": 480,
+  "hex": "0x1E0",
+  "name": "sys_ftruncate"
+ },
+ {
+  "num": 481,
+  "hex": "0x1E1",
+  "name": "sys_thr_kill2"
+ },
+ {
+  "num": 482,
+  "hex": "0x1E2",
+  "name": "sys_shm_open"
+ },
+ {
+  "num": 483,
+  "hex": "0x1E3",
+  "name": "sys_shm_unlink"
+ },
+ {
+  "num": 484,
+  "hex": "0x1E4",
+  "name": "sys_cpuset"
+ },
+ {
+  "num": 485,
+  "hex": "0x1E5",
+  "name": "sys_cpuset_setid"
+ },
+ {
+  "num": 486,
+  "hex": "0x1E6",
+  "name": "sys_cpuset_getid"
+ },
+ {
+  "num": 487,
+  "hex": "0x1E7",
+  "name": "sys_cpuset_getaffinity"
+ },
+ {
+  "num": 488,
+  "hex": "0x1E8",
+  "name": "sys_cpuset_setaffinity"
+ },
+ {
+  "num": 489,
+  "hex": "0x1E9",
+  "name": "sys_obsolete489"
+ },
+ {
+  "num": 490,
+  "hex": "0x1EA",
+  "name": "sys_fchmodat"
+ },
+ {
+  "num": 491,
+  "hex": "0x1EB",
+  "name": "sys_fchownat"
+ },
+ {
+  "num": 492,
+  "hex": "0x1EC",
+  "name": "sys_obsolete492"
+ },
+ {
+  "num": 493,
+  "hex": "0x1ED",
+  "name": "sys_fstatat"
+ },
+ {
+  "num": 494,
+  "hex": "0x1EE",
+  "name": "sys_futimesat"
+ },
+ {
+  "num": 495,
+  "hex": "0x1EF",
+  "name": "sys_linkat"
+ },
+ {
+  "num": 496,
+  "hex": "0x1F0",
+  "name": "sys_mkdirat"
+ },
+ {
+  "num": 497,
+  "hex": "0x1F1",
+  "name": "sys_mkfifoat"
+ },
+ {
+  "num": 498,
+  "hex": "0x1F2",
+  "name": "sys_mknodat"
+ },
+ {
+  "num": 499,
+  "hex": "0x1F3",
+  "name": "sys_openat"
+ },
+ {
+  "num": 500,
+  "hex": "0x1F4",
+  "name": "sys_obsolete500"
+ },
+ {
+  "num": 501,
+  "hex": "0x1F5",
+  "name": "sys_renameat"
+ },
+ {
+  "num": 502,
+  "hex": "0x1F6",
+  "name": "sys_symlinkat"
+ },
+ {
+  "num": 503,
+  "hex": "0x1F7",
+  "name": "sys_unlinkat"
+ },
+ {
+  "num": 504,
+  "hex": "0x1F8",
+  "name": "sys_obsolete504"
+ },
+ {
+  "num": 505,
+  "hex": "0x1F9",
+  "name": "sys_gssd_syscall"
+ },
+ {
+  "num": 506,
+  "hex": "0x1FA",
+  "name": "sys_obsolete506"
+ },
+ {
+  "num": 507,
+  "hex": "0x1FB",
+  "name": "sys_obsolete507"
+ },
+ {
+  "num": 508,
+  "hex": "0x1FC",
+  "name": "sys_obsolete508"
+ },
+ {
+  "num": 509,
+  "hex": "0x1FD",
+  "name": "sys_obsolete509"
+ },
+ {
+  "num": 510,
+  "hex": "0x1FE",
+  "name": "sys___semctl"
+ },
+ {
+  "num": 511,
+  "hex": "0x1FF",
+  "name": "sys_msgctl"
+ },
+ {
+  "num": 512,
+  "hex": "0x200",
+  "name": "sys_shmctl"
+ },
+ {
+  "num": 513,
+  "hex": "0x201",
+  "name": "sys_obsolete513"
+ },
+ {
+  "num": 514,
+  "hex": "0x202",
+  "name": "sys_obs_cap_new"
+ },
+ {
+  "num": 515,
+  "hex": "0x203",
+  "name": "sys___cap_rights_get"
+ },
+ {
+  "num": 516,
+  "hex": "0x204",
+  "name": "sys_cap_enter"
+ },
+ {
+  "num": 517,
+  "hex": "0x205",
+  "name": "sys_cap_getmode"
+ },
+ {
+  "num": 518,
+  "hex": "0x206",
+  "name": "sys_pdfork"
+ },
+ {
+  "num": 519,
+  "hex": "0x207",
+  "name": "sys_pdkill"
+ },
+ {
+  "num": 520,
+  "hex": "0x208",
+  "name": "sys_pdgetpid"
+ },
+ {
+  "num": 521,
+  "hex": "0x209",
+  "name": "sys_number521"
+ },
+ {
+  "num": 522,
+  "hex": "0x20A",
+  "name": "sys_pselect"
+ },
+ {
+  "num": 523,
+  "hex": "0x20B",
+  "name": "sys_obsolete523"
+ },
+ {
+  "num": 524,
+  "hex": "0x20C",
+  "name": "sys_obsolete524"
+ },
+ {
+  "num": 525,
+  "hex": "0x20D",
+  "name": "sys_rctl_get_racct"
+ },
+ {
+  "num": 526,
+  "hex": "0x20E",
+  "name": "sys_rctl_get_rules"
+ },
+ {
+  "num": 527,
+  "hex": "0x20F",
+  "name": "sys_rctl_get_limits"
+ },
+ {
+  "num": 528,
+  "hex": "0x210",
+  "name": "sys_rctl_add_rule"
+ },
+ {
+  "num": 529,
+  "hex": "0x211",
+  "name": "sys_rctl_remove_rule"
+ },
+ {
+  "num": 530,
+  "hex": "0x212",
+  "name": "sys_obsolete530"
+ },
+ {
+  "num": 531,
+  "hex": "0x213",
+  "name": "sys_obsolete531"
+ },
+ {
+  "num": 532,
+  "hex": "0x214",
+  "name": "sys_regmgr_call"
+ },
+ {
+  "num": 533,
+  "hex": "0x215",
+  "name": "sys_jitshm_create"
+ },
+ {
+  "num": 534,
+  "hex": "0x216",
+  "name": "sys_jitshm_alias"
+ },
+ {
+  "num": 535,
+  "hex": "0x217",
+  "name": "sys_dl_get_list"
+ },
+ {
+  "num": 536,
+  "hex": "0x218",
+  "name": "sys_dl_get_info"
+ },
+ {
+  "num": 537,
+  "hex": "0x219",
+  "name": "sys_obsolete537"
+ },
+ {
+  "num": 538,
+  "hex": "0x21A",
+  "name": "sys_evf_create"
+ },
+ {
+  "num": 539,
+  "hex": "0x21B",
+  "name": "sys_evf_delete"
+ },
+ {
+  "num": 540,
+  "hex": "0x21C",
+  "name": "sys_evf_open"
+ },
+ {
+  "num": 541,
+  "hex": "0x21D",
+  "name": "sys_evf_close"
+ },
+ {
+  "num": 542,
+  "hex": "0x21E",
+  "name": "sys_evf_wait"
+ },
+ {
+  "num": 543,
+  "hex": "0x21F",
+  "name": "sys_evf_trywait"
+ },
+ {
+  "num": 544,
+  "hex": "0x220",
+  "name": "sys_evf_set"
+ },
+ {
+  "num": 545,
+  "hex": "0x221",
+  "name": "sys_evf_clear"
+ },
+ {
+  "num": 546,
+  "hex": "0x222",
+  "name": "sys_evf_cancel"
+ },
+ {
+  "num": 547,
+  "hex": "0x223",
+  "name": "sys_query_memory_protection"
+ },
+ {
+  "num": 548,
+  "hex": "0x224",
+  "name": "sys_batch_map"
+ },
+ {
+  "num": 549,
+  "hex": "0x225",
+  "name": "sys_osem_create"
+ },
+ {
+  "num": 550,
+  "hex": "0x226",
+  "name": "sys_osem_delete"
+ },
+ {
+  "num": 551,
+  "hex": "0x227",
+  "name": "sys_osem_open"
+ },
+ {
+  "num": 552,
+  "hex": "0x228",
+  "name": "sys_osem_close"
+ },
+ {
+  "num": 553,
+  "hex": "0x229",
+  "name": "sys_osem_wait"
+ },
+ {
+  "num": 554,
+  "hex": "0x22A",
+  "name": "sys_osem_trywait"
+ },
+ {
+  "num": 555,
+  "hex": "0x22B",
+  "name": "sys_osem_post"
+ },
+ {
+  "num": 556,
+  "hex": "0x22C",
+  "name": "sys_osem_cancel"
+ },
+ {
+  "num": 557,
+  "hex": "0x22D",
+  "name": "sys_namedobj_create"
+ },
+ {
+  "num": 558,
+  "hex": "0x22E",
+  "name": "sys_namedobj_delete"
+ },
+ {
+  "num": 559,
+  "hex": "0x22F",
+  "name": "sys_set_vm_container"
+ },
+ {
+  "num": 560,
+  "hex": "0x230",
+  "name": "sys_debug_init"
+ },
+ {
+  "num": 561,
+  "hex": "0x231",
+  "name": "sys_suspend_process"
+ },
+ {
+  "num": 562,
+  "hex": "0x232",
+  "name": "sys_resume_process"
+ },
+ {
+  "num": 563,
+  "hex": "0x233",
+  "name": "sys_opmc_enable"
+ },
+ {
+  "num": 564,
+  "hex": "0x234",
+  "name": "sys_opmc_disable"
+ },
+ {
+  "num": 565,
+  "hex": "0x235",
+  "name": "sys_opmc_set_ctl"
+ },
+ {
+  "num": 566,
+  "hex": "0x236",
+  "name": "sys_opmc_set_ctr"
+ },
+ {
+  "num": 567,
+  "hex": "0x237",
+  "name": "sys_opmc_get_ctr"
+ },
+ {
+  "num": 568,
+  "hex": "0x238",
+  "name": "sys_budget_create"
+ },
+ {
+  "num": 569,
+  "hex": "0x239",
+  "name": "sys_budget_delete"
+ },
+ {
+  "num": 570,
+  "hex": "0x23A",
+  "name": "sys_budget_get"
+ },
+ {
+  "num": 571,
+  "hex": "0x23B",
+  "name": "sys_budget_set"
+ },
+ {
+  "num": 572,
+  "hex": "0x23C",
+  "name": "sys_virtual_query"
+ },
+ {
+  "num": 573,
+  "hex": "0x23D",
+  "name": "sys_mdbg_call"
+ },
+ {
+  "num": 574,
+  "hex": "0x23E",
+  "name": "sys_obs_sblock_create"
+ },
+ {
+  "num": 575,
+  "hex": "0x23F",
+  "name": "sys_obs_sblock_delete"
+ },
+ {
+  "num": 576,
+  "hex": "0x240",
+  "name": "sys_obs_sblock_enter"
+ },
+ {
+  "num": 577,
+  "hex": "0x241",
+  "name": "sys_obs_sblock_exit"
+ },
+ {
+  "num": 578,
+  "hex": "0x242",
+  "name": "sys_obs_sblock_xenter"
+ },
+ {
+  "num": 579,
+  "hex": "0x243",
+  "name": "sys_obs_sblock_xexit"
+ },
+ {
+  "num": 580,
+  "hex": "0x244",
+  "name": "sys_obs_eport_create"
+ },
+ {
+  "num": 581,
+  "hex": "0x245",
+  "name": "sys_obs_eport_delete"
+ },
+ {
+  "num": 582,
+  "hex": "0x246",
+  "name": "sys_obs_eport_trigger"
+ },
+ {
+  "num": 583,
+  "hex": "0x247",
+  "name": "sys_obs_eport_open"
+ },
+ {
+  "num": 584,
+  "hex": "0x248",
+  "name": "sys_obs_eport_close"
+ },
+ {
+  "num": 585,
+  "hex": "0x249",
+  "name": "sys_is_in_sandbox"
+ },
+ {
+  "num": 586,
+  "hex": "0x24A",
+  "name": "sys_dmem_container"
+ },
+ {
+  "num": 587,
+  "hex": "0x24B",
+  "name": "sys_get_authinfo"
+ },
+ {
+  "num": 588,
+  "hex": "0x24C",
+  "name": "sys_mname"
+ },
+ {
+  "num": 589,
+  "hex": "0x24D",
+  "name": "sys_dynlib_dlopen"
+ },
+ {
+  "num": 590,
+  "hex": "0x24E",
+  "name": "sys_dynlib_dlclose"
+ },
+ {
+  "num": 591,
+  "hex": "0x24F",
+  "name": "sys_dynlib_dlsym"
+ },
+ {
+  "num": 592,
+  "hex": "0x250",
+  "name": "sys_dynlib_get_list"
+ },
+ {
+  "num": 593,
+  "hex": "0x251",
+  "name": "sys_dynlib_get_info"
+ },
+ {
+  "num": 594,
+  "hex": "0x252",
+  "name": "sys_dynlib_load_prx"
+ },
+ {
+  "num": 595,
+  "hex": "0x253",
+  "name": "sys_dynlib_unload_prx"
+ },
+ {
+  "num": 596,
+  "hex": "0x254",
+  "name": "sys_dynlib_do_copy_relocations"
+ },
+ {
+  "num": 597,
+  "hex": "0x255",
+  "name": "sys_dynlib_prepare_dlclose"
+ },
+ {
+  "num": 598,
+  "hex": "0x256",
+  "name": "sys_dynlib_get_proc_param"
+ },
+ {
+  "num": 599,
+  "hex": "0x257",
+  "name": "sys_dynlib_process_needed_and_relocate"
+ },
+ {
+  "num": 600,
+  "hex": "0x258",
+  "name": "sys_sandbox_path"
+ },
+ {
+  "num": 601,
+  "hex": "0x259",
+  "name": "sys_mdbg_service"
+ },
+ {
+  "num": 602,
+  "hex": "0x25A",
+  "name": "sys_randomized_path"
+ },
+ {
+  "num": 603,
+  "hex": "0x25B",
+  "name": "sys_rdup"
+ },
+ {
+  "num": 604,
+  "hex": "0x25C",
+  "name": "sys_dl_get_metadata"
+ },
+ {
+  "num": 605,
+  "hex": "0x25D",
+  "name": "sys_workaround8849"
+ },
+ {
+  "num": 606,
+  "hex": "0x25E",
+  "name": "sys_is_development_mode"
+ },
+ {
+  "num": 607,
+  "hex": "0x25F",
+  "name": "sys_get_self_auth_info"
+ },
+ {
+  "num": 608,
+  "hex": "0x260",
+  "name": "sys_dynlib_get_info_ex"
+ },
+ {
+  "num": 609,
+  "hex": "0x261",
+  "name": "sys_budget_getid"
+ },
+ {
+  "num": 610,
+  "hex": "0x262",
+  "name": "sys_budget_get_ptype"
+ },
+ {
+  "num": 611,
+  "hex": "0x263",
+  "name": "sys_get_paging_stats_of_all_threads"
+ },
+ {
+  "num": 612,
+  "hex": "0x264",
+  "name": "sys_get_proc_type_info"
+ },
+ {
+  "num": 613,
+  "hex": "0x265",
+  "name": "sys_get_resident_count"
+ },
+ {
+  "num": 614,
+  "hex": "0x266",
+  "name": "sys_prepare_to_suspend_process"
+ },
+ {
+  "num": 615,
+  "hex": "0x267",
+  "name": "sys_get_resident_fmem_count"
+ },
+ {
+  "num": 616,
+  "hex": "0x268",
+  "name": "sys_thr_get_name"
+ },
+ {
+  "num": 617,
+  "hex": "0x269",
+  "name": "sys_set_gpo"
+ },
+ {
+  "num": 618,
+  "hex": "0x26A",
+  "name": "sys_get_paging_stats_of_all_objects"
+ },
+ {
+  "num": 619,
+  "hex": "0x26B",
+  "name": "sys_test_debug_rwmem"
+ },
+ {
+  "num": 620,
+  "hex": "0x26C",
+  "name": "sys_free_stack"
+ },
+ {
+  "num": 621,
+  "hex": "0x26D",
+  "name": "sys_suspend_system"
+ },
+ {
+  "num": 622,
+  "hex": "0x26E",
+  "name": "sys_ipmimgr_call"
+ },
+ {
+  "num": 623,
+  "hex": "0x26F",
+  "name": "sys_get_gpo"
+ },
+ {
+  "num": 624,
+  "hex": "0x270",
+  "name": "sys_get_vm_map_timestamp"
+ },
+ {
+  "num": 625,
+  "hex": "0x271",
+  "name": "sys_opmc_set_hw"
+ },
+ {
+  "num": 626,
+  "hex": "0x272",
+  "name": "sys_opmc_get_hw"
+ },
+ {
+  "num": 627,
+  "hex": "0x273",
+  "name": "sys_get_cpu_usage_all"
+ },
+ {
+  "num": 628,
+  "hex": "0x274",
+  "name": "sys_mmap_dmem"
+ },
+ {
+  "num": 629,
+  "hex": "0x275",
+  "name": "sys_physhm_open"
+ },
+ {
+  "num": 630,
+  "hex": "0x276",
+  "name": "sys_physhm_unlink"
+ },
+ {
+  "num": 631,
+  "hex": "0x277",
+  "name": "sys_resume_internal_hdd"
+ },
+ {
+  "num": 632,
+  "hex": "0x278",
+  "name": "sys_thr_suspend_ucontext"
+ },
+ {
+  "num": 633,
+  "hex": "0x279",
+  "name": "sys_thr_resume_ucontext"
+ },
+ {
+  "num": 634,
+  "hex": "0x27A",
+  "name": "sys_thr_get_ucontext"
+ },
+ {
+  "num": 635,
+  "hex": "0x27B",
+  "name": "sys_thr_set_ucontext"
+ },
+ {
+  "num": 636,
+  "hex": "0x27C",
+  "name": "sys_set_timezone_info"
+ },
+ {
+  "num": 637,
+  "hex": "0x27D",
+  "name": "sys_set_phys_fmem_limit"
+ },
+ {
+  "num": 638,
+  "hex": "0x27E",
+  "name": "sys_utc_to_localtime"
+ },
+ {
+  "num": 639,
+  "hex": "0x27F",
+  "name": "sys_localtime_to_utc"
+ },
+ {
+  "num": 640,
+  "hex": "0x280",
+  "name": "sys_set_uevt"
+ },
+ {
+  "num": 641,
+  "hex": "0x281",
+  "name": "sys_get_cpu_usage_proc"
+ },
+ {
+  "num": 642,
+  "hex": "0x282",
+  "name": "sys_get_map_statistics"
+ },
+ {
+  "num": 643,
+  "hex": "0x283",
+  "name": "sys_set_chicken_switches"
+ },
+ {
+  "num": 644,
+  "hex": "0x284",
+  "name": "sys_number644"
+ },
+ {
+  "num": 645,
+  "hex": "0x285",
+  "name": "sys_number645"
+ },
+ {
+  "num": 646,
+  "hex": "0x286",
+  "name": "sys_get_kernel_mem_statistics"
+ },
+ {
+  "num": 647,
+  "hex": "0x287",
+  "name": "sys_get_sdk_compiled_version"
+ },
+ {
+  "num": 648,
+  "hex": "0x288",
+  "name": "sys_app_state_change"
+ },
+ {
+  "num": 649,
+  "hex": "0x289",
+  "name": "sys_dynlib_get_obj_member"
+ },
+ {
+  "num": 650,
+  "hex": "0x28A",
+  "name": "sys_budget_get_ptype_of_budget"
+ },
+ {
+  "num": 651,
+  "hex": "0x28B",
+  "name": "sys_prepare_to_resume_process"
+ },
+ {
+  "num": 652,
+  "hex": "0x28C",
+  "name": "sys_process_terminate"
+ },
+ {
+  "num": 653,
+  "hex": "0x28D",
+  "name": "sys_blockpool_open"
+ },
+ {
+  "num": 654,
+  "hex": "0x28E",
+  "name": "sys_blockpool_map"
+ },
+ {
+  "num": 655,
+  "hex": "0x28F",
+  "name": "sys_blockpool_unmap"
+ },
+ {
+  "num": 656,
+  "hex": "0x290",
+  "name": "sys_dynlib_get_info_for_libdbg"
+ },
+ {
+  "num": 657,
+  "hex": "0x291",
+  "name": "sys_blockpool_batch"
+ },
+ {
+  "num": 658,
+  "hex": "0x292",
+  "name": "sys_fdatasync"
+ },
+ {
+  "num": 659,
+  "hex": "0x293",
+  "name": "sys_dynlib_get_list2"
+ },
+ {
+  "num": 660,
+  "hex": "0x294",
+  "name": "sys_dynlib_get_info2"
+ },
+ {
+  "num": 661,
+  "hex": "0x295",
+  "name": "sys_aio_submit"
+ },
+ {
+  "num": 662,
+  "hex": "0x296",
+  "name": "sys_aio_multi_delete"
+ },
+ {
+  "num": 663,
+  "hex": "0x297",
+  "name": "sys_aio_multi_wait"
+ },
+ {
+  "num": 664,
+  "hex": "0x298",
+  "name": "sys_aio_multi_poll"
+ },
+ {
+  "num": 665,
+  "hex": "0x299",
+  "name": "sys_aio_get_data"
+ },
+ {
+  "num": 666,
+  "hex": "0x29A",
+  "name": "sys_aio_multi_cancel"
+ },
+ {
+  "num": 667,
+  "hex": "0x29B",
+  "name": "sys_get_bio_usage_all"
+ },
+ {
+  "num": 668,
+  "hex": "0x29C",
+  "name": "sys_aio_create"
+ },
+ {
+  "num": 669,
+  "hex": "0x29D",
+  "name": "sys_aio_submit_cmd"
+ },
+ {
+  "num": 670,
+  "hex": "0x29E",
+  "name": "sys_aio_init"
+ },
+ {
+  "num": 671,
+  "hex": "0x29F",
+  "name": "sys_get_page_table_stats"
+ },
+ {
+  "num": 672,
+  "hex": "0x2A0",
+  "name": "sys_dynlib_get_list_for_libdbg"
+ },
+ {
+  "num": 673,
+  "hex": "0x2A1",
+  "name": "sys_blockpool_move"
+ },
+ {
+  "num": 674,
+  "hex": "0x2A2",
+  "name": "sys_virtual_query_all"
+ },
+ {
+  "num": 675,
+  "hex": "0x2A3",
+  "name": "sys_reserve_2mb_page"
+ },
+ {
+  "num": 676,
+  "hex": "0x2A4",
+  "name": "sys_cpumode_yield"
+ },
+ {
+  "num": 677,
+  "hex": "0x2A5",
+  "name": "sys_wait6"
+ },
+ {
+  "num": 678,
+  "hex": "0x2A6",
+  "name": "sys_cap_rights_limit"
+ },
+ {
+  "num": 679,
+  "hex": "0x2A7",
+  "name": "sys_cap_ioctls_limit"
+ },
+ {
+  "num": 680,
+  "hex": "0x2A8",
+  "name": "sys_cap_ioctls_get"
+ },
+ {
+  "num": 681,
+  "hex": "0x2A9",
+  "name": "sys_cap_fcntls_limit"
+ },
+ {
+  "num": 682,
+  "hex": "0x2AA",
+  "name": "sys_cap_fcntls_get"
+ },
+ {
+  "num": 683,
+  "hex": "0x2AB",
+  "name": "sys_bindat"
+ },
+ {
+  "num": 684,
+  "hex": "0x2AC",
+  "name": "sys_connectat"
+ },
+ {
+  "num": 685,
+  "hex": "0x2AD",
+  "name": "sys_chflagsat"
+ },
+ {
+  "num": 686,
+  "hex": "0x2AE",
+  "name": "sys_accept4"
+ },
+ {
+  "num": 687,
+  "hex": "0x2AF",
+  "name": "sys_pipe2"
+ },
+ {
+  "num": 688,
+  "hex": "0x2B0",
+  "name": "sys_aio_mlock"
+ },
+ {
+  "num": 689,
+  "hex": "0x2B1",
+  "name": "sys_procctl"
+ },
+ {
+  "num": 690,
+  "hex": "0x2B2",
+  "name": "sys_ppoll"
+ },
+ {
+  "num": 691,
+  "hex": "0x2B3",
+  "name": "sys_futimens"
+ },
+ {
+  "num": 692,
+  "hex": "0x2B4",
+  "name": "sys_utimensat"
+ },
+ {
+  "num": 693,
+  "hex": "0x2B5",
+  "name": "sys_numa_getaffinity"
+ },
+ {
+  "num": 694,
+  "hex": "0x2B6",
+  "name": "sys_numa_setaffinity"
+ },
+ {
+  "num": 695,
+  "hex": "0x2B7",
+  "name": "sys_number695"
+ },
+ {
+  "num": 696,
+  "hex": "0x2B8",
+  "name": "sys_number696"
+ },
+ {
+  "num": 697,
+  "hex": "0x2B9",
+  "name": "sys_number697"
+ },
+ {
+  "num": 698,
+  "hex": "0x2BA",
+  "name": "sys_number698"
+ },
+ {
+  "num": 699,
+  "hex": "0x2BB",
+  "name": "sys_number699"
+ },
+ {
+  "num": 700,
+  "hex": "0x2BC",
+  "name": "sys_apr_submit"
+ },
+ {
+  "num": 701,
+  "hex": "0x2BD",
+  "name": "sys_apr_resolve"
+ },
+ {
+  "num": 702,
+  "hex": "0x2BE",
+  "name": "sys_apr_stat"
+ },
+ {
+  "num": 703,
+  "hex": "0x2BF",
+  "name": "sys_apr_wait"
+ },
+ {
+  "num": 704,
+  "hex": "0x2C0",
+  "name": "sys_apr_ctrl"
+ },
+ {
+  "num": 705,
+  "hex": "0x2C1",
+  "name": "sys_get_phys_page_size"
+ },
+ {
+  "num": 706,
+  "hex": "0x2C2",
+  "name": "sys_begin_app_mount"
+ },
+ {
+  "num": 707,
+  "hex": "0x2C3",
+  "name": "sys_end_app_mount"
+ },
+ {
+  "num": 708,
+  "hex": "0x2C4",
+  "name": "sys_fsc2h_ctrl"
+ },
+ {
+  "num": 709,
+  "hex": "0x2C5",
+  "name": "sys_streamwrite"
+ },
+ {
+  "num": 710,
+  "hex": "0x2C6",
+  "name": "sys_app_save"
+ },
+ {
+  "num": 711,
+  "hex": "0x2C7",
+  "name": "sys_app_restore"
+ },
+ {
+  "num": 712,
+  "hex": "0x2C8",
+  "name": "sys_saved_app_delete"
+ },
+ {
+  "num": 713,
+  "hex": "0x2C9",
+  "name": "sys_get_ppr_sdk_compiled_version"
+ },
+ {
+  "num": 714,
+  "hex": "0x2CA",
+  "name": "sys_notify_app_event"
+ },
+ {
+  "num": 715,
+  "hex": "0x2CB",
+  "name": "sys_ioreq"
+ },
+ {
+  "num": 716,
+  "hex": "0x2CC",
+  "name": "sys_openintr"
+ },
+ {
+  "num": 717,
+  "hex": "0x2CD",
+  "name": "sys_dl_get_info_2"
+ },
+ {
+  "num": 718,
+  "hex": "0x2CE",
+  "name": "sys_acinfo_add"
+ },
+ {
+  "num": 719,
+  "hex": "0x2CF",
+  "name": "sys_acinfo_delete"
+ },
+ {
+  "num": 720,
+  "hex": "0x2D0",
+  "name": "sys_acinfo_get_all_for_coredump"
+ },
+ {
+  "num": 721,
+  "hex": "0x2D1",
+  "name": "sys_ampr_ctrl_debug"
+ },
+ {
+  "num": 722,
+  "hex": "0x2D2",
+  "name": "workspace_ctrl"
+ }
+]

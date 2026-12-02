@@ -1,0 +1,33 @@
+[p3] running dmem1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"dm","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelAllocateDirectMemory","ret":0,"addr":"0x81D76CC00"}
+  [udp] {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelMapDirectMemory","ret":0,"addr":"0x81D76D1A0"}
+  [udp] {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelGetDirectMemorySize","ret":0,"addr":"0x81D76C520"}
+  [udp] {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelMapNamedDirectMemory","ret":0,"addr":"0x81D76DEE0"}
+  [udp] {"probe":"p3","name":"dm","c":"dmemsize","ok":true,"size":"0x120000000"}
+  [udp] {"probe":"p3","name":"dm","c":"alloc","ret":"0x80020023","phys":"0x0"}
+  [udp] {"probe":"p3","name":"dm","c":"maps","A":"0x2117B4000","B":"0x2117B8000","C":"0x2117BC000","D":"0x2117C0000","rA":"0x0","rB":"0x0","rC":"0x0","rD":"0x0"}
+  [udp] {"probe":"p3","name":"dm","c":"readA_before","addr":"0x2117B4000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff","err":32}
+  [udp] {"probe":"p3","name":"dm","c":"readB_before","addr":"0x2117B8000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff","err":32}
+  [udp] {"probe":"p3","name":"dm","c":"readC","addr":"0x2117BC000","hex":"0000000000000000000000000000000000000000000000000000000000000000","err":32}
+  [udp] {"probe":"p3","name":"dm","c":"readD","addr":"0x2117C0000","hex":"002801c00000008000000080001200c000000000005805c0c07fc42effffffff","err":32}
+  [udp] {"probe":"p3","name":"dm","c":"kwrite_A","ret":"0x20"}
+  [udp] {"probe":"p3","name":"dm","c":"readA_after","addr":"0x2117B4000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a","err":32}
+  [udp] {"probe":"p3","name":"dm","c":"readB_after","addr":"0x2117B8000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a","err":32}
+  [udp] {"probe":"p3","name":"dm","c":"done"}
+  {"probe":"p3","name":"dm","c":"boot","pid":126}
+  {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelAllocateDirectMemory","ret":0,"addr":"0x81D76CC00"}
+  {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelMapDirectMemory","ret":0,"addr":"0x81D76D1A0"}
+  {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelGetDirectMemorySize","ret":0,"addr":"0x81D76C520"}
+  {"probe":"p3","name":"dm","c":"dlsym","name":"sceKernelMapNamedDirectMemory","ret":0,"addr":"0x81D76DEE0"}
+  {"probe":"p3","name":"dm","c":"dmemsize","ok":true,"size":"0x120000000"}
+  {"probe":"p3","name":"dm","c":"alloc","ret":"0x80020023","phys":"0x0"}
+  {"probe":"p3","name":"dm","c":"maps","A":"0x2117B4000","B":"0x2117B8000","C":"0x2117BC000","D":"0x2117C0000","rA":"0x0","rB":"0x0","rC":"0x0","rD":"0x0"}
+  {"probe":"p3","name":"dm","c":"readA_before","addr":"0x2117B4000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff","err":32}
+  {"probe":"p3","name":"dm","c":"readB_before","addr":"0x2117B8000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff","err":32}
+  {"probe":"p3","name":"dm","c":"readC","addr":"0x2117BC000","hex":"0000000000000000000000000000000000000000000000000000000000000000","err":32}
+  {"probe":"p3","name":"dm","c":"readD","addr":"0x2117C0000","hex":"002801c00000008000000080001200c000000000005805c0c07fc42effffffff","err":32}
+  {"probe":"p3","name":"dm","c":"kwrite_A","ret":"0x20"}
+  {"probe":"p3","name":"dm","c":"readA_after","addr":"0x2117B4000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a","err":32}
+  {"probe":"p3","name":"dm","c":"readB_after","addr":"0x2117B8000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a","err":32}
+  {"probe":"p3","name":"dm","c":"done"}

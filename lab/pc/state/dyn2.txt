@@ -1,0 +1,39 @@
+[p3] running dyn2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"dyn","c":"boot","pid":143}
+  [udp] {"probe":"p3","name":"dyn","c":"list","ret":0,"count":44}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x1B8","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x200","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x308","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x800","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x1B8","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x200","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x308","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x800","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x1B8","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x200","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x308","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x800","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x1B8","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x200","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x308","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x800","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"dyn","c":"done"}
+  {"probe":"p3","name":"dyn","c":"boot","pid":143}
+  {"probe":"p3","name":"dyn","c":"list","ret":0,"count":44}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x1B8","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x200","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x308","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2001","sz":"0x800","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x1B8","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x200","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x308","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x2","sz":"0x800","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x1B8","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x200","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x308","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x11","sz":"0x800","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x1B8","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x200","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x308","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"info_err","h":"0x13","sz":"0x800","ret":-1,"errno":22}
+  {"probe":"p3","name":"dyn","c":"done"}

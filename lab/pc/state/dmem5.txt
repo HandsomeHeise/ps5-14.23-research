@@ -1,0 +1,9 @@
+[p3] running dmem5 on 10.10.10.145
+  [udp] {"probe":"p3","name":"dm","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"dm","c":"range","start":"0x0","end":"0x50400000","ok":true}
+  {"probe":"p3","name":"dm","c":"boot","pid":126}
+  {"probe":"p3","name":"dm","c":"range","start":"0x0","end":"0x50400000","ok":true}
+  [udp] {"probe":"p3","name":"dm","c":"range","start":"0x50400000","end":"0x120000000","ok":false}
+  [udp] {"probe":"p3","name":"dm","c":"done"}
+  {"probe":"p3","name":"dm","c":"range","start":"0x50400000","end":"0x120000000","ok":false}
+  {"probe":"p3","name":"dm","c":"done"}

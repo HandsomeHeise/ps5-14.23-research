@@ -1,0 +1,21 @@
+[p3] running exec9 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"exec","c":"create","ret":0,"fd":"0x95"}
+  [udp] {"probe":"p3","name":"exec","c":"alias","rw_ret":0,"rx_ret":0,"rw_fd":"0x93","rx_fd":"0xDE"}
+  [udp] {"probe":"p3","name":"exec","c":"map_rw","ret":0,"addr":"0x904F34000"}
+  [udp] {"probe":"p3","name":"exec","c":"send_fd","fd":43}
+  [udp] {"probe":"p3","name":"exec","c":"map_rx","ret":0,"addr":"0x904F34000"}
+  [udp] {"probe":"p3","name":"exec","c":"readback_main","v":"0xC300001337B8"}
+  [udp] {"probe":"p3","name":"exec","c":"pre_exec","addr":"0x904F34000"}
+  [udp] {"probe":"p3","name":"exec","c":"post_exec","ok":true,"ret":"0x1337"}
+  [udp] {"probe":"p3","name":"exec","c":"done"}
+  {"probe":"p3","name":"exec","c":"boot","pid":126}
+  {"probe":"p3","name":"exec","c":"create","ret":0,"fd":"0x95"}
+  {"probe":"p3","name":"exec","c":"alias","rw_ret":0,"rx_ret":0,"rw_fd":"0x93","rx_fd":"0xDE"}
+  {"probe":"p3","name":"exec","c":"map_rw","ret":0,"addr":"0x904F34000"}
+  {"probe":"p3","name":"exec","c":"send_fd","fd":43}
+  {"probe":"p3","name":"exec","c":"map_rx","ret":0,"addr":"0x904F34000"}
+  {"probe":"p3","name":"exec","c":"readback_main","v":"0xC300001337B8"}
+  {"probe":"p3","name":"exec","c":"pre_exec","addr":"0x904F34000"}
+  {"probe":"p3","name":"exec","c":"post_exec","ok":true,"ret":"0x1337"}
+  {"probe":"p3","name":"exec","c":"done"}

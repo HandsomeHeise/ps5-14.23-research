@@ -1,0 +1,53 @@
+[p3] running aio3 on 10.10.10.145
+  [udp] {"probe":"p3","name":"aio","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"aio","c":"socketpair","ret":0,"rfd":46,"wfd":47}
+  [udp] {"probe":"p3","name":"aio","c":"A_submit","ret":0,"id":"0x4217"}
+  [udp] {"probe":"p3","name":"aio","c":"A_poll_flight","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"A_poll_done","ret":0,"st":"0x3"}
+  [udp] {"probe":"p3","name":"aio","c":"A_delete1","ret":0,"st":"0x0"}
+  [udp] {"probe":"p3","name":"aio","c":"A_delete2","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"A_delete3","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"A_poll_after","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"B_submit","ret":0,"id":"0x6217"}
+  [udp] {"probe":"p3","name":"aio","c":"B_poll_flight","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"B_delete_flight","ret":0,"st":"0x80020010"}
+  [udp] {"probe":"p3","name":"aio","c":"B_poll_after_delete","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"B_delete_again","ret":0,"st":"0x80020010"}
+  [udp] {"probe":"p3","name":"aio","c":"B_poll_again","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"C_submit","ret":0,"id":"0x21B"}
+  [udp] {"probe":"p3","name":"aio","c":"C_poll_flight","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"C_cancel","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"C_poll_after_cancel","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"C_delete","ret":0,"st":"0x80020010"}
+  [udp] {"probe":"p3","name":"aio","c":"C_poll_after_delete","ret":0,"st":"0x2"}
+  [udp] {"probe":"p3","name":"aio","c":"D_zero_poll","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"D_zero_delete","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"D_bogus_poll","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"D_bogus_delete","ret":0,"st":"0x80020003"}
+  [udp] {"probe":"p3","name":"aio","c":"done"}
+  {"probe":"p3","name":"aio","c":"boot","pid":126}
+  {"probe":"p3","name":"aio","c":"socketpair","ret":0,"rfd":46,"wfd":47}
+  {"probe":"p3","name":"aio","c":"A_submit","ret":0,"id":"0x4217"}
+  {"probe":"p3","name":"aio","c":"A_poll_flight","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"A_poll_done","ret":0,"st":"0x3"}
+  {"probe":"p3","name":"aio","c":"A_delete1","ret":0,"st":"0x0"}
+  {"probe":"p3","name":"aio","c":"A_delete2","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"A_delete3","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"A_poll_after","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"B_submit","ret":0,"id":"0x6217"}
+  {"probe":"p3","name":"aio","c":"B_poll_flight","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"B_delete_flight","ret":0,"st":"0x80020010"}
+  {"probe":"p3","name":"aio","c":"B_poll_after_delete","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"B_delete_again","ret":0,"st":"0x80020010"}
+  {"probe":"p3","name":"aio","c":"B_poll_again","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"C_submit","ret":0,"id":"0x21B"}
+  {"probe":"p3","name":"aio","c":"C_poll_flight","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"C_cancel","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"C_poll_after_cancel","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"C_delete","ret":0,"st":"0x80020010"}
+  {"probe":"p3","name":"aio","c":"C_poll_after_delete","ret":0,"st":"0x2"}
+  {"probe":"p3","name":"aio","c":"D_zero_poll","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"D_zero_delete","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"D_bogus_poll","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"D_bogus_delete","ret":0,"st":"0x80020003"}
+  {"probe":"p3","name":"aio","c":"done"}

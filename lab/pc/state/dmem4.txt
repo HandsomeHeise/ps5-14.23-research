@@ -1,0 +1,149 @@
+[p3] running dmem4 on 10.10.10.145
+  [udp] {"probe":"p3","name":"dm","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x0","ret":"0x0","addr":"0x212D60000","b":"002801c000000080"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x4000000","ret":"0x0","addr":"0x212D70000","b":"ffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x8000000","ret":"0x0","addr":"0x212D80000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xC000000","ret":"0x0","addr":"0x212D90000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x10000000","ret":"0x0","addr":"0x212DA0000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x14000000","ret":"0x0","addr":"0x212DB0000","b":"000000ff000000ff"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x18000000","ret":"0x0","addr":"0x212DC0000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x1C000000","ret":"0x0","addr":"0x212DD0000","b":"e97b8181977b8881"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x20000000","ret":"0x0","addr":"0x212DE0000","b":"0101018001010180"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x24000000","ret":"0x0","addr":"0x212DF0000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x28000000","ret":"0x0","addr":"0x253090000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x2C000000","ret":"0x0","addr":"0x2530A0000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x30000000","ret":"0x0","addr":"0x2530B0000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x34000000","ret":"0x0","addr":"0x2530C0000","b":"503b210135010100"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x38000000","ret":"0x0","addr":"0x2530D0000","b":"68181f052d170100"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x3C000000","ret":"0x0","addr":"0x2530E0000","b":"40140000f061e20a"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x40000000","ret":"0x0","addr":"0x2530F0000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x44000000","ret":"0x0","addr":"0x253100000","b":"0000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x48000000","ret":"0x0","addr":"0x253110000","b":"0004060000040600"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x4C000000","ret":"0x0","addr":"0x253120000","b":"0400000010000000"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x50000000","ret":"0x0","addr":"0x253130000","b":"ffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x54000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x58000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x5C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x60000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x64000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x68000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x6C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x70000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x74000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x78000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x7C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x80000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x84000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x88000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x8C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x90000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x94000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x98000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x9C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xA0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xA4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xA8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xAC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xB0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xB4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xB8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xBC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xC0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xC4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xC8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xCC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xD0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xD4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xD8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xDC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xE0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xE4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xE8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xEC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xF0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xF4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xF8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0xFC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x100000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x104000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x108000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x10C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x110000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x114000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x118000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"blk","phys":"0x11C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  [udp] {"probe":"p3","name":"dm","c":"done"}
+  {"probe":"p3","name":"dm","c":"boot","pid":126}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x0","ret":"0x0","addr":"0x212D60000","b":"002801c000000080"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x4000000","ret":"0x0","addr":"0x212D70000","b":"ffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x8000000","ret":"0x0","addr":"0x212D80000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xC000000","ret":"0x0","addr":"0x212D90000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x10000000","ret":"0x0","addr":"0x212DA0000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x14000000","ret":"0x0","addr":"0x212DB0000","b":"000000ff000000ff"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x18000000","ret":"0x0","addr":"0x212DC0000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x1C000000","ret":"0x0","addr":"0x212DD0000","b":"e97b8181977b8881"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x20000000","ret":"0x0","addr":"0x212DE0000","b":"0101018001010180"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x24000000","ret":"0x0","addr":"0x212DF0000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x28000000","ret":"0x0","addr":"0x253090000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x2C000000","ret":"0x0","addr":"0x2530A0000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x30000000","ret":"0x0","addr":"0x2530B0000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x34000000","ret":"0x0","addr":"0x2530C0000","b":"503b210135010100"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x38000000","ret":"0x0","addr":"0x2530D0000","b":"68181f052d170100"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x3C000000","ret":"0x0","addr":"0x2530E0000","b":"40140000f061e20a"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x40000000","ret":"0x0","addr":"0x2530F0000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x44000000","ret":"0x0","addr":"0x253100000","b":"0000000000000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x48000000","ret":"0x0","addr":"0x253110000","b":"0004060000040600"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x4C000000","ret":"0x0","addr":"0x253120000","b":"0400000010000000"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x50000000","ret":"0x0","addr":"0x253130000","b":"ffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x54000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x58000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x5C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x60000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x64000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x68000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x6C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x70000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x74000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x78000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x7C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x80000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x84000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x88000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x8C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x90000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x94000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x98000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x9C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xA0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xA4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xA8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xAC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xB0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xB4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xB8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xBC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xC0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xC4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xC8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xCC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xD0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xD4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xD8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xDC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xE0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xE4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xE8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xEC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xF0000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xF4000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xF8000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0xFC000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x100000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x104000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x108000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x10C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x110000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x114000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x118000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"blk","phys":"0x11C000000","ret":"0x8002000D","addr":"0x0","b":""}
+  {"probe":"p3","name":"dm","c":"done"}

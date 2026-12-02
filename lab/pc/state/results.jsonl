@@ -1,0 +1,905 @@
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "env", "key": "platform", "value": "PS5"}
+{"probe": "syscall", "num": 0, "name": "nosys", "result": "timeout/hang/panic", "elapsed_ms": 8040}
+{"probe": "syscall", "num": 1, "name": "exit", "result": "skipped", "reason": "unsafe with zero args"}
+{"probe": "syscall", "num": 2, "name": "fork", "result": "skipped", "reason": "unsafe with zero args"}
+{"probe": "syscall", "num": 3, "result": "ok", "ret": "0x0", "errno": 9, "errstr": "Bad file descriptor", "name": "read[!]", "elapsed_ms": 66}
+{"probe": "syscall", "num": 4, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "write[!]", "elapsed_ms": 57}
+{"probe": "syscall", "num": 5, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "open[!]", "elapsed_ms": 79}
+{"probe": "syscall", "num": 6, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "close[!]", "elapsed_ms": 54}
+{"probe": "syscall", "num": 7, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "wait4", "elapsed_ms": 66}
+{"probe": "syscall", "num": 8, "name": "link", "result": "timeout/hang/panic", "elapsed_ms": 6057}
+{"probe": "syscall", "num": 9, "name": "sys_link", "result": "timeout/hang/panic", "elapsed_ms": 6064}
+{"probe": "syscall", "num": 10, "name": "sys_unlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 11, "name": "sys_obs_execv", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 12, "name": "sys_chdir", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 13, "name": "sys_fchdir", "result": "timeout/hang/panic", "elapsed_ms": 6073}
+{"probe": "syscall", "num": 14, "name": "sys_mknod", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 15, "name": "sys_chmod", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 16, "name": "sys_chown", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 17, "name": "sys_obsolete17", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 18, "name": "sys_compat4.getfsstat", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 19, "name": "sys_compat.lseek", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 20, "result": "ok", "ret": "0x8F", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_getpid", "elapsed_ms": 86}
+{"probe": "syscall", "num": 21, "name": "sys_mount", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 22, "name": "sys_unmount", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 23, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setuid", "elapsed_ms": 59}
+{"probe": "syscall", "num": 24, "result": "ok", "ret": "0x1", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_getuid", "elapsed_ms": 69}
+{"probe": "syscall", "num": 25, "result": "ok", "ret": "0x1", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_geteuid", "elapsed_ms": 76}
+{"probe": "syscall", "num": 26, "name": "sys_ptrace", "result": "kernel_panic/console_hang", "elapsed_ms": 8058}
+{"probe": "syscall", "num": 27, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_recvmsg", "elapsed_ms": 75}
+{"probe": "syscall", "num": 28, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sendmsg", "elapsed_ms": 74}
+{"probe": "syscall", "num": 29, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_recvfrom", "elapsed_ms": 54}
+{"probe": "syscall", "num": 30, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_accept", "elapsed_ms": 55}
+{"probe": "syscall", "num": 31, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_getpeername", "elapsed_ms": 60}
+{"probe": "syscall", "num": 32, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_getsockname", "elapsed_ms": 63}
+{"probe": "syscall", "num": 33, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_access", "elapsed_ms": 59}
+{"probe": "syscall", "num": 34, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_chflags", "elapsed_ms": 57}
+{"probe": "syscall", "num": 35, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_fchflags", "elapsed_ms": 55}
+{"probe": "syscall", "num": 36, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_sync", "elapsed_ms": 59}
+{"probe": "syscall", "num": 37, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_kill", "elapsed_ms": 62}
+{"probe": "syscall", "num": 38, "name": "sys_compat.stat", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 39, "result": "ok", "ret": "0x35", "errno": -1, "errstr": "?", "name": "sys_getppid", "elapsed_ms": 55}
+{"probe": "syscall", "num": 40, "name": "sys_compat.lstat", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 41, "result": "ok", "ret": "0x4C", "errno": -1, "errstr": "?", "name": "sys_dup", "elapsed_ms": 61}
+{"probe": "syscall", "num": 42, "name": "sys_compat10.pipe", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 43, "result": "ok", "ret": "0x1", "errno": -1, "errstr": "?", "name": "sys_getegid", "elapsed_ms": 59}
+{"probe": "syscall", "num": 44, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_profil", "elapsed_ms": 65}
+{"probe": "syscall", "num": 45, "name": "sys_ktrace", "result": "kernel_panic/console_hang", "elapsed_ms": 8020}
+{"probe": "syscall", "num": 46, "name": "sys_compat.sigaction", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 47, "result": "ok", "ret": "0x1", "errno": -1, "errstr": "?", "name": "sys_getgid", "elapsed_ms": 86}
+{"probe": "syscall", "num": 48, "name": "sys_compat.sigprocmask", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 49, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 34, "errstr": "Result too large", "name": "sys_getlogin", "elapsed_ms": 61}
+{"probe": "syscall", "num": 50, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setlogin", "elapsed_ms": 64}
+{"probe": "syscall", "num": 51, "name": "sys_obsolete51", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 52, "name": "sys_compat.sigpending", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 53, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_sigaltstack", "elapsed_ms": 59}
+{"probe": "syscall", "num": 54, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 25, "errstr": "Inappropriate ioctl for device", "name": "sys_ioctl", "elapsed_ms": 58}
+{"probe": "syscall", "num": 55, "name": "sys_reboot", "result": "skipped", "reason": "explicit skip (unsafe with zero args)"}
+{"probe": "syscall", "num": 56, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_revoke", "elapsed_ms": 85}
+{"probe": "syscall", "num": 57, "name": "sys_symlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 58, "name": "sys_readlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 59, "name": "sys_execve", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 60, "name": "sys_umask", "result": "kernel_panic/console_hang", "elapsed_ms": 8081}
+{"probe": "syscall", "num": 60, "name": "sys_umask", "result": "kernel_panic/console_hang"}
+{"probe": "syscall", "num": 61, "name": "sys_chroot", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 62, "name": "sys_compat.fstat", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 63, "name": "sys_compat.getkerninfo", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 64, "name": "sys_compat.getpagesize", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 65, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_msync", "elapsed_ms": 68}
+{"probe": "syscall", "num": 66, "name": "sys_vfork", "result": "skipped", "reason": "explicit skip (unsafe with zero args)"}
+{"probe": "syscall", "num": 67, "name": "sys_obs_vread", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 68, "name": "sys_obs_vwrite", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 69, "name": "sys_sbrk", "result": "kernel_panic/console_hang", "elapsed_ms": 8039}
+{"probe": "syscall", "num": 70, "name": "sys_sstk", "result": "kernel_panic/console_hang", "elapsed_ms": 8061}
+{"probe": "syscall", "num": 71, "name": "sys_compat.mmap", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 72, "name": "sys_obsolete72", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 73, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_munmap", "elapsed_ms": 79}
+{"probe": "syscall", "num": 74, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_mprotect", "elapsed_ms": 76}
+{"probe": "syscall", "num": 75, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_madvise", "elapsed_ms": 54}
+{"probe": "syscall", "num": 76, "name": "sys_obs_vhangup", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 77, "name": "sys_obs_vlimit", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 78, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 12, "errstr": "Cannot allocate memory", "name": "sys_mincore", "elapsed_ms": 63}
+{"probe": "syscall", "num": 79, "result": "ok", "ret": "0x1", "errno": -1, "errstr": "?", "name": "sys_getgroups", "elapsed_ms": 55}
+{"probe": "syscall", "num": 80, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setgroups", "elapsed_ms": 57}
+{"probe": "syscall", "num": 81, "name": "sys_getpgrp", "result": "kernel_panic/console_hang", "elapsed_ms": 8013}
+{"probe": "syscall", "num": 82, "name": "sys_setpgid", "result": "kernel_panic/console_hang", "elapsed_ms": 8074}
+{"probe": "syscall", "num": 82, "name": "sys_setpgid", "result": "kernel_panic/console_hang"}
+{"probe": "syscall", "num": 83, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_setitimer", "elapsed_ms": 66}
+{"probe": "syscall", "num": 84, "name": "sys_compat.wait", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 85, "name": "sys_swapon", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 86, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_getitimer", "elapsed_ms": 66}
+{"probe": "syscall", "num": 87, "name": "sys_compat.gethostname", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 88, "name": "sys_compat.sethostname", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 89, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_getdtablesize", "elapsed_ms": 62}
+{"probe": "syscall", "num": 90, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_dup2", "elapsed_ms": 72}
+{"probe": "syscall", "num": 91, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number91", "elapsed_ms": 59}
+{"probe": "syscall", "num": 92, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_fcntl", "elapsed_ms": 57}
+{"probe": "syscall", "num": 93, "name": "sys_select", "result": "no_response", "elapsed_ms": 12114}
+{"probe": "syscall", "num": 94, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number94", "elapsed_ms": 65}
+{"probe": "syscall", "num": 95, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 15, "errstr": "Block device required", "name": "sys_fsync", "elapsed_ms": 63}
+{"probe": "syscall", "num": 96, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_setpriority", "elapsed_ms": 64}
+{"probe": "syscall", "num": 97, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_socket", "elapsed_ms": 61}
+{"probe": "syscall", "num": 98, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_connect", "elapsed_ms": 58}
+{"probe": "syscall", "num": 99, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_netcontrol", "elapsed_ms": 54}
+{"probe": "syscall", "num": 100, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_getpriority", "elapsed_ms": 71}
+{"probe": "syscall", "num": 101, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_netabort", "elapsed_ms": 66}
+{"probe": "syscall", "num": 102, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_netgetsockinfo", "elapsed_ms": 57}
+{"probe": "syscall", "num": 103, "name": "sys_compat.sigreturn", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 104, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_bind", "elapsed_ms": 59}
+{"probe": "syscall", "num": 105, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_setsockopt", "elapsed_ms": 60}
+{"probe": "syscall", "num": 106, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_listen", "elapsed_ms": 57}
+{"probe": "syscall", "num": 107, "name": "sys_obs_vtimes", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 108, "name": "sys_compat.sigvec", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 109, "name": "sys_compat.sigblock", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 110, "name": "sys_compat.sigsetmask", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 111, "name": "sys_compat.sigsuspend", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 112, "name": "sys_compat.sigstack", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 113, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_socketex", "elapsed_ms": 56}
+{"probe": "syscall", "num": 114, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_socketclose", "elapsed_ms": 55}
+{"probe": "syscall", "num": 115, "name": "sys_obs_vtrace", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 116, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_gettimeofday", "elapsed_ms": 59}
+{"probe": "syscall", "num": 117, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_getrusage", "elapsed_ms": 59}
+{"probe": "syscall", "num": 118, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_getsockopt", "elapsed_ms": 77}
+{"probe": "syscall", "num": 119, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number119", "elapsed_ms": 70}
+{"probe": "syscall", "num": 120, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_readv", "elapsed_ms": 66}
+{"probe": "syscall", "num": 121, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_writev", "elapsed_ms": 56}
+{"probe": "syscall", "num": 122, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_settimeofday", "elapsed_ms": 61}
+{"probe": "syscall", "num": 123, "name": "sys_fchown", "result": "kernel_panic/console_hang", "elapsed_ms": 10032}
+{"probe": "syscall", "num": 124, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_fchmod", "elapsed_ms": 63}
+{"probe": "syscall", "num": 125, "result": "ok", "ret": "0x4", "errno": -1, "errstr": "?", "name": "sys_netgetiflist", "elapsed_ms": 55}
+{"probe": "syscall", "num": 126, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setreuid", "elapsed_ms": 63}
+{"probe": "syscall", "num": 127, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setregid", "elapsed_ms": 55}
+{"probe": "syscall", "num": 128, "name": "sys_rename", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 129, "name": "sys_compat.truncate", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 130, "name": "sys_compat.ftruncate", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 131, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_flock", "elapsed_ms": 60}
+{"probe": "syscall", "num": 132, "name": "sys_mkfifo", "result": "kernel_panic/console_hang", "elapsed_ms": 10032}
+{"probe": "syscall", "num": 133, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_sendto", "elapsed_ms": 81}
+{"probe": "syscall", "num": 134, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 38, "errstr": "Socket operation on non-socket", "name": "sys_shutdown", "elapsed_ms": 75}
+{"probe": "syscall", "num": 135, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 47, "errstr": "Address family not supported by protocol family", "name": "sys_socketpair", "elapsed_ms": 55}
+{"probe": "syscall", "num": 136, "name": "sys_mkdir", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 137, "name": "sys_rmdir", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 138, "name": "sys_utimes", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 139, "name": "sys_obs_4.2", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 140, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_adjtime", "elapsed_ms": 54}
+{"probe": "syscall", "num": 141, "result": "ok", "ret": "0x34", "errno": -1, "errstr": "?", "name": "sys_kqueueex", "elapsed_ms": 64}
+{"probe": "syscall", "num": 142, "name": "sys_compat.gethostid", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 143, "name": "sys_compat.sethostid", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 144, "name": "sys_compat.getrlimit", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 145, "name": "sys_compat.setrlimit", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 146, "name": "sys_compat.killpg", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 147, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setsid", "elapsed_ms": 82}
+{"probe": "syscall", "num": 148, "name": "sys_obsolete148", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 149, "name": "sys_compat.quota", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 150, "name": "sys_compat.getsockname", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 151, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number151", "elapsed_ms": 60}
+{"probe": "syscall", "num": 152, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number152", "elapsed_ms": 71}
+{"probe": "syscall", "num": 153, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number153", "elapsed_ms": 62}
+{"probe": "syscall", "num": 154, "name": "sys_nlm_syscall", "result": "kernel_panic/console_hang", "elapsed_ms": 10054}
+{"probe": "syscall", "num": 155, "name": "sys_nfssvc", "result": "kernel_panic/console_hang", "elapsed_ms": 10086}
+{"probe": "syscall", "num": 156, "name": "sys_compat.getdirentries", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 157, "name": "sys_compat4.statfs", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 158, "name": "sys_compat4.fstatfs", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 159, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number159", "elapsed_ms": 81}
+{"probe": "syscall", "num": 160, "name": "sys_obsolete160", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 161, "name": "sys_obsolete161", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 162, "name": "sys_compat4.getdomainname", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 163, "name": "sys_compat4.setdomainname", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 164, "name": "sys_compat4.uname", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 165, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_sysarch", "elapsed_ms": 56}
+{"probe": "syscall", "num": 166, "name": "sys_rtprio", "result": "kernel_panic/console_hang", "elapsed_ms": 10072}
+{"probe": "syscall", "num": 167, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number167", "elapsed_ms": 78}
+{"probe": "syscall", "num": 168, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number168", "elapsed_ms": 58}
+{"probe": "syscall", "num": 169, "name": "sys_semsys", "result": "kernel_panic/console_hang", "elapsed_ms": 10068}
+{"probe": "syscall", "num": 170, "name": "sys_msgsys", "result": "kernel_panic/console_hang", "elapsed_ms": 10090}
+{"probe": "syscall", "num": 171, "name": "sys_shmsys", "result": "kernel_panic/console_hang", "elapsed_ms": 10057}
+{"probe": "syscall", "num": 172, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number172", "elapsed_ms": 79}
+{"probe": "syscall", "num": 173, "name": "sys_compat6.pread", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 174, "name": "sys_compat6.pwrite", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 175, "name": "sys_obsolete175", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 176, "name": "sys_obsolete176", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 177, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number177", "elapsed_ms": 56}
+{"probe": "syscall", "num": 178, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number178", "elapsed_ms": 59}
+{"probe": "syscall", "num": 179, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number179", "elapsed_ms": 59}
+{"probe": "syscall", "num": 180, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number180", "elapsed_ms": 56}
+{"probe": "syscall", "num": 181, "name": "sys_setgid", "result": "kernel_panic/console_hang", "elapsed_ms": 10061}
+{"probe": "syscall", "num": 182, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_setegid", "elapsed_ms": 65}
+{"probe": "syscall", "num": 183, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_seteuid", "elapsed_ms": 71}
+{"probe": "syscall", "num": 184, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number184", "elapsed_ms": 54}
+{"probe": "syscall", "num": 185, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number185", "elapsed_ms": 56}
+{"probe": "syscall", "num": 186, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number186", "elapsed_ms": 66}
+{"probe": "syscall", "num": 187, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number187", "elapsed_ms": 63}
+{"probe": "syscall", "num": 188, "name": "sys_stat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 189, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_fstat", "elapsed_ms": 65}
+{"probe": "syscall", "num": 190, "name": "sys_lstat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 191, "name": "sys_pathconf", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 192, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_fpathconf", "elapsed_ms": 67}
+{"probe": "syscall", "num": 193, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number193", "elapsed_ms": 73}
+{"probe": "syscall", "num": 194, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_getrlimit", "elapsed_ms": 60}
+{"probe": "syscall", "num": 195, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_setrlimit", "elapsed_ms": 54}
+{"probe": "syscall", "num": 196, "name": "sys_getdirentries", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 197, "name": "sys_compat6.mmap", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 198, "name": "sys___syscall", "result": "skipped", "reason": "explicit skip (unsafe with zero args)"}
+{"probe": "syscall", "num": 199, "name": "sys_compat6.lseek", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 200, "name": "sys_compat6.truncate", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 201, "name": "sys_compat6.ftruncate", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 202, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys___sysctl", "elapsed_ms": 66}
+{"probe": "syscall", "num": 203, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_mlock", "elapsed_ms": 58}
+{"probe": "syscall", "num": 204, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_munlock", "elapsed_ms": 55}
+{"probe": "syscall", "num": 205, "name": "sys_obsolete205", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 206, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_futimes", "elapsed_ms": 65}
+{"probe": "syscall", "num": 207, "name": "sys_getpgid", "result": "kernel_panic/console_hang", "elapsed_ms": 10080}
+{"probe": "syscall", "num": 208, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number208", "elapsed_ms": 73}
+{"probe": "syscall", "num": 209, "name": "sys_poll", "result": "skipped", "reason": "blocks indefinitely with zero args (expected)"}
+{"probe": "syscall", "num": 210, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 66}
+{"probe": "syscall", "num": 211, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 56}
+{"probe": "syscall", "num": 212, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 55}
+{"probe": "syscall", "num": 213, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 64}
+{"probe": "syscall", "num": 214, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 58}
+{"probe": "syscall", "num": 215, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 55}
+{"probe": "syscall", "num": 216, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 64}
+{"probe": "syscall", "num": 217, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 57}
+{"probe": "syscall", "num": 218, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 57}
+{"probe": "syscall", "num": 219, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_lkmnosys", "elapsed_ms": 63}
+{"probe": "syscall", "num": 220, "name": "sys_compat7.__semctl", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 221, "name": "sys_semget", "result": "kernel_panic/console_hang", "elapsed_ms": 10082}
+{"probe": "syscall", "num": 222, "name": "sys_semop", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 223, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number223", "elapsed_ms": 72}
+{"probe": "syscall", "num": 224, "name": "sys_compat7.msgctl", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 225, "name": "sys_msgget", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 226, "name": "sys_msgsnd", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 227, "name": "sys_msgrcv", "result": "skipped", "reason": "blocks indefinitely with zero args (expected)"}
+{"probe": "syscall", "num": 228, "name": "sys_shmat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 229, "name": "sys_compat7.shmctl", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 230, "name": "sys_shmdt", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 231, "name": "sys_shmget", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 232, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_clock_gettime", "elapsed_ms": 61}
+{"probe": "syscall", "num": 233, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_clock_settime", "elapsed_ms": 59}
+{"probe": "syscall", "num": 234, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_clock_getres", "elapsed_ms": 55}
+{"probe": "syscall", "num": 235, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_ktimer_create", "elapsed_ms": 59}
+{"probe": "syscall", "num": 236, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ktimer_delete", "elapsed_ms": 54}
+{"probe": "syscall", "num": 237, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_ktimer_settime", "elapsed_ms": 62}
+{"probe": "syscall", "num": 238, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ktimer_gettime", "elapsed_ms": 58}
+{"probe": "syscall", "num": 239, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ktimer_getoverrun", "elapsed_ms": 54}
+{"probe": "syscall", "num": 240, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_nanosleep", "elapsed_ms": 63}
+{"probe": "syscall", "num": 241, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_ffclock_getcounter", "elapsed_ms": 60}
+{"probe": "syscall", "num": 242, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_ffclock_setestimate", "elapsed_ms": 57}
+{"probe": "syscall", "num": 243, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_ffclock_getestimate", "elapsed_ms": 60}
+{"probe": "syscall", "num": 244, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number244", "elapsed_ms": 60}
+{"probe": "syscall", "num": 245, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number245", "elapsed_ms": 59}
+{"probe": "syscall", "num": 246, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number246", "elapsed_ms": 54}
+{"probe": "syscall", "num": 247, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_clock_getcpuclockid2", "elapsed_ms": 63}
+{"probe": "syscall", "num": 248, "name": "sys_obsolete248", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 249, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number249", "elapsed_ms": 58}
+{"probe": "syscall", "num": 250, "name": "sys_minherit", "result": "kernel_panic/console_hang", "elapsed_ms": 10087}
+{"probe": "syscall", "num": 251, "name": "sys_rfork", "result": "skipped", "reason": "explicit skip (unsafe with zero args)"}
+{"probe": "syscall", "num": 252, "name": "sys_obsolete252", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 253, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_issetugid", "elapsed_ms": 72}
+{"probe": "syscall", "num": 254, "name": "sys_lchown", "result": "kernel_panic/console_hang", "elapsed_ms": 10072}
+{"probe": "syscall", "num": 255, "name": "sys_aio_read", "result": "kernel_panic/console_hang", "elapsed_ms": 10070}
+{"probe": "syscall", "num": 256, "name": "sys_aio_write", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 257, "name": "sys_obsolete257", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 258, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number258", "elapsed_ms": 59}
+{"probe": "syscall", "num": 259, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number259", "elapsed_ms": 60}
+{"probe": "syscall", "num": 260, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number260", "elapsed_ms": 71}
+{"probe": "syscall", "num": 261, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number261", "elapsed_ms": 54}
+{"probe": "syscall", "num": 262, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number262", "elapsed_ms": 63}
+{"probe": "syscall", "num": 263, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number263", "elapsed_ms": 60}
+{"probe": "syscall", "num": 264, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number264", "elapsed_ms": 56}
+{"probe": "syscall", "num": 265, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number265", "elapsed_ms": 63}
+{"probe": "syscall", "num": 266, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number266", "elapsed_ms": 63}
+{"probe": "syscall", "num": 267, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number267", "elapsed_ms": 59}
+{"probe": "syscall", "num": 268, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number268", "elapsed_ms": 55}
+{"probe": "syscall", "num": 269, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number269", "elapsed_ms": 59}
+{"probe": "syscall", "num": 270, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number270", "elapsed_ms": 55}
+{"probe": "syscall", "num": 271, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number271", "elapsed_ms": 57}
+{"probe": "syscall", "num": 272, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_getdents", "elapsed_ms": 60}
+{"probe": "syscall", "num": 273, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number273", "elapsed_ms": 62}
+{"probe": "syscall", "num": 274, "name": "sys_lchmod", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 275, "name": "sys_netbsd_lchown", "result": "kernel_panic/console_hang", "elapsed_ms": 10029}
+{"probe": "syscall", "num": 276, "name": "sys_lutimes", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 277, "name": "sys_netbsd_msync", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 278, "name": "sys_obsolete278", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 279, "name": "sys_obsolete279", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 280, "name": "sys_obsolete280", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 281, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number281", "elapsed_ms": 65}
+{"probe": "syscall", "num": 282, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number282", "elapsed_ms": 55}
+{"probe": "syscall", "num": 283, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number283", "elapsed_ms": 66}
+{"probe": "syscall", "num": 284, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number284", "elapsed_ms": 63}
+{"probe": "syscall", "num": 285, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number285", "elapsed_ms": 55}
+{"probe": "syscall", "num": 286, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number286", "elapsed_ms": 66}
+{"probe": "syscall", "num": 287, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number287", "elapsed_ms": 62}
+{"probe": "syscall", "num": 288, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number288", "elapsed_ms": 57}
+{"probe": "syscall", "num": 289, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_preadv", "elapsed_ms": 62}
+{"probe": "syscall", "num": 290, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_pwritev", "elapsed_ms": 59}
+{"probe": "syscall", "num": 291, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number291", "elapsed_ms": 55}
+{"probe": "syscall", "num": 292, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number292", "elapsed_ms": 62}
+{"probe": "syscall", "num": 293, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number293", "elapsed_ms": 60}
+{"probe": "syscall", "num": 294, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number294", "elapsed_ms": 56}
+{"probe": "syscall", "num": 295, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number295", "elapsed_ms": 55}
+{"probe": "syscall", "num": 296, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number296", "elapsed_ms": 66}
+{"probe": "syscall", "num": 297, "name": "sys_compat4.fhstatfs", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 298, "name": "sys_obsolete298", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 299, "name": "sys_obsolete299", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 300, "name": "sys_obsolete300", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 301, "name": "sys_obsolete301", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 302, "name": "sys_obsolete302", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 303, "name": "sys_obsolete303", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 304, "name": "sys_kldload", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 305, "name": "sys_kldunload", "result": "kernel_panic/console_hang", "elapsed_ms": 10041}
+{"probe": "syscall", "num": 306, "name": "sys_kldfind", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 307, "name": "sys_kldnext", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 308, "name": "sys_kldstat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 309, "name": "sys_kldfirstmod", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 310, "result": "ok", "ret": "0x35", "errno": -1, "errstr": "?", "name": "sys_getsid", "elapsed_ms": 59}
+{"probe": "syscall", "num": 311, "name": "sys_setresuid", "result": "kernel_panic/console_hang", "elapsed_ms": 10023}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "nullmap", "test": "fixed_anon_rw", "ok": true, "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument"}
+{"probe": "syscall", "num": 312, "name": "sys_setresgid", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 313, "name": "sys_obs_signanosleep", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 314, "name": "sys_aio_return", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 315, "name": "sys_aio_suspend", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 316, "name": "sys_aio_cancel", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 317, "name": "sys_aio_error", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 318, "name": "sys_compat6.aio_read", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 319, "name": "sys_compat6.aio_write", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 320, "name": "sys_compat6.lio_listio", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 321, "name": "sys_yield", "result": "kernel_panic/console_hang", "elapsed_ms": 10054}
+{"probe": "syscall", "num": 322, "name": "sys_obs_thr_sleep", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 323, "name": "sys_obs_thr_wakeup", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 324, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_mlockall", "elapsed_ms": 66}
+{"probe": "syscall", "num": 325, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 45, "errstr": "Operation not supported", "name": "sys_munlockall", "elapsed_ms": 64}
+{"probe": "syscall", "num": 326, "name": "sys___getcwd", "result": "kernel_panic/console_hang", "elapsed_ms": 10081}
+{"probe": "syscall", "num": 327, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sched_setparam", "elapsed_ms": 69}
+{"probe": "syscall", "num": 328, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sched_getparam", "elapsed_ms": 55}
+{"probe": "syscall", "num": 329, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sched_setscheduler", "elapsed_ms": 63}
+{"probe": "syscall", "num": 330, "result": "ok", "ret": "0x1", "errno": -1, "errstr": "?", "name": "sys_sched_getscheduler", "elapsed_ms": 60}
+{"probe": "syscall", "num": 331, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_sched_yield", "elapsed_ms": 62}
+{"probe": "syscall", "num": 332, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_sched_get_priority_max", "elapsed_ms": 60}
+{"probe": "syscall", "num": 333, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_sched_get_priority_min", "elapsed_ms": 59}
+{"probe": "syscall", "num": 334, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sched_rr_get_interval", "elapsed_ms": 56}
+{"probe": "syscall", "num": 335, "name": "sys_utrace", "result": "kernel_panic/console_hang", "elapsed_ms": 10074}
+{"probe": "syscall", "num": 336, "name": "sys_compat4.sendfile", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 337, "name": "sys_kldsym", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 338, "name": "sys_obsolete338", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 339, "name": "sys_nnpfs_syscall", "result": "kernel_panic/console_hang", "elapsed_ms": 10059}
+{"probe": "syscall", "num": 340, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_sigprocmask", "elapsed_ms": 85}
+{"probe": "syscall", "num": 341, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sigsuspend", "elapsed_ms": 64}
+{"probe": "syscall", "num": 342, "name": "sys_compat4.sigaction", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 343, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sigpending", "elapsed_ms": 60}
+{"probe": "syscall", "num": 344, "name": "sys_compat4.sigreturn", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 345, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sigtimedwait", "elapsed_ms": 58}
+{"probe": "syscall", "num": 346, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sigwaitinfo", "elapsed_ms": 61}
+{"probe": "syscall", "num": 347, "name": "sys_obsolete347", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 348, "name": "sys_obsolete348", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 349, "name": "sys_obsolete349", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 350, "name": "sys_obsolete350", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 351, "name": "sys_obsolete351", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 352, "name": "sys_obsolete352", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 353, "name": "sys_obsolete353", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 354, "name": "sys_obsolete354", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 355, "name": "sys_obsolete355", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 356, "name": "sys_obsolete356", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 357, "name": "sys_obsolete357", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 358, "name": "sys_obsolete358", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 359, "name": "sys_aio_waitcomplete", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 360, "name": "sys_getresuid", "result": "kernel_panic/console_hang", "elapsed_ms": 10051}
+{"probe": "syscall", "num": 361, "name": "sys_getresgid", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 362, "result": "ok", "ret": "0x28", "errno": -1, "errstr": "?", "name": "sys_kqueue", "elapsed_ms": 83}
+{"probe": "syscall", "num": 363, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_kevent", "elapsed_ms": 56}
+{"probe": "syscall", "num": 364, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number364", "elapsed_ms": 62}
+{"probe": "syscall", "num": 365, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number365", "elapsed_ms": 73}
+{"probe": "syscall", "num": 366, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number366", "elapsed_ms": 61}
+{"probe": "syscall", "num": 367, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number367", "elapsed_ms": 55}
+{"probe": "syscall", "num": 368, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number368", "elapsed_ms": 58}
+{"probe": "syscall", "num": 369, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number369", "elapsed_ms": 57}
+{"probe": "syscall", "num": 370, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number370", "elapsed_ms": 64}
+{"probe": "syscall", "num": 371, "name": "sys_obsolete371", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 372, "name": "sys_obsolete372", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 373, "name": "sys_obsolete373", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 374, "name": "sys___setugid", "result": "kernel_panic/console_hang", "elapsed_ms": 10079}
+{"probe": "syscall", "num": 375, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number375", "elapsed_ms": 61}
+{"probe": "syscall", "num": 376, "name": "sys_obsolete376", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 377, "name": "sys_afs3_syscall", "result": "kernel_panic/console_hang", "elapsed_ms": 10070}
+{"probe": "syscall", "num": 378, "name": "sys_nmount", "result": "kernel_panic/console_hang", "elapsed_ms": 10072}
+{"probe": "syscall", "num": 379, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_mtypeprotect", "elapsed_ms": 68}
+{"probe": "syscall", "num": 380, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number380", "elapsed_ms": 56}
+{"probe": "syscall", "num": 381, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number381", "elapsed_ms": 55}
+{"probe": "syscall", "num": 382, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number382", "elapsed_ms": 63}
+{"probe": "syscall", "num": 383, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number383", "elapsed_ms": 61}
+{"probe": "syscall", "num": 384, "name": "sys___mac_get_proc", "result": "kernel_panic/console_hang", "elapsed_ms": 10027}
+{"probe": "syscall", "num": 385, "name": "sys___mac_set_proc", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 386, "name": "sys___mac_get_fd", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 387, "name": "sys___mac_get_file", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 388, "name": "sys___mac_set_fd", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 389, "name": "sys___mac_set_file", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 390, "name": "sys_kenv", "result": "kernel_panic/console_hang", "elapsed_ms": 10053}
+{"probe": "syscall", "num": 391, "name": "sys_lchflags", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 392, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_uuidgen", "elapsed_ms": 79}
+{"probe": "syscall", "num": 393, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_sendfile", "elapsed_ms": 59}
+{"probe": "syscall", "num": 394, "name": "sys_mac_syscall", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 395, "name": "sys_getfsstat", "result": "kernel_panic/console_hang", "elapsed_ms": 10068}
+{"probe": "syscall", "num": 396, "name": "sys_statfs", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 397, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 1, "errstr": "Operation not permitted", "name": "sys_fstatfs", "elapsed_ms": 61}
+{"probe": "syscall", "num": 398, "name": "sys_obsolete398", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 399, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number399", "elapsed_ms": 78}
+{"probe": "syscall", "num": 400, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_close", "elapsed_ms": 67}
+{"probe": "syscall", "num": 401, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_post", "elapsed_ms": 56}
+{"probe": "syscall", "num": 402, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_wait", "elapsed_ms": 71}
+{"probe": "syscall", "num": 403, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_trywait", "elapsed_ms": 65}
+{"probe": "syscall", "num": 404, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_ksem_init", "elapsed_ms": 60}
+{"probe": "syscall", "num": 405, "name": "sys_ksem_open", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 406, "name": "sys_ksem_unlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 407, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_getvalue", "elapsed_ms": 52}
+{"probe": "syscall", "num": 408, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_destroy", "elapsed_ms": 61}
+{"probe": "syscall", "num": 409, "name": "sys___mac_get_pid", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 410, "name": "sys___mac_get_link", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 411, "name": "sys___mac_set_link", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 412, "name": "sys_obsolete412", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 413, "name": "sys_obsolete413", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 414, "name": "sys_obsolete414", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 415, "name": "sys___mac_execve", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 416, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_sigaction", "elapsed_ms": 73}
+{"probe": "syscall", "num": 417, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_sigreturn", "elapsed_ms": 53}
+{"probe": "syscall", "num": 418, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number418", "elapsed_ms": 61}
+{"probe": "syscall", "num": 419, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number419", "elapsed_ms": 52}
+{"probe": "syscall", "num": 420, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number420", "elapsed_ms": 52}
+{"probe": "syscall", "num": 421, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_getcontext", "elapsed_ms": 74}
+{"probe": "syscall", "num": 422, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_setcontext", "elapsed_ms": 65}
+{"probe": "syscall", "num": 423, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_swapcontext", "elapsed_ms": 63}
+{"probe": "syscall", "num": 424, "name": "sys_obsolete424", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 425, "name": "sys_obsolete425", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 426, "name": "sys_obsolete426", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 427, "name": "sys_obsolete427", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 428, "name": "sys_obsolete428", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 429, "result": "ok", "ret": "0xE", "errno": -1, "errstr": "?", "name": "sys_sigwait", "elapsed_ms": 56}
+{"probe": "syscall", "num": 430, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_thr_create", "elapsed_ms": 54}
+{"probe": "syscall", "num": 431, "name": "sys_thr_exit", "result": "skipped", "reason": "explicit skip (unsafe with zero args)"}
+{"probe": "syscall", "num": 432, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_thr_self", "elapsed_ms": 65}
+{"probe": "syscall", "num": 433, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 3, "errstr": "No such process", "name": "sys_thr_kill", "elapsed_ms": 65}
+{"probe": "syscall", "num": 434, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number434", "elapsed_ms": 62}
+{"probe": "syscall", "num": 435, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number435", "elapsed_ms": 63}
+{"probe": "syscall", "num": 436, "name": "sys_obsolete436", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 437, "name": "sys_obsolete437", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 438, "name": "sys_obsolete438", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 439, "name": "sys_obsolete439", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 440, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number440", "elapsed_ms": 62}
+{"probe": "syscall", "num": 441, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ksem_timedwait", "elapsed_ms": 63}
+{"probe": "syscall", "num": 442, "name": "sys_thr_suspend", "result": "loader_hung_or_no_response", "elapsed_ms": 12113}
+{"probe": "syscall", "num": 443, "name": "sys_thr_wake", "result": "loader_hung_or_no_response", "elapsed_ms": 12154}
+{"probe": "syscall", "num": 444, "name": "sys_kldunloadf", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 445, "name": "sys_obsolete445", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 446, "name": "sys_obsolete446", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 447, "name": "sys_obsolete447", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 448, "name": "sys_obsolete448", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 449, "name": "sys_obsolete449", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 450, "name": "sys_obsolete450", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 451, "name": "sys_obsolete451", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 452, "name": "sys_obsolete452", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 453, "name": "sys_obsolete453", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 454, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 45, "errstr": "Operation not supported", "name": "sys__umtx_op", "elapsed_ms": 60}
+{"probe": "syscall", "num": 455, "name": "sys_thr_new", "result": "kernel_panic/console_hang", "elapsed_ms": 10035}
+{"probe": "syscall", "num": 456, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_sigqueue", "elapsed_ms": 76}
+{"probe": "syscall", "num": 457, "name": "sys_kmq_open", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 458, "name": "sys_kmq_setattr", "result": "kernel_panic/console_hang", "elapsed_ms": 10081}
+{"probe": "syscall", "num": 459, "name": "sys_kmq_timedreceive", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 460, "name": "sys_kmq_timedsend", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 461, "name": "sys_kmq_notify", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 462, "name": "sys_kmq_unlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 463, "name": "sys_obsolete463", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 464, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 3, "errstr": "No such process", "name": "sys_thr_set_name", "elapsed_ms": 68}
+{"probe": "syscall", "num": 465, "name": "sys_aio_fsync", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 466, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_rtprio_thread", "elapsed_ms": 63}
+{"probe": "syscall", "num": 467, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number467", "elapsed_ms": 66}
+{"probe": "syscall", "num": 468, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number468", "elapsed_ms": 63}
+{"probe": "syscall", "num": 469, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number469", "elapsed_ms": 56}
+{"probe": "syscall", "num": 470, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number470", "elapsed_ms": 66}
+{"probe": "syscall", "num": 471, "name": "sys_obsolete471", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 472, "name": "sys_obsolete472", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 473, "name": "sys_obsolete473", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 474, "name": "sys_obsolete474", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 475, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_pread", "elapsed_ms": 67}
+{"probe": "syscall", "num": 476, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 9, "errstr": "Bad file descriptor", "name": "sys_pwrite", "elapsed_ms": 64}
+{"probe": "syscall", "num": 477, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_mmap", "elapsed_ms": 63}
+{"probe": "syscall", "num": 478, "result": "ok", "ret": "0x0", "errno": -1, "errstr": "?", "name": "sys_lseek", "elapsed_ms": 65}
+{"probe": "syscall", "num": 479, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_truncate", "elapsed_ms": 65}
+{"probe": "syscall", "num": 480, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 22, "errstr": "Invalid argument", "name": "sys_ftruncate", "elapsed_ms": 65}
+{"probe": "syscall", "num": 481, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 3, "errstr": "No such process", "name": "sys_thr_kill2", "elapsed_ms": 64}
+{"probe": "syscall", "num": 482, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 14, "errstr": "Bad address", "name": "sys_shm_open", "elapsed_ms": 65}
+{"probe": "syscall", "num": 483, "name": "sys_shm_unlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 484, "name": "sys_cpuset", "result": "kernel_panic/console_hang", "elapsed_ms": 10050}
+{"probe": "syscall", "num": 485, "name": "sys_cpuset_setid", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 486, "name": "sys_cpuset_getid", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 487, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 34, "errstr": "Result too large", "name": "sys_cpuset_getaffinity", "elapsed_ms": 77}
+{"probe": "syscall", "num": 488, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 34, "errstr": "Result too large", "name": "sys_cpuset_setaffinity", "elapsed_ms": 63}
+{"probe": "syscall", "num": 489, "name": "sys_obsolete489", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 490, "name": "sys_fchmodat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 491, "name": "sys_fchownat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 492, "name": "sys_obsolete492", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 493, "name": "sys_fstatat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 494, "name": "sys_futimesat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 495, "name": "sys_linkat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 496, "name": "sys_mkdirat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 497, "name": "sys_mkfifoat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 498, "name": "sys_mknodat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 499, "name": "sys_openat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 500, "name": "sys_obsolete500", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 501, "name": "sys_renameat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 502, "name": "sys_symlinkat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 503, "name": "sys_unlinkat", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 504, "name": "sys_obsolete504", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 505, "name": "sys_gssd_syscall", "result": "kernel_panic/console_hang", "elapsed_ms": 10066}
+{"probe": "syscall", "num": 506, "name": "sys_obsolete506", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 507, "name": "sys_obsolete507", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 508, "name": "sys_obsolete508", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 509, "name": "sys_obsolete509", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 510, "name": "sys___semctl", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 511, "name": "sys_msgctl", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 512, "name": "sys_shmctl", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 513, "name": "sys_obsolete513", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 514, "name": "sys_obs_cap_new", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 515, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys___cap_rights_get", "elapsed_ms": 70}
+{"probe": "syscall", "num": 516, "name": "sys_cap_enter", "result": "kernel_panic/console_hang", "elapsed_ms": 10094}
+{"probe": "syscall", "num": 517, "name": "sys_cap_getmode", "result": "kernel_panic/console_hang", "elapsed_ms": 10060}
+{"probe": "syscall", "num": 518, "name": "sys_pdfork", "result": "kernel_panic/console_hang", "elapsed_ms": 10079}
+{"probe": "syscall", "num": 519, "name": "sys_pdkill", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 520, "name": "sys_pdgetpid", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 521, "result": "ok", "ret": "0xFFFFFFFFFFFFFFFF", "errno": 78, "errstr": "Function not implemented", "name": "sys_number521", "elapsed_ms": 57}
+{"probe": "syscall", "num": 522, "name": "sys_pselect", "result": "skipped", "reason": "blocks indefinitely with zero args (expected)"}
+{"probe": "syscall", "num": 523, "name": "sys_obsolete523", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 524, "name": "sys_obsolete524", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 525, "name": "sys_rctl_get_racct", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 526, "name": "sys_rctl_get_rules", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 527, "name": "sys_rctl_get_limits", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 528, "name": "sys_rctl_add_rule", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 529, "name": "sys_rctl_remove_rule", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 530, "name": "sys_obsolete530", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 531, "name": "sys_obsolete531", "result": "skipped", "reason": "deprecated thunk class (panic-risk pattern, deferred)"}
+{"probe": "syscall", "num": 532, "name": "sys_regmgr_call", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 533, "name": "sys_jitshm_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 534, "name": "sys_jitshm_alias", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 535, "name": "sys_dl_get_list", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 536, "name": "sys_dl_get_info", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 537, "name": "sys_obsolete537", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 538, "name": "sys_evf_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 539, "name": "sys_evf_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 540, "name": "sys_evf_open", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 541, "name": "sys_evf_close", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 542, "name": "sys_evf_wait", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 543, "name": "sys_evf_trywait", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 544, "name": "sys_evf_set", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 545, "name": "sys_evf_clear", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 546, "name": "sys_evf_cancel", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 547, "name": "sys_query_memory_protection", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 548, "name": "sys_batch_map", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 549, "name": "sys_osem_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 550, "name": "sys_osem_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 551, "name": "sys_osem_open", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 552, "name": "sys_osem_close", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 553, "name": "sys_osem_wait", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 554, "name": "sys_osem_trywait", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 555, "name": "sys_osem_post", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 556, "name": "sys_osem_cancel", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 557, "name": "sys_namedobj_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 558, "name": "sys_namedobj_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 559, "name": "sys_set_vm_container", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 560, "name": "sys_debug_init", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 561, "name": "sys_suspend_process", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 562, "name": "sys_resume_process", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 563, "name": "sys_opmc_enable", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 564, "name": "sys_opmc_disable", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 565, "name": "sys_opmc_set_ctl", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 566, "name": "sys_opmc_set_ctr", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 567, "name": "sys_opmc_get_ctr", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 568, "name": "sys_budget_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 569, "name": "sys_budget_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 570, "name": "sys_budget_get", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 571, "name": "sys_budget_set", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 572, "name": "sys_virtual_query", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 573, "name": "sys_mdbg_call", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 574, "name": "sys_obs_sblock_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 575, "name": "sys_obs_sblock_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 576, "name": "sys_obs_sblock_enter", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 577, "name": "sys_obs_sblock_exit", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 578, "name": "sys_obs_sblock_xenter", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 579, "name": "sys_obs_sblock_xexit", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 580, "name": "sys_obs_eport_create", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 581, "name": "sys_obs_eport_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 582, "name": "sys_obs_eport_trigger", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 583, "name": "sys_obs_eport_open", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 584, "name": "sys_obs_eport_close", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 585, "name": "sys_is_in_sandbox", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 586, "name": "sys_dmem_container", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 587, "name": "sys_get_authinfo", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 588, "name": "sys_mname", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 589, "name": "sys_dynlib_dlopen", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 590, "name": "sys_dynlib_dlclose", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 591, "name": "sys_dynlib_dlsym", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 592, "name": "sys_dynlib_get_list", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 593, "name": "sys_dynlib_get_info", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 594, "name": "sys_dynlib_load_prx", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 595, "name": "sys_dynlib_unload_prx", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 596, "name": "sys_dynlib_do_copy_relocations", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 597, "name": "sys_dynlib_prepare_dlclose", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 598, "name": "sys_dynlib_get_proc_param", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 599, "name": "sys_dynlib_process_needed_and_relocate", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 600, "name": "sys_sandbox_path", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 601, "name": "sys_mdbg_service", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 602, "name": "sys_randomized_path", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 603, "name": "sys_rdup", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 604, "name": "sys_dl_get_metadata", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 605, "name": "sys_workaround8849", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 606, "name": "sys_is_development_mode", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 607, "name": "sys_get_self_auth_info", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 608, "name": "sys_dynlib_get_info_ex", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 609, "name": "sys_budget_getid", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 610, "name": "sys_budget_get_ptype", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 611, "name": "sys_get_paging_stats_of_all_threads", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 612, "name": "sys_get_proc_type_info", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 613, "name": "sys_get_resident_count", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 614, "name": "sys_prepare_to_suspend_process", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 615, "name": "sys_get_resident_fmem_count", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 616, "name": "sys_thr_get_name", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 617, "name": "sys_set_gpo", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 618, "name": "sys_get_paging_stats_of_all_objects", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 619, "name": "sys_test_debug_rwmem", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 620, "name": "sys_free_stack", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 621, "name": "sys_suspend_system", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 622, "name": "sys_ipmimgr_call", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 623, "name": "sys_get_gpo", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 624, "name": "sys_get_vm_map_timestamp", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 625, "name": "sys_opmc_set_hw", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 626, "name": "sys_opmc_get_hw", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 627, "name": "sys_get_cpu_usage_all", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 628, "name": "sys_mmap_dmem", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 629, "name": "sys_physhm_open", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 630, "name": "sys_physhm_unlink", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 631, "name": "sys_resume_internal_hdd", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 632, "name": "sys_thr_suspend_ucontext", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 633, "name": "sys_thr_resume_ucontext", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 634, "name": "sys_thr_get_ucontext", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 635, "name": "sys_thr_set_ucontext", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 636, "name": "sys_set_timezone_info", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 637, "name": "sys_set_phys_fmem_limit", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 638, "name": "sys_utc_to_localtime", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 639, "name": "sys_localtime_to_utc", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 640, "name": "sys_set_uevt", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 641, "name": "sys_get_cpu_usage_proc", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 642, "name": "sys_get_map_statistics", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 643, "name": "sys_set_chicken_switches", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 644, "name": "sys_number644", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 645, "name": "sys_number645", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 646, "name": "sys_get_kernel_mem_statistics", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 647, "name": "sys_get_sdk_compiled_version", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 648, "name": "sys_app_state_change", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 649, "name": "sys_dynlib_get_obj_member", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 650, "name": "sys_budget_get_ptype_of_budget", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 651, "name": "sys_prepare_to_resume_process", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 652, "name": "sys_process_terminate", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 653, "name": "sys_blockpool_open", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 654, "name": "sys_blockpool_map", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 655, "name": "sys_blockpool_unmap", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 656, "name": "sys_dynlib_get_info_for_libdbg", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 657, "name": "sys_blockpool_batch", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 658, "name": "sys_fdatasync", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 659, "name": "sys_dynlib_get_list2", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 660, "name": "sys_dynlib_get_info2", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 661, "name": "sys_aio_submit", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 662, "name": "sys_aio_multi_delete", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 663, "name": "sys_aio_multi_wait", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 664, "name": "sys_aio_multi_poll", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 665, "name": "sys_aio_get_data", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 666, "name": "sys_aio_multi_cancel", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 667, "name": "sys_get_bio_usage_all", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 668, "name": "sys_aio_create", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 669, "name": "sys_aio_submit_cmd", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 670, "name": "sys_aio_init", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 671, "name": "sys_get_page_table_stats", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 672, "name": "sys_dynlib_get_list_for_libdbg", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 673, "name": "sys_blockpool_move", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 674, "name": "sys_virtual_query_all", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 675, "name": "sys_reserve_2mb_page", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 676, "name": "sys_cpumode_yield", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 677, "name": "sys_wait6", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 678, "name": "sys_cap_rights_limit", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 679, "name": "sys_cap_ioctls_limit", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 680, "name": "sys_cap_ioctls_get", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 681, "name": "sys_cap_fcntls_limit", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 682, "name": "sys_cap_fcntls_get", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 683, "name": "sys_bindat", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 684, "name": "sys_connectat", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 685, "name": "sys_chflagsat", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 686, "name": "sys_accept4", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 687, "name": "sys_pipe2", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 688, "name": "sys_aio_mlock", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 689, "name": "sys_procctl", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 690, "name": "sys_ppoll", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 691, "name": "sys_futimens", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 692, "name": "sys_utimensat", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 693, "name": "sys_numa_getaffinity", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 694, "name": "sys_numa_setaffinity", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 695, "name": "sys_number695", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 696, "name": "sys_number696", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 697, "name": "sys_number697", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 698, "name": "sys_number698", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 699, "name": "sys_number699", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 700, "name": "sys_apr_submit", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 701, "name": "sys_apr_resolve", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 702, "name": "sys_apr_stat", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 703, "name": "sys_apr_wait", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 704, "name": "sys_apr_ctrl", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 705, "name": "sys_get_phys_page_size", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 706, "name": "sys_begin_app_mount", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 707, "name": "sys_end_app_mount", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 708, "name": "sys_fsc2h_ctrl", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 709, "name": "sys_streamwrite", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 710, "name": "sys_app_save", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 711, "name": "sys_app_restore", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 712, "name": "sys_saved_app_delete", "result": "skipped", "reason": "deferred: NULL-path triage (panic-risk class, argscan later)"}
+{"probe": "syscall", "num": 713, "name": "sys_get_ppr_sdk_compiled_version", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 714, "name": "sys_notify_app_event", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 715, "name": "sys_ioreq", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 716, "name": "sys_openintr", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 717, "name": "sys_dl_get_info_2", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 718, "name": "sys_acinfo_add", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 719, "name": "sys_acinfo_delete", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 720, "name": "sys_acinfo_get_all_for_coredump", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 721, "name": "sys_ampr_ctrl_debug", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}
+{"probe": "syscall", "num": 722, "name": "workspace_ctrl", "result": "skipped", "reason": "deferred: Sony custom zone (valid-arg probes, not zero-arg)"}

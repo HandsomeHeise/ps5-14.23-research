@@ -1,0 +1,5 @@
+[p3] running exec2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"sync_bytes","v":"0xB0FC300001337B8"}
+  [udp] {"probe":"p3","name":"exec","c":"pre_call_jit"}
+  {"probe":"p3","name":"exec","c":"sync_bytes","v":"0xB0FC300001337B8"}
+  {"probe":"p3","name":"exec","c":"pre_call_jit"}

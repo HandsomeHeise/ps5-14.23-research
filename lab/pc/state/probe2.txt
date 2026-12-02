@@ -1,0 +1,117 @@
+[p3] running probe2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"p2","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"p2","c":"dl_list","ret":0,"errno":9,"count":44}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":0,"h":"0x0"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":1,"h":"0x2001"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":2,"h":"0x2"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":3,"h":"0x11"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":4,"h":"0x13"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":5,"h":"0x14"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":6,"h":"0x1E"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":7,"h":"0x2D"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":8,"h":"0x2E"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":9,"h":"0x2F"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":10,"h":"0x30"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":11,"h":"0x31"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":12,"h":"0x32"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":13,"h":"0x33"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":14,"h":"0x35"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":15,"h":"0x38"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":16,"h":"0x3B"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":17,"h":"0x3C"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":18,"h":"0x3D"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":19,"h":"0x43"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":20,"h":"0x45"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":21,"h":"0x47"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":22,"h":"0x49"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":23,"h":"0x4A"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":24,"h":"0x76"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":25,"h":"0x77"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":26,"h":"0x78"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":27,"h":"0x89"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":28,"h":"0x8A"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":29,"h":"0x8C"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":30,"h":"0x8E"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":31,"h":"0x8F"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":32,"h":"0x91"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":33,"h":"0x98"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":34,"h":"0x9A"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":35,"h":"0x9C"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":36,"h":"0x9D"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":37,"h":"0x9F"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":38,"h":"0xA0"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":39,"h":"0xA5"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":40,"h":"0xA7"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":41,"h":"0xB0"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":42,"h":"0xB2"}
+  [udp] {"probe":"p3","name":"p2","c":"id","i":43,"h":"0xB4"}
+  [udp] {"probe":"p3","name":"p2","c":"info","i":0,"h":"0x0","ret":-1,"errno":22,"name":"................................................................"}
+  [udp] {"probe":"p3","name":"p2","c":"info","i":1,"h":"0x2001","ret":-1,"errno":22,"name":"................................................................"}
+  [udp] {"probe":"p3","name":"p2","c":"info","i":2,"h":"0x2","ret":-1,"errno":22,"name":"................................................................"}
+  [udp] {"probe":"p3","name":"p2","c":"info","i":3,"h":"0x11","ret":-1,"errno":22,"name":"................................................................"}
+  [udp] {"probe":"p3","name":"p2","c":"sandbox","ret":1}
+  [udp] {"probe":"p3","name":"p2","c":"devmode","ret":0}
+  [udp] {"probe":"p3","name":"p2","c":"gpo","ret":-1}
+  [udp] {"probe":"p3","name":"p2","c":"thr_self","tid":-1}
+  [udp] {"probe":"p3","name":"p2","c":"uc_self","ret":-1,"errno":3}
+  [udp] {"probe":"p3","name":"p2","c":"uc_tid1","ret":-1,"errno":3}
+  [udp] {"probe":"p3","name":"p2","c":"opmc_get_hw","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"p2","c":"done"}
+  {"probe":"p3","name":"p2","c":"boot","pid":126}
+  {"probe":"p3","name":"p2","c":"dl_list","ret":0,"errno":9,"count":44}
+  {"probe":"p3","name":"p2","c":"id","i":0,"h":"0x0"}
+  {"probe":"p3","name":"p2","c":"id","i":1,"h":"0x2001"}
+  {"probe":"p3","name":"p2","c":"id","i":2,"h":"0x2"}
+  {"probe":"p3","name":"p2","c":"id","i":3,"h":"0x11"}
+  {"probe":"p3","name":"p2","c":"id","i":4,"h":"0x13"}
+  {"probe":"p3","name":"p2","c":"id","i":5,"h":"0x14"}
+  {"probe":"p3","name":"p2","c":"id","i":6,"h":"0x1E"}
+  {"probe":"p3","name":"p2","c":"id","i":7,"h":"0x2D"}
+  {"probe":"p3","name":"p2","c":"id","i":8,"h":"0x2E"}
+  {"probe":"p3","name":"p2","c":"id","i":9,"h":"0x2F"}
+  {"probe":"p3","name":"p2","c":"id","i":10,"h":"0x30"}
+  {"probe":"p3","name":"p2","c":"id","i":11,"h":"0x31"}
+  {"probe":"p3","name":"p2","c":"id","i":12,"h":"0x32"}
+  {"probe":"p3","name":"p2","c":"id","i":13,"h":"0x33"}
+  {"probe":"p3","name":"p2","c":"id","i":14,"h":"0x35"}
+  {"probe":"p3","name":"p2","c":"id","i":15,"h":"0x38"}
+  {"probe":"p3","name":"p2","c":"id","i":16,"h":"0x3B"}
+  {"probe":"p3","name":"p2","c":"id","i":17,"h":"0x3C"}
+  {"probe":"p3","name":"p2","c":"id","i":18,"h":"0x3D"}
+  {"probe":"p3","name":"p2","c":"id","i":19,"h":"0x43"}
+  {"probe":"p3","name":"p2","c":"id","i":20,"h":"0x45"}
+  {"probe":"p3","name":"p2","c":"id","i":21,"h":"0x47"}
+  {"probe":"p3","name":"p2","c":"id","i":22,"h":"0x49"}
+  {"probe":"p3","name":"p2","c":"id","i":23,"h":"0x4A"}
+  {"probe":"p3","name":"p2","c":"id","i":24,"h":"0x76"}
+  {"probe":"p3","name":"p2","c":"id","i":25,"h":"0x77"}
+  {"probe":"p3","name":"p2","c":"id","i":26,"h":"0x78"}
+  {"probe":"p3","name":"p2","c":"id","i":27,"h":"0x89"}
+  {"probe":"p3","name":"p2","c":"id","i":28,"h":"0x8A"}
+  {"probe":"p3","name":"p2","c":"id","i":29,"h":"0x8C"}
+  {"probe":"p3","name":"p2","c":"id","i":30,"h":"0x8E"}
+  {"probe":"p3","name":"p2","c":"id","i":31,"h":"0x8F"}
+  {"probe":"p3","name":"p2","c":"id","i":32,"h":"0x91"}
+  {"probe":"p3","name":"p2","c":"id","i":33,"h":"0x98"}
+  {"probe":"p3","name":"p2","c":"id","i":34,"h":"0x9A"}
+  {"probe":"p3","name":"p2","c":"id","i":35,"h":"0x9C"}
+  {"probe":"p3","name":"p2","c":"id","i":36,"h":"0x9D"}
+  {"probe":"p3","name":"p2","c":"id","i":37,"h":"0x9F"}
+  {"probe":"p3","name":"p2","c":"id","i":38,"h":"0xA0"}
+  {"probe":"p3","name":"p2","c":"id","i":39,"h":"0xA5"}
+  {"probe":"p3","name":"p2","c":"id","i":40,"h":"0xA7"}
+  {"probe":"p3","name":"p2","c":"id","i":41,"h":"0xB0"}
+  {"probe":"p3","name":"p2","c":"id","i":42,"h":"0xB2"}
+  {"probe":"p3","name":"p2","c":"id","i":43,"h":"0xB4"}
+  {"probe":"p3","name":"p2","c":"info","i":0,"h":"0x0","ret":-1,"errno":22,"name":"................................................................"}
+  {"probe":"p3","name":"p2","c":"info","i":1,"h":"0x2001","ret":-1,"errno":22,"name":"................................................................"}
+  {"probe":"p3","name":"p2","c":"info","i":2,"h":"0x2","ret":-1,"errno":22,"name":"................................................................"}
+  {"probe":"p3","name":"p2","c":"info","i":3,"h":"0x11","ret":-1,"errno":22,"name":"................................................................"}
+  {"probe":"p3","name":"p2","c":"sandbox","ret":1}
+  {"probe":"p3","name":"p2","c":"devmode","ret":0}
+  {"probe":"p3","name":"p2","c":"gpo","ret":-1}
+  {"probe":"p3","name":"p2","c":"thr_self","tid":-1}
+  {"probe":"p3","name":"p2","c":"uc_self","ret":-1,"errno":3}
+  {"probe":"p3","name":"p2","c":"uc_tid1","ret":-1,"errno":3}
+  {"probe":"p3","name":"p2","c":"opmc_get_hw","ret":-1,"errno":22}
+  {"probe":"p3","name":"p2","c":"done"}

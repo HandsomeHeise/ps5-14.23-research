@@ -1,0 +1,23 @@
+[p3] running dmem3 on 10.10.10.145
+  [udp] {"probe":"p3","name":"dm","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"dm","c":"p_00001000","phys":"0x1000","ret":"0x80020016","addr":"0x0"}
+  [udp] {"probe":"p3","name":"dm","c":"p_00100000","phys":"0x100000","addr":"0x2117D0000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"p_01000000","phys":"0x1000000","addr":"0x2117E0000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"p_04000000","phys":"0x4000000","addr":"0x2117F0000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"p_10000000","phys":"0x10000000","addr":"0x212D40000","hex":"0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"p_40000000","phys":"0x40000000","addr":"0x212D50000","hex":"0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"p_80000000","phys":"0x80000000","ret":"0x8002000D","addr":"0x0"}
+  [udp] {"probe":"p3","name":"dm","c":"p_100000000","phys":"0x100000000","ret":"0x8002000D","addr":"0x0"}
+  [udp] {"probe":"p3","name":"dm","c":"p_11ff00000","phys":"0x11FF00000","ret":"0x8002000D","addr":"0x0"}
+  [udp] {"probe":"p3","name":"dm","c":"done"}
+  {"probe":"p3","name":"dm","c":"boot","pid":126}
+  {"probe":"p3","name":"dm","c":"p_00001000","phys":"0x1000","ret":"0x80020016","addr":"0x0"}
+  {"probe":"p3","name":"dm","c":"p_00100000","phys":"0x100000","addr":"0x2117D0000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"p_01000000","phys":"0x1000000","addr":"0x2117E0000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"p_04000000","phys":"0x4000000","addr":"0x2117F0000","hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"p_10000000","phys":"0x10000000","addr":"0x212D40000","hex":"0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  {"probe":"p3","name":"dm","c":"p_40000000","phys":"0x40000000","addr":"0x212D50000","hex":"0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  {"probe":"p3","name":"dm","c":"p_80000000","phys":"0x80000000","ret":"0x8002000D","addr":"0x0"}
+  {"probe":"p3","name":"dm","c":"p_100000000","phys":"0x100000000","ret":"0x8002000D","addr":"0x0"}
+  {"probe":"p3","name":"dm","c":"p_11ff00000","phys":"0x11FF00000","ret":"0x8002000D","addr":"0x0"}
+  {"probe":"p3","name":"dm","c":"done"}

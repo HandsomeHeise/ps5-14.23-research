@@ -1,0 +1,19 @@
+[p3] running thr1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"thr","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"thr","c":"thr_self","ret":0,"errno":9,"tid":101767}
+  [udp] {"probe":"p3","name":"thr","c":"uc_self","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"thr","c":"uc_self_sz","ret":-1,"errno":22}
+  [udp] {"probe":"p3","name":"thr","c":"uc_tid","tid":1,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  [udp] {"probe":"p3","name":"thr","c":"uc_tid","tid":2,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  [udp] {"probe":"p3","name":"thr","c":"uc_tid","tid":0,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  [udp] {"probe":"p3","name":"thr","c":"uc_tid","tid":2147483647,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  [udp] {"probe":"p3","name":"thr","c":"done"}
+  {"probe":"p3","name":"thr","c":"boot","pid":126}
+  {"probe":"p3","name":"thr","c":"thr_self","ret":0,"errno":9,"tid":101767}
+  {"probe":"p3","name":"thr","c":"uc_self","ret":-1,"errno":22}
+  {"probe":"p3","name":"thr","c":"uc_self_sz","ret":-1,"errno":22}
+  {"probe":"p3","name":"thr","c":"uc_tid","tid":1,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  {"probe":"p3","name":"thr","c":"uc_tid","tid":2,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  {"probe":"p3","name":"thr","c":"uc_tid","tid":0,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  {"probe":"p3","name":"thr","c":"uc_tid","tid":2147483647,"ret":-1,"errno":3,"first":"0xCCCCCCCCCCCCCCCC"}
+  {"probe":"p3","name":"thr","c":"done"}

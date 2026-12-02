@@ -1,0 +1,39 @@
+[p3] running exec7 on 10.10.10.145
+  [udp] {"probe":"p3","name":"exec","c":"boot","pid":292}
+  {"probe":"p3","name":"exec","c":"boot","pid":292}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_summary","first_code":"0x9009D8000","last_code":"0x9009E2000","fillers":53}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A17000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A16000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A15000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A14000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A13000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A12000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A11000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A10000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A0F000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A0E000","v":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"target","addr":"0x900A17000","before":"0xB0F0B0F0B0F0B0F"}
+  [udp] {"probe":"p3","name":"exec","c":"pv_target","addr":"0x900A17000","start":"0x9009D8000","end":"0x900A18000","prot":5}
+  [udp] {"probe":"p3","name":"exec","c":"pre_write"}
+  [udp] {"probe":"p3","name":"exec","c":"post_write","ok":true,"err":"nil"}
+  [udp] {"probe":"p3","name":"exec","c":"readback","v":"0xB0FC300001337B8"}
+  [udp] {"probe":"p3","name":"exec","c":"write_mismatch"}
+  [udp] {"probe":"p3","name":"exec","c":"done"}
+  {"probe":"p3","name":"exec","c":"scan256_summary","first_code":"0x9009D8000","last_code":"0x9009E2000","fillers":53}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A17000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A16000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A15000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A14000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A13000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A12000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A11000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A10000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A0F000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"scan256_tail","addr":"0x900A0E000","v":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"target","addr":"0x900A17000","before":"0xB0F0B0F0B0F0B0F"}
+  {"probe":"p3","name":"exec","c":"pv_target","addr":"0x900A17000","start":"0x9009D8000","end":"0x900A18000","prot":5}
+  {"probe":"p3","name":"exec","c":"pre_write"}
+  {"probe":"p3","name":"exec","c":"post_write","ok":true,"err":"nil"}
+  {"probe":"p3","name":"exec","c":"readback","v":"0xB0FC300001337B8"}
+  {"probe":"p3","name":"exec","c":"write_mismatch"}
+  {"probe":"p3","name":"exec","c":"done"}

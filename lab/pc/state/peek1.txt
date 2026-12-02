@@ -1,0 +1,23 @@
+[p3] running peek1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"peek","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"peek","c":"map","phys":"0x12288000","ret":"0x0","va":"0x2A3644000"}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x2370","s":"SceKernelLibc...SceKernelLibcEh.........## internel error in libkernl.a!........SceKerneltopThread......SceKernelDelayThread...."}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x23F0","s":"TTY: packet size larger than expect.....TTY: receive error......TTY: send err %d........TTY: err ti->wlen=%08x..# TLB spad=0 ker"}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x2470","s":"nel=1:%d default=%d:%d extended=%d:%d...# TLB over flow (1).....# TLB over flow (2).....# TLB over flow (3).....sceCdCbfunc= %d "}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x24F0","s":"sceCdCbfunc_num= %d.....SceCdCallbackThread.....SceCdNcmdSema...SceCdScmdSema...SceCdRcmdSema...SceCdCallbackSema.......Libcdvd "}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x2570","s":"bind err CdSearchFile...ee call cmd search %s...search name %s..search size %d..search loc lbn %d.......Ncmd fail sema cur_cmd:%"}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x25F0","s":"d keep_cmd:%d...Libcdvd bind err N CMD..N cmd wait......S cmd wait......Scmd fail sema cur_cmd:%d keep_cmd:%d...Libcdvd bind err"}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x2670","s":" S cmd..Libcdvd bind err %d CD_Init %d..Libcdvd Exit....OLD DiskReady Call......Libcdvd bind err CdDiskReady....DiskReady ended."}
+  [udp] {"probe":"p3","name":"peek","c":"ascii","off":"0x26F0","s":"........NEW DiskReady Call......sceCdChgSys: Illegal_function_call......ifc.....dev.....*.......0.0.0.0.........[device]........"}
+  [udp] {"probe":"p3","name":"peek","c":"done"}
+  {"probe":"p3","name":"peek","c":"boot","pid":126}
+  {"probe":"p3","name":"peek","c":"map","phys":"0x12288000","ret":"0x0","va":"0x2A3644000"}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x2370","s":"SceKernelLibc...SceKernelLibcEh.........## internel error in libkernl.a!........SceKerneltopThread......SceKernelDelayThread...."}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x23F0","s":"TTY: packet size larger than expect.....TTY: receive error......TTY: send err %d........TTY: err ti->wlen=%08x..# TLB spad=0 ker"}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x2470","s":"nel=1:%d default=%d:%d extended=%d:%d...# TLB over flow (1).....# TLB over flow (2).....# TLB over flow (3).....sceCdCbfunc= %d "}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x24F0","s":"sceCdCbfunc_num= %d.....SceCdCallbackThread.....SceCdNcmdSema...SceCdScmdSema...SceCdRcmdSema...SceCdCallbackSema.......Libcdvd "}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x2570","s":"bind err CdSearchFile...ee call cmd search %s...search name %s..search size %d..search loc lbn %d.......Ncmd fail sema cur_cmd:%"}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x25F0","s":"d keep_cmd:%d...Libcdvd bind err N CMD..N cmd wait......S cmd wait......Scmd fail sema cur_cmd:%d keep_cmd:%d...Libcdvd bind err"}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x2670","s":" S cmd..Libcdvd bind err %d CD_Init %d..Libcdvd Exit....OLD DiskReady Call......Libcdvd bind err CdDiskReady....DiskReady ended."}
+  {"probe":"p3","name":"peek","c":"ascii","off":"0x26F0","s":"........NEW DiskReady Call......sceCdChgSys: Illegal_function_call......ifc.....dev.....*.......0.0.0.0.........[device]........"}
+  {"probe":"p3","name":"peek","c":"done"}

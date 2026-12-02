@@ -1,0 +1,21 @@
+[p3] running mdbg1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"mdbg","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"mdbg","c":"a1","op":0,"argc":1,"ret":-1,"errno":14,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a2","op":0,"argc":2,"ret":-1,"errno":14,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a3","op":0,"argc":3,"ret":0,"errno":14,"nz":1}
+  [udp] {"probe":"p3","name":"mdbg","c":"a1","op":1,"argc":1,"ret":-1,"errno":14,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a2","op":1,"argc":2,"ret":-1,"errno":14,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a3","op":1,"argc":3,"ret":-1,"errno":22,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a1","op":2,"argc":1,"ret":-1,"errno":78,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a2","op":2,"argc":2,"ret":-1,"errno":78,"nz":0}
+  [udp] {"probe":"p3","name":"mdbg","c":"a3","op":2,"argc":3,"ret":-1,"errno":78,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"boot","pid":126}
+  {"probe":"p3","name":"mdbg","c":"a1","op":0,"argc":1,"ret":-1,"errno":14,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a2","op":0,"argc":2,"ret":-1,"errno":14,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a3","op":0,"argc":3,"ret":0,"errno":14,"nz":1}
+  {"probe":"p3","name":"mdbg","c":"a1","op":1,"argc":1,"ret":-1,"errno":14,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a2","op":1,"argc":2,"ret":-1,"errno":14,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a3","op":1,"argc":3,"ret":-1,"errno":22,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a1","op":2,"argc":1,"ret":-1,"errno":78,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a2","op":2,"argc":2,"ret":-1,"errno":78,"nz":0}
+  {"probe":"p3","name":"mdbg","c":"a3","op":2,"argc":3,"ret":-1,"errno":78,"nz":0}

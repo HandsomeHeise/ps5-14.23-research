@@ -1,0 +1,15 @@
+[p3] running race1 on 10.10.10.145
+  [udp] {"probe":"p3","name":"race","c":"boot","cret":0,"pid":143,"rw":"0x904F34000","rx":"0x904F34000"}
+  [udp] {"probe":"p3","name":"race","c":"sc","entry":"0x904F34200","len":83,"rb":"0x20040E5C0BC49"}
+  [udp] {"probe":"p3","name":"race","c":"pre_create"}
+  [udp] {"probe":"p3","name":"race","c":"create","i":1,"ok":true,"ret":0}
+  [udp] {"probe":"p3","name":"race","c":"create","i":2,"ok":true,"ret":0}
+  [udp] {"probe":"p3","name":"race","c":"create","i":3,"ok":true,"ret":0}
+  [udp] {"probe":"p3","name":"race","c":"create","i":4,"ok":true,"ret":0}
+  {"probe":"p3","name":"race","c":"boot","cret":0,"pid":143,"rw":"0x904F34000","rx":"0x904F34000"}
+  {"probe":"p3","name":"race","c":"sc","entry":"0x904F34200","len":83,"rb":"0x20040E5C0BC49"}
+  {"probe":"p3","name":"race","c":"pre_create"}
+  {"probe":"p3","name":"race","c":"create","i":1,"ok":true,"ret":0}
+  {"probe":"p3","name":"race","c":"create","i":2,"ok":true,"ret":0}
+  {"probe":"p3","name":"race","c":"create","i":3,"ok":true,"ret":0}
+  {"probe":"p3","name":"race","c":"create","i":4,"ok":true,"ret":0}

@@ -1,0 +1,33 @@
+[p3] running race4 on 10.10.10.145
+  [udp] {"probe":"p3","name":"race","c":"boot","n":1,"cret":0,"pid":143,"rx":"0x904F34000","stub":"0x83B1BCD47"}
+  [udp] {"probe":"p3","name":"race","c":"create","i":1,"entry":"0x904F34200","len":112,"ok":true,"ret":0}
+  {"probe":"p3","name":"race","c":"boot","n":1,"cret":0,"pid":143,"rx":"0x904F34000","stub":"0x83B1BCD47"}
+  {"probe":"p3","name":"race","c":"create","i":1,"entry":"0x904F34200","len":112,"ok":true,"ret":0}
+  [udp] {"probe":"p3","name":"race","c":"hb","i":1,"count":13445,"create":"0x0","del":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"hb","i":2,"count":27782,"create":"0x0","del":"0x0"}
+  {"probe":"p3","name":"race","c":"hb","i":1,"count":13445,"create":"0x0","del":"0x0"}
+  {"probe":"p3","name":"race","c":"hb","i":2,"count":27782,"create":"0x0","del":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"hb","i":3,"count":42146,"create":"0x0","del":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"hb","i":4,"count":56703,"create":"0x0","del":"0x0"}
+  {"probe":"p3","name":"race","c":"hb","i":3,"count":42146,"create":"0x0","del":"0x0"}
+  {"probe":"p3","name":"race","c":"hb","i":4,"count":56703,"create":"0x0","del":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"hb","i":5,"count":71242,"create":"0x0","del":"0x0"}
+  {"probe":"p3","name":"race","c":"hb","i":5,"count":71242,"create":"0x0","del":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"final","count":71295,"create":"0x0","del":"0x0","h0":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"joined"}
+  [udp] {"probe":"p3","name":"race","c":"evf_a","ret":-1,"id":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"evf_a_set","ret":-1}
+  [udp] {"probe":"p3","name":"race","c":"evf_a_del","ret":-1}
+  [udp] {"probe":"p3","name":"race","c":"evf_a_set_stale","ret":-1}
+  [udp] {"probe":"p3","name":"race","c":"evf_a_del_stale","ret":-1}
+  [udp] {"probe":"p3","name":"race","c":"osem_create","ret":-1,"id":"0x0"}
+  [udp] {"probe":"p3","name":"race","c":"done"}
+  {"probe":"p3","name":"race","c":"final","count":71295,"create":"0x0","del":"0x0","h0":"0x0"}
+  {"probe":"p3","name":"race","c":"joined"}
+  {"probe":"p3","name":"race","c":"evf_a","ret":-1,"id":"0x0"}
+  {"probe":"p3","name":"race","c":"evf_a_set","ret":-1}
+  {"probe":"p3","name":"race","c":"evf_a_del","ret":-1}
+  {"probe":"p3","name":"race","c":"evf_a_set_stale","ret":-1}
+  {"probe":"p3","name":"race","c":"evf_a_del_stale","ret":-1}
+  {"probe":"p3","name":"race","c":"osem_create","ret":-1,"id":"0x0"}
+  {"probe":"p3","name":"race","c":"done"}

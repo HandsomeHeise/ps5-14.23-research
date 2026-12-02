@@ -1,0 +1,35 @@
+[p3] running dmem2 on 10.10.10.145
+  [udp] {"probe":"p3","name":"dm","c":"boot","pid":126}
+  [udp] {"probe":"p3","name":"dm","c":"resolved","map":"0x81D76D1A0","qprot":"0x81D76D770"}
+  [udp] {"probe":"p3","name":"dm","c":"inrange_1m","phys":"0x100000","ret":"0x0","errno":9,"addr":"0x2117C4000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a","rerr":32}
+  [udp] {"probe":"p3","name":"dm","c":"just_past","phys":"0x120000000","ret":"0x8002000D","errno":13,"addr":"0x0","hex":"","rerr":0}
+  [udp] {"probe":"p3","name":"dm","c":"8gb","phys":"0x200000000","ret":"0x8002000D","errno":13,"addr":"0x0","hex":"","rerr":0}
+  [udp] {"probe":"p3","name":"dm","c":"unaligned","phys":"0x1234","ret":"0x80020016","errno":22,"addr":"0x0","hex":"","rerr":0}
+  [udp] {"probe":"p3","name":"dm","c":"0xffffffff","phys":"0xFFFFFFFF","ret":"0x80020016","errno":22,"addr":"0x0","hex":"","rerr":0}
+  [udp] {"probe":"p3","name":"dm","c":"high_phys","phys":"0x100000000","ret":"0x8002000D","errno":13,"addr":"0x0","hex":"","rerr":0}
+  [udp] {"probe":"p3","name":"dm","c":"p0_blk","off":0,"hex":"002801c00000008000000080001200c000000000005805c0c07fc42effffffff0000000000000000000000000a000000007602c0080000000000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"p0_blk","off":256,"hex":"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007610c0"}
+  [udp] {"probe":"p3","name":"dm","c":"p0_blk","off":512,"hex":"0000000000000000000000000000000000000000007610c00c010000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  [udp] {"probe":"p3","name":"dm","c":"p0_blk","off":768,"hex":"002001c00000000000000000004600c01a000000007601c016020000ffffffff007601c017020000ffffffff007601c01502000000000000006901c0f9020000"}
+  [udp] {"probe":"p3","name":"dm","c":"p1m_blk","off":0,"hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"p1m_blk","off":256,"hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"p1m_blk","off":512,"hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"p1m_blk","off":768,"hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  [udp] {"probe":"p3","name":"dm","c":"done"}
+  {"probe":"p3","name":"dm","c":"boot","pid":126}
+  {"probe":"p3","name":"dm","c":"resolved","map":"0x81D76D1A0","qprot":"0x81D76D770"}
+  {"probe":"p3","name":"dm","c":"inrange_1m","phys":"0x100000","ret":"0x0","errno":9,"addr":"0x2117C4000","hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a","rerr":32}
+  {"probe":"p3","name":"dm","c":"just_past","phys":"0x120000000","ret":"0x8002000D","errno":13,"addr":"0x0","hex":"","rerr":0}
+  {"probe":"p3","name":"dm","c":"8gb","phys":"0x200000000","ret":"0x8002000D","errno":13,"addr":"0x0","hex":"","rerr":0}
+  {"probe":"p3","name":"dm","c":"unaligned","phys":"0x1234","ret":"0x80020016","errno":22,"addr":"0x0","hex":"","rerr":0}
+  {"probe":"p3","name":"dm","c":"0xffffffff","phys":"0xFFFFFFFF","ret":"0x80020016","errno":22,"addr":"0x0","hex":"","rerr":0}
+  {"probe":"p3","name":"dm","c":"high_phys","phys":"0x100000000","ret":"0x8002000D","errno":13,"addr":"0x0","hex":"","rerr":0}
+  {"probe":"p3","name":"dm","c":"p0_blk","off":0,"hex":"002801c00000008000000080001200c000000000005805c0c07fc42effffffff0000000000000000000000000a000000007602c0080000000000000000000000"}
+  {"probe":"p3","name":"dm","c":"p0_blk","off":256,"hex":"000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007610c0"}
+  {"probe":"p3","name":"dm","c":"p0_blk","off":512,"hex":"0000000000000000000000000000000000000000007610c00c010000000000000000000000000000000000000000000000000000000000000000000000000000"}
+  {"probe":"p3","name":"dm","c":"p0_blk","off":768,"hex":"002001c00000000000000000004600c01a000000007601c016020000ffffffff007601c017020000ffffffff007601c01502000000000000006901c0f9020000"}
+  {"probe":"p3","name":"dm","c":"p1m_blk","off":0,"hex":"5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5affffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"p1m_blk","off":256,"hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"p1m_blk","off":512,"hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"p1m_blk","off":768,"hex":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+  {"probe":"p3","name":"dm","c":"done"}
